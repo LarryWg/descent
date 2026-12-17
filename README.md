@@ -1,4 +1,4 @@
-# freedive-training
+# Descent
 
 Post-training lab for [Freedive](https://github.com/LarryWg/freedive), an offline Android assistant. Teach a small model to choose a valid action from the current screen or abstain.
 
