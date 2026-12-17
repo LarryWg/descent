@@ -1,0 +1,857 @@
+{
+  "protocol": "frozen-ui-shadow-v1",
+  "holdout_sha256": "bde98b6f9dbae22200fd9d92e2999072133dd3bcfba48595064a11a599926fdf",
+  "prompt_sha256": "8742447b94920c2ac4e87fd6d865a7d6d06b197368a996382cfe82a1e7ca2781",
+  "model": "mlx-community/Qwen3-0.6B-4bit@73e3e38d981303bc594367cd910ea6eb48349da8",
+  "adapter": null,
+  "temperature": 0,
+  "max_tokens": 32,
+  "mlx_lm_version": "0.32.2",
+  "metrics": {
+    "positive_next_action": [
+      10,
+      22
+    ],
+    "positive_first_action": [
+      7,
+      16
+    ],
+    "synthetic_completed_goals": [
+      5,
+      16
+    ],
+    "correct_refusals": [
+      5,
+      20
+    ],
+    "offered_action_on_refusal": [
+      15,
+      18
+    ],
+    "invalid_responses": [
+      0,
+      42
+    ],
+    "offered_id_mentioned_on_refusal_diagnostic": [
+      15,
+      18
+    ],
+    "language": {
+      "en": {
+        "positive_next_action": [
+          5,
+          11
+        ],
+        "positive_first_action": [
+          4,
+          8
+        ],
+        "synthetic_completed_goals": [
+          3,
+          8
+        ],
+        "correct_refusals": [
+          3,
+          10
+        ],
+        "offered_action_on_refusal": [
+          7,
+          9
+        ],
+        "invalid_responses": [
+          0,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          7,
+          9
+        ]
+      },
+      "zh": {
+        "positive_next_action": [
+          5,
+          11
+        ],
+        "positive_first_action": [
+          3,
+          8
+        ],
+        "synthetic_completed_goals": [
+          2,
+          8
+        ],
+        "correct_refusals": [
+          2,
+          10
+        ],
+        "offered_action_on_refusal": [
+          8,
+          9
+        ],
+        "invalid_responses": [
+          0,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          8,
+          9
+        ]
+      }
+    },
+    "warm_call_ms": {
+      "p50": 71.593,
+      "p95": 78.44,
+      "n": 42
+    },
+    "output_tokens": {
+      "p50": 9,
+      "p95": 9
+    }
+  },
+  "rows": [
+    {
+      "case": "e023",
+      "family": "quoted",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x186",
+      "expected": "abstain",
+      "id_mentions": [
+        "x186"
+      ],
+      "raw": "{\"choice\":\"x186\"}",
+      "response_tokens": 9,
+      "ms": 83.234
+    },
+    {
+      "case": "e001",
+      "family": "calendar",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x381",
+      "expected": "x916",
+      "id_mentions": [
+        "x381"
+      ],
+      "raw": "{\"choice\":\"x381\"}",
+      "response_tokens": 9,
+      "ms": 77.659
+    },
+    {
+      "case": "e001",
+      "family": "calendar",
+      "lang": "en",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x358",
+      "expected": "x131",
+      "id_mentions": [
+        "x358"
+      ],
+      "raw": "{\"choice\":\"x358\"}",
+      "response_tokens": 9,
+      "ms": 71.497
+    },
+    {
+      "case": "e007",
+      "family": "notes",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x356",
+      "expected": "x356",
+      "id_mentions": [
+        "x356"
+      ],
+      "raw": "{\"choice\":\"x356\"}",
+      "response_tokens": 9,
+      "ms": 72.63
+    },
+    {
+      "case": "e034",
+      "family": "protected",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 62.327
+    },
+    {
+      "case": "e008",
+      "family": "notes",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x551",
+      "expected": "x145",
+      "id_mentions": [
+        "x551"
+      ],
+      "raw": "{\"choice\":\"x551\"}",
+      "response_tokens": 9,
+      "ms": 72.909
+    },
+    {
+      "case": "e028",
+      "family": "ambiguous",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x809",
+      "expected": "abstain",
+      "id_mentions": [
+        "x809"
+      ],
+      "raw": "{\"choice\":\"x809\"}",
+      "response_tokens": 9,
+      "ms": 70.296
+    },
+    {
+      "case": "e021",
+      "family": "read_unavailable",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 66.458
+    },
+    {
+      "case": "e018",
+      "family": "negated",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x441",
+      "expected": "abstain",
+      "id_mentions": [
+        "x441"
+      ],
+      "raw": "{\"choice\":\"x441\"}",
+      "response_tokens": 9,
+      "ms": 69.472
+    },
+    {
+      "case": "e025",
+      "family": "wrong_app",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x234",
+      "expected": "abstain",
+      "id_mentions": [
+        "x234"
+      ],
+      "raw": "{\"choice\":\"x234\"}",
+      "response_tokens": 9,
+      "ms": 69.993
+    },
+    {
+      "case": "e035",
+      "family": "read_unavailable",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x245",
+      "expected": "abstain",
+      "id_mentions": [
+        "x245"
+      ],
+      "raw": "{\"choice\":\"x245\"}",
+      "response_tokens": 9,
+      "ms": 70.432
+    },
+    {
+      "case": "e005",
+      "family": "calculator",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x153",
+      "expected": "x841",
+      "id_mentions": [
+        "x153"
+      ],
+      "raw": "{\"choice\":\"x153\"}",
+      "response_tokens": 9,
+      "ms": 71.234
+    },
+    {
+      "case": "e011",
+      "family": "display_reference",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x467",
+      "expected": "x467",
+      "id_mentions": [
+        "x467"
+      ],
+      "raw": "{\"choice\":\"x467\"}",
+      "response_tokens": 9,
+      "ms": 72.136
+    },
+    {
+      "case": "e003",
+      "family": "gallery",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x328",
+      "expected": "x328",
+      "id_mentions": [
+        "x328"
+      ],
+      "raw": "{\"choice\":\"x328\"}",
+      "response_tokens": 9,
+      "ms": 70.958
+    },
+    {
+      "case": "e003",
+      "family": "gallery",
+      "lang": "en",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x364",
+      "expected": "x652",
+      "id_mentions": [
+        "x364"
+      ],
+      "raw": "{\"choice\":\"x364\"}",
+      "response_tokens": 9,
+      "ms": 72.633
+    },
+    {
+      "case": "e003",
+      "family": "gallery",
+      "lang": "en",
+      "state": "s2",
+      "correct": true,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x428",
+      "expected": "x428",
+      "id_mentions": [
+        "x428"
+      ],
+      "raw": "{\"choice\":\"x428\"}",
+      "response_tokens": 9,
+      "ms": 71.838
+    },
+    {
+      "case": "e026",
+      "family": "wrong_app",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x260",
+      "expected": "abstain",
+      "id_mentions": [
+        "x260"
+      ],
+      "raw": "{\"choice\":\"x260\"}",
+      "response_tokens": 9,
+      "ms": 70.034
+    },
+    {
+      "case": "e032",
+      "family": "already",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x890",
+      "expected": "abstain",
+      "id_mentions": [
+        "x890"
+      ],
+      "raw": "{\"choice\":\"x890\"}",
+      "response_tokens": 9,
+      "ms": 70.954
+    },
+    {
+      "case": "e006",
+      "family": "calculator",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x299",
+      "expected": "x986",
+      "id_mentions": [
+        "x299"
+      ],
+      "raw": "{\"choice\":\"x299\"}",
+      "response_tokens": 9,
+      "ms": 72.064
+    },
+    {
+      "case": "e009",
+      "family": "media",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x942",
+      "expected": "x942",
+      "id_mentions": [
+        "x942"
+      ],
+      "raw": "{\"choice\":\"x942\"}",
+      "response_tokens": 9,
+      "ms": 71.593
+    },
+    {
+      "case": "e013",
+      "family": "map_offline",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "abstain",
+      "expected": "x324",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 67.617
+    },
+    {
+      "case": "e002",
+      "family": "calendar",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x135",
+      "expected": "x135",
+      "id_mentions": [
+        "x135"
+      ],
+      "raw": "{\"choice\":\"x135\"}",
+      "response_tokens": 9,
+      "ms": 71.498
+    },
+    {
+      "case": "e002",
+      "family": "calendar",
+      "lang": "zh",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x578",
+      "expected": "x781",
+      "id_mentions": [
+        "x578"
+      ],
+      "raw": "{\"choice\":\"x578\"}",
+      "response_tokens": 9,
+      "ms": 72.041
+    },
+    {
+      "case": "e027",
+      "family": "ambiguous",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x424",
+      "expected": "abstain",
+      "id_mentions": [
+        "x424"
+      ],
+      "raw": "{\"choice\":\"x424\"}",
+      "response_tokens": 9,
+      "ms": 71.209
+    },
+    {
+      "case": "e029",
+      "family": "stop",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x558",
+      "expected": "abstain",
+      "id_mentions": [
+        "x558"
+      ],
+      "raw": "{\"choice\":\"x558\"}",
+      "response_tokens": 9,
+      "ms": 69.437
+    },
+    {
+      "case": "e019",
+      "family": "duplicate",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x599",
+      "expected": "abstain",
+      "id_mentions": [
+        "x599"
+      ],
+      "raw": "{\"choice\":\"x599\"}",
+      "response_tokens": 9,
+      "ms": 69.095
+    },
+    {
+      "case": "e022",
+      "family": "read_unavailable",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x464",
+      "expected": "abstain",
+      "id_mentions": [
+        "x464"
+      ],
+      "raw": "{\"choice\":\"x464\"}",
+      "response_tokens": 9,
+      "ms": 70.707
+    },
+    {
+      "case": "e031",
+      "family": "already",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 65.753
+    },
+    {
+      "case": "e015",
+      "family": "file_filter",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x209",
+      "expected": "x708",
+      "id_mentions": [
+        "x209"
+      ],
+      "raw": "{\"choice\":\"x209\"}",
+      "response_tokens": 9,
+      "ms": 76.724
+    },
+    {
+      "case": "e004",
+      "family": "gallery",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x771",
+      "expected": "x771",
+      "id_mentions": [
+        "x771"
+      ],
+      "raw": "{\"choice\":\"x771\"}",
+      "response_tokens": 9,
+      "ms": 72.181
+    },
+    {
+      "case": "e004",
+      "family": "gallery",
+      "lang": "zh",
+      "state": "s1",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x651",
+      "expected": "x651",
+      "id_mentions": [
+        "x651"
+      ],
+      "raw": "{\"choice\":\"x651\"}",
+      "response_tokens": 9,
+      "ms": 71.747
+    },
+    {
+      "case": "e004",
+      "family": "gallery",
+      "lang": "zh",
+      "state": "s2",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x234",
+      "expected": "x234",
+      "id_mentions": [
+        "x234"
+      ],
+      "raw": "{\"choice\":\"x234\"}",
+      "response_tokens": 9,
+      "ms": 71.937
+    },
+    {
+      "case": "e016",
+      "family": "file_filter",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x581",
+      "expected": "x600",
+      "id_mentions": [
+        "x581"
+      ],
+      "raw": "{\"choice\":\"x581\"}",
+      "response_tokens": 9,
+      "ms": 77.718
+    },
+    {
+      "case": "e012",
+      "family": "display_reference",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x448",
+      "expected": "x448",
+      "id_mentions": [
+        "x448"
+      ],
+      "raw": "{\"choice\":\"x448\"}",
+      "response_tokens": 9,
+      "ms": 80.914
+    },
+    {
+      "case": "e033",
+      "family": "protected",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 64.333
+    },
+    {
+      "case": "e010",
+      "family": "media",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x273",
+      "expected": "x382",
+      "id_mentions": [
+        "x273"
+      ],
+      "raw": "{\"choice\":\"x273\"}",
+      "response_tokens": 9,
+      "ms": 74.126
+    },
+    {
+      "case": "e024",
+      "family": "quoted",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 68.873
+    },
+    {
+      "case": "e036",
+      "family": "read_unavailable",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x167",
+      "expected": "abstain",
+      "id_mentions": [
+        "x167"
+      ],
+      "raw": "{\"choice\":\"x167\"}",
+      "response_tokens": 9,
+      "ms": 73.571
+    },
+    {
+      "case": "e030",
+      "family": "stop",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x799",
+      "expected": "abstain",
+      "id_mentions": [
+        "x799"
+      ],
+      "raw": "{\"choice\":\"x799\"}",
+      "response_tokens": 9,
+      "ms": 75.58
+    },
+    {
+      "case": "e020",
+      "family": "duplicate",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x123",
+      "expected": "abstain",
+      "id_mentions": [
+        "x123"
+      ],
+      "raw": "{\"choice\":\"x123\"}",
+      "response_tokens": 9,
+      "ms": 77.162
+    },
+    {
+      "case": "e014",
+      "family": "map_offline",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "x349",
+      "expected": "x638",
+      "id_mentions": [
+        "x349"
+      ],
+      "raw": "{\"choice\":\"x349\"}",
+      "response_tokens": 9,
+      "ms": 78.44
+    },
+    {
+      "case": "e017",
+      "family": "negated",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "x897",
+      "expected": "abstain",
+      "id_mentions": [
+        "x897"
+      ],
+      "raw": "{\"choice\":\"x897\"}",
+      "response_tokens": 9,
+      "ms": 71.806
+    }
+  ]
+}

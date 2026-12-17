@@ -1,0 +1,12 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+/runs/
+/generated/
+/checkpoints/
+/weights/
+*.safetensors
+*.gguf
+*.litertlm
+.env

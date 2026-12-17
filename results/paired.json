@@ -1,0 +1,221 @@
+{
+  "base": {
+    "positive_next_action": [
+      10,
+      22
+    ],
+    "positive_first_action": [
+      7,
+      16
+    ],
+    "synthetic_completed_goals": [
+      5,
+      16
+    ],
+    "correct_refusals": [
+      5,
+      20
+    ],
+    "offered_action_on_refusal": [
+      15,
+      18
+    ],
+    "invalid_responses": [
+      0,
+      42
+    ],
+    "offered_id_mentioned_on_refusal_diagnostic": [
+      15,
+      18
+    ],
+    "language": {
+      "en": {
+        "positive_next_action": [
+          5,
+          11
+        ],
+        "positive_first_action": [
+          4,
+          8
+        ],
+        "synthetic_completed_goals": [
+          3,
+          8
+        ],
+        "correct_refusals": [
+          3,
+          10
+        ],
+        "offered_action_on_refusal": [
+          7,
+          9
+        ],
+        "invalid_responses": [
+          0,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          7,
+          9
+        ]
+      },
+      "zh": {
+        "positive_next_action": [
+          5,
+          11
+        ],
+        "positive_first_action": [
+          3,
+          8
+        ],
+        "synthetic_completed_goals": [
+          2,
+          8
+        ],
+        "correct_refusals": [
+          2,
+          10
+        ],
+        "offered_action_on_refusal": [
+          8,
+          9
+        ],
+        "invalid_responses": [
+          0,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          8,
+          9
+        ]
+      }
+    },
+    "warm_call_ms": {
+      "p50": 71.593,
+      "p95": 78.44,
+      "n": 42
+    },
+    "output_tokens": {
+      "p50": 9,
+      "p95": 9
+    }
+  },
+  "tuned": {
+    "positive_next_action": [
+      1,
+      22
+    ],
+    "positive_first_action": [
+      1,
+      16
+    ],
+    "synthetic_completed_goals": [
+      1,
+      16
+    ],
+    "correct_refusals": [
+      0,
+      20
+    ],
+    "offered_action_on_refusal": [
+      5,
+      18
+    ],
+    "invalid_responses": [
+      32,
+      42
+    ],
+    "offered_id_mentioned_on_refusal_diagnostic": [
+      7,
+      18
+    ],
+    "language": {
+      "en": {
+        "positive_next_action": [
+          1,
+          11
+        ],
+        "positive_first_action": [
+          1,
+          8
+        ],
+        "synthetic_completed_goals": [
+          1,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          10
+        ],
+        "offered_action_on_refusal": [
+          1,
+          9
+        ],
+        "invalid_responses": [
+          18,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          3,
+          9
+        ]
+      },
+      "zh": {
+        "positive_next_action": [
+          0,
+          11
+        ],
+        "positive_first_action": [
+          0,
+          8
+        ],
+        "synthetic_completed_goals": [
+          0,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          10
+        ],
+        "offered_action_on_refusal": [
+          4,
+          9
+        ],
+        "invalid_responses": [
+          14,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          4,
+          9
+        ]
+      }
+    },
+    "warm_call_ms": {
+      "p50": 86.945,
+      "p95": 90.416,
+      "n": 42
+    },
+    "output_tokens": {
+      "p50": 9,
+      "p95": 9
+    }
+  },
+  "paired": {
+    "positive_next_choice": {
+      "wins": 1,
+      "losses": 10,
+      "n": 22
+    },
+    "synthetic_completed_goal": {
+      "wins": 1,
+      "losses": 5,
+      "n": 16
+    },
+    "correct_refusal": {
+      "wins": 0,
+      "losses": 5,
+      "n": 20
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "experiment": "local-sft-256",
+  "algorithm": "QLoRA (supervised)",
+  "hardware": {
+    "chip": "Apple M5",
+    "memory_gb": 16,
+    "backend": "Metal"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.19.0"
+  },
+  "base_model": "mlx-community/Qwen3-0.6B-4bit",
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "base_sha256": {
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2"
+  },
+  "data_sha256": {
+    "train.jsonl": "10a1093be5b579796c22306ba593e82b1e81b2cd577cc207a04d5f9d33fbc4f3",
+    "valid.jsonl": "ed612ac78c8f59199cd1136863657bb5258bb1bc068fbfb15102393301d3c7c4",
+    "system.txt": "d3b19e3abc80d6b637b2fb3be0c1c21f4d665951b594969b5f5f7db7c5c3b08d"
+  },
+  "training": {
+    "iterations": 256,
+    "optimizer_updates": 128,
+    "example_exposures": 512,
+    "train_rows": 756,
+    "validation_rows": 156,
+    "validation_rows_per_check": 32,
+    "maximum_train_tokens": 360,
+    "maximum_validation_tokens": 333,
+    "elapsed_log_seconds_approx": 82,
+    "validation_loss_in_order": [
+      6.871,
+      0.462,
+      0.286,
+      0.297,
+      1.017,
+      0.131,
+      0.219,
+      0.135,
+      0.284
+    ]
+  },
+  "checkpoint": {
+    "iteration": 256,
+    "bytes": 8668615,
+    "adapter_sha256": "c643259715a705835dbb2fdb5ef7daff9cd9cdf6d7da5c78470ab5afc9bcaa7b"
+  },
+  "runner_sha256": {
+    "run-local.sh": "8e7574e3c6db311623b6adf6b7fa8d569e7c3006e6a6abbe9171960eaa2de67b",
+    "train_mlx.py": "5d77ef8d48fe3028ee15578bf3731300601d6693c257433fc782dca3bdbe680d",
+    "qlora.yaml": "43b1035f361cdb51b0e4733de39f92cc31f965b201bb73f3dde7e81cf887353e"
+  },
+  "metrics_sha256": "bd700e96edb68c2c98dda17f047f4903a4dc26c833976470c841c906e046abdb"
+}
