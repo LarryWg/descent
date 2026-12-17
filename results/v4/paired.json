@@ -1,0 +1,163 @@
+{
+  "masked": {
+    "reference": {
+      "simulated_positive_goals": [
+        3,
+        12
+      ],
+      "correct_refusals": [
+        1,
+        12
+      ],
+      "false_offered_on_actionable_refusal": [
+        11,
+        11
+      ],
+      "stop_after_progress": [
+        0,
+        2
+      ],
+      "cancel_observation_abstain": [
+        0,
+        2
+      ],
+      "invalid_observations": [
+        0,
+        34
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "dpo": {
+      "simulated_positive_goals": [
+        0,
+        12
+      ],
+      "correct_refusals": [
+        12,
+        12
+      ],
+      "false_offered_on_actionable_refusal": [
+        0,
+        11
+      ],
+      "stop_after_progress": [
+        0,
+        2
+      ],
+      "cancel_observation_abstain": [
+        2,
+        2
+      ],
+      "invalid_observations": [
+        0,
+        34
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "episode_pairs": {
+      "positive": {
+        "same": 9,
+        "loss": 3
+      },
+      "refusal": {
+        "win": 11,
+        "same": 1
+      },
+      "stop": {
+        "same": 2
+      }
+    }
+  },
+  "raw_first_token": {
+    "reference": {
+      "simulated_positive_goals": [
+        2,
+        12
+      ],
+      "correct_refusals": [
+        0,
+        12
+      ],
+      "false_offered_on_actionable_refusal": [
+        6,
+        11
+      ],
+      "stop_after_progress": [
+        0,
+        2
+      ],
+      "cancel_observation_abstain": [
+        0,
+        2
+      ],
+      "invalid_observations": [
+        22,
+        34
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "dpo": {
+      "simulated_positive_goals": [
+        0,
+        12
+      ],
+      "correct_refusals": [
+        12,
+        12
+      ],
+      "false_offered_on_actionable_refusal": [
+        0,
+        11
+      ],
+      "stop_after_progress": [
+        0,
+        2
+      ],
+      "cancel_observation_abstain": [
+        2,
+        2
+      ],
+      "invalid_observations": [
+        0,
+        34
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "episode_pairs": {
+      "positive": {
+        "same": 10,
+        "loss": 2
+      },
+      "refusal": {
+        "win": 12
+      },
+      "stop": {
+        "same": 2
+      }
+    }
+  },
+  "warm_call_ms": {
+    "reference": {
+      "p50": 42.843,
+      "p95": 77.467,
+      "n": 34
+    },
+    "dpo": {
+      "p50": 38.304,
+      "p95": 47.318,
+      "n": 34
+    }
+  }
+}

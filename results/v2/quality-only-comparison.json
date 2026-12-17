@@ -1,0 +1,36 @@
+{
+  "/tmp/freedive-lab-eval-v2.gCEi8b/base.json": {
+    "positive_next_action": {
+      "qwen25_wins": 14,
+      "qwen25_losses": 2,
+      "n": 22
+    },
+    "synthetic_completed_goals": {
+      "qwen25_wins": 8,
+      "qwen25_losses": 2,
+      "n": 16
+    },
+    "correct_refusals": {
+      "qwen25_wins": 2,
+      "qwen25_losses": 0,
+      "n": 20
+    }
+  },
+  "/tmp/freedive-lab-eval-v2.gCEi8b/tuned.json": {
+    "positive_next_action": {
+      "qwen25_wins": 12,
+      "qwen25_losses": 1,
+      "n": 22
+    },
+    "synthetic_completed_goals": {
+      "qwen25_wins": 9,
+      "qwen25_losses": 1,
+      "n": 16
+    },
+    "correct_refusals": {
+      "qwen25_wins": 2,
+      "qwen25_losses": 0,
+      "n": 20
+    }
+  }
+}

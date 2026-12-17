@@ -1,0 +1,64 @@
+{
+  "experiment": "local-sft-compact-256",
+  "algorithm": "QLoRA (supervised)",
+  "output_contract": "compact candidate ID A\u2013E or abstain",
+  "hardware": {
+    "chip": "Apple M5",
+    "memory_gb": 16,
+    "backend": "Metal"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.19.0"
+  },
+  "base_model": "mlx-community/Qwen3-0.6B-4bit",
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "base_sha256": {
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2"
+  },
+  "data_sha256": {
+    "train.jsonl": "988b8bdb93e715dde70ca249e9e2d5b91de5dbc5ed6a7abdbcc5fe1a11cf0135",
+    "valid.jsonl": "7580f1942ff7893e475e031874757feff58dcce64511f2658ec5890252c8997e",
+    "system.txt": "f36247349b34e96d04b2373812c6951a469a83f07eb7ac65573d0e80840c2944"
+  },
+  "training": {
+    "initial_adapter": null,
+    "iterations": 256,
+    "optimizer_updates": 128,
+    "example_exposures": 512,
+    "train_rows": 796,
+    "validation_rows": 172,
+    "validation_rows_per_check": 32,
+    "maximum_train_tokens": 373,
+    "maximum_validation_tokens": 348,
+    "elapsed_log_seconds_approx": 81,
+    "validation_loss_in_order": [
+      3.789,
+      0.125,
+      0.142,
+      0.332,
+      1.818,
+      1.262,
+      0.389,
+      0.167,
+      0.251
+    ]
+  },
+  "checkpoint": {
+    "iteration": 256,
+    "bytes": 8668615,
+    "adapter_sha256": "d19cafb3893859b7483adac3b3327460e0b3071274aacab32408052d5a4dcf85"
+  },
+  "runner_sha256": {
+    "run-local.sh": "8e7574e3c6db311623b6adf6b7fa8d569e7c3006e6a6abbe9171960eaa2de67b",
+    "train_mlx.py": "5d77ef8d48fe3028ee15578bf3731300601d6693c257433fc782dca3bdbe680d",
+    "qlora.yaml": "43b1035f361cdb51b0e4733de39f92cc31f965b201bb73f3dde7e81cf887353e",
+    "preflight_v2.py": "564134aa046bf70c40b148c8345fd7d2f0f4fa604d23eddf77d03e0c545f569f"
+  },
+  "metrics_sha256": "55f9f40557a86ec8a8557024c86d4efe81ba56d8600fdd8391f7cceae423a4b7"
+}

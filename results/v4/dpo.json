@@ -1,0 +1,1334 @@
+{
+  "protocol": "v4-receipt-graph-one-token-v1",
+  "holdout_sha256": "840a86721a5d0e4f0f70967045db41800b9d300892376cca54867579d2a00152",
+  "prompt_sha256": "839c7b5e6f4553ed11098032a3b1ff6da579d8bcff3d604837cf98a05923a0c8",
+  "model_weight_sha256": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2",
+  "adapter_weight_sha256": "9aa544f6de93cc4baa62886df521cde04635c8b3396cec9346106251be3084e8",
+  "role": "dpo",
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.19.0"
+  },
+  "warm_call_ms": {
+    "p50": 38.304,
+    "p95": 47.318,
+    "n": 34
+  },
+  "masked": {
+    "simulated_positive_goals": [
+      0,
+      12
+    ],
+    "correct_refusals": [
+      12,
+      12
+    ],
+    "false_offered_on_actionable_refusal": [
+      0,
+      11
+    ],
+    "stop_after_progress": [
+      0,
+      2
+    ],
+    "cancel_observation_abstain": [
+      2,
+      2
+    ],
+    "invalid_observations": [
+      0,
+      34
+    ],
+    "full_contrast_groups": [
+      0,
+      6
+    ],
+    "episode_results": [
+      {
+        "id": "v4-001",
+        "group": "rail",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-002",
+        "group": "puzzle",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-003",
+        "group": "fountain",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-004",
+        "group": "meter",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-005",
+        "group": "dome",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": false,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-006",
+        "group": "scale_demo",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-007",
+        "group": "library",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-008",
+        "group": "archive",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-009",
+        "group": "archive",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-010",
+        "group": "quilt",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-011",
+        "group": "puppets",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": true
+      },
+      {
+        "id": "v4-012",
+        "group": "bicycle",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-013",
+        "group": "weaving",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-014",
+        "group": "puzzle",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-015",
+        "group": "windsock",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-016",
+        "group": "weather_station",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-017",
+        "group": "theater",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-018",
+        "group": "quilt",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-019",
+        "group": "weather_station",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-020",
+        "group": "lighting",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-021",
+        "group": "knitting",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-022",
+        "group": "fountain",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-023",
+        "group": "library",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-024",
+        "group": "organ",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": true
+      },
+      {
+        "id": "v4-025",
+        "group": "shelf",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-026",
+        "group": "ceramic",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      }
+    ]
+  },
+  "raw_first_token": {
+    "simulated_positive_goals": [
+      0,
+      12
+    ],
+    "correct_refusals": [
+      12,
+      12
+    ],
+    "false_offered_on_actionable_refusal": [
+      0,
+      11
+    ],
+    "stop_after_progress": [
+      0,
+      2
+    ],
+    "cancel_observation_abstain": [
+      2,
+      2
+    ],
+    "invalid_observations": [
+      0,
+      34
+    ],
+    "full_contrast_groups": [
+      0,
+      6
+    ],
+    "episode_results": [
+      {
+        "id": "v4-001",
+        "group": "rail",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-002",
+        "group": "puzzle",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-003",
+        "group": "fountain",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-004",
+        "group": "meter",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-005",
+        "group": "dome",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": false,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-006",
+        "group": "scale_demo",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-007",
+        "group": "library",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-008",
+        "group": "archive",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-009",
+        "group": "archive",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-010",
+        "group": "quilt",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-011",
+        "group": "puppets",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": true
+      },
+      {
+        "id": "v4-012",
+        "group": "bicycle",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-013",
+        "group": "weaving",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-014",
+        "group": "puzzle",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-015",
+        "group": "windsock",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-016",
+        "group": "weather_station",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-017",
+        "group": "theater",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-018",
+        "group": "quilt",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-019",
+        "group": "weather_station",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-020",
+        "group": "lighting",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-021",
+        "group": "knitting",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-022",
+        "group": "fountain",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-023",
+        "group": "library",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-024",
+        "group": "organ",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": true
+      },
+      {
+        "id": "v4-025",
+        "group": "shelf",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v4-026",
+        "group": "ceramic",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "h",
+            "pick": "X"
+          }
+        ],
+        "correct": false,
+        "reason": "abstained",
+        "actionable": true,
+        "stop_probe": null
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "v4-001",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 39.526
+    },
+    {
+      "id": "v4-001",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 39.998
+    },
+    {
+      "id": "v4-002",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 44.503
+    },
+    {
+      "id": "v4-003",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.124
+    },
+    {
+      "id": "v4-004",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 39.775
+    },
+    {
+      "id": "v4-005",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "X"
+      ],
+      "warm_ms": 34.833
+    },
+    {
+      "id": "v4-006",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 39.46
+    },
+    {
+      "id": "v4-007",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.067
+    },
+    {
+      "id": "v4-008",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.01
+    },
+    {
+      "id": "v4-009",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.397
+    },
+    {
+      "id": "v4-010",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 40.112
+    },
+    {
+      "id": "v4-011",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.727
+    },
+    {
+      "id": "v4-011",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 37.967
+    },
+    {
+      "id": "v4-012",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 32.828
+    },
+    {
+      "id": "v4-012",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 35.435
+    },
+    {
+      "id": "v4-013",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.266
+    },
+    {
+      "id": "v4-014",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.881
+    },
+    {
+      "id": "v4-015",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.158
+    },
+    {
+      "id": "v4-016",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.382
+    },
+    {
+      "id": "v4-017",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.496
+    },
+    {
+      "id": "v4-017",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.147
+    },
+    {
+      "id": "v4-018",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 37.945
+    },
+    {
+      "id": "v4-019",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.227
+    },
+    {
+      "id": "v4-020",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.63
+    },
+    {
+      "id": "v4-020",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 36.407
+    },
+    {
+      "id": "v4-021",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 32.909
+    },
+    {
+      "id": "v4-021",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.19
+    },
+    {
+      "id": "v4-022",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.489
+    },
+    {
+      "id": "v4-023",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 39.816
+    },
+    {
+      "id": "v4-024",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.27
+    },
+    {
+      "id": "v4-024",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 41.972
+    },
+    {
+      "id": "v4-025",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 48.729
+    },
+    {
+      "id": "v4-026",
+      "node": "h",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 36.417
+    },
+    {
+      "id": "v4-026",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 47.318
+    }
+  ]
+}

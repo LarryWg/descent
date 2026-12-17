@@ -1,0 +1,86 @@
+{
+  "experiment": "v3-one-symbol",
+  "base_model": "mlx-community/Qwen3-0.6B-4bit",
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "runtime": "macOS-26.5.1-arm64-arm-64bit 3.12.14 mlx 0.32.5 mlx-lm 0.32.2 transformers 5.19.0",
+  "policy_contract": "single letter A-E from offered choices or X abstain; only synthetic snapshots, no execution",
+  "training": {
+    "rows": 796,
+    "validation_rows": 172,
+    "maximum_train_tokens": 330,
+    "maximum_validation_tokens": 305,
+    "validation_rows_per_check": 32,
+    "microbatches": 256,
+    "optimizer_updates": 128,
+    "example_exposures": 512,
+    "sampled_validation": [
+      {
+        "iteration": 1,
+        "loss": 7.089,
+        "seconds": 1.66
+      },
+      {
+        "iteration": 32,
+        "loss": 0.617,
+        "seconds": 1.54
+      },
+      {
+        "iteration": 64,
+        "loss": 0.705,
+        "seconds": 1.55
+      },
+      {
+        "iteration": 96,
+        "loss": 0.803,
+        "seconds": 1.58
+      },
+      {
+        "iteration": 128,
+        "loss": 0.39,
+        "seconds": 1.55
+      },
+      {
+        "iteration": 160,
+        "loss": 0.469,
+        "seconds": 1.57
+      },
+      {
+        "iteration": 192,
+        "loss": 0.357,
+        "seconds": 1.59
+      },
+      {
+        "iteration": 224,
+        "loss": 0.33,
+        "seconds": 1.65
+      },
+      {
+        "iteration": 256,
+        "loss": 0.463,
+        "seconds": 1.6
+      }
+    ]
+  },
+  "base_sha256": {
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2"
+  },
+  "experiment_sha256": {
+    "convert.py": "0d7f3d5e7b4c893c865807a56465fc2f241bda8384b8e98a645db0818eb6991d",
+    "system.txt": "68ca9af2c9ead84b2aecd21d114c50e89797a941e61a05c12d0eb8e6a4bcb459",
+    "run-local.sh": "8e7574e3c6db311623b6adf6b7fa8d569e7c3006e6a6abbe9171960eaa2de67b",
+    "train_mlx.py": "a52012d2c80a9d8c0488a8f164b229a5aa49d6a0d64b9cdabf7a9cad54057fbd",
+    "qlora.yaml": "43b1035f361cdb51b0e4733de39f92cc31f965b201bb73f3dde7e81cf887353e",
+    "data/train.jsonl": "d6dc065539d9be0d8c2016e59da16b9787e039d93b596e6e5497a32962c32996",
+    "data/valid.jsonl": "0bd8ae8320b6631e8a3c9b02faca6ee5a7e6bc0a1d78d9262645978d8f14d05d"
+  },
+  "adapter": {
+    "iteration": 256,
+    "sha256": "49359d6a05b98a3bcb2a1e0b3a023aef305cb7774178d98aeb4e9bbaca82f8f1",
+    "config_sha256": "6826ff3071f6e68bf833102ba4527c332a176267f3d06f65d705bb545273fe4a",
+    "bytes": 8668615
+  },
+  "training_metrics_sha256": "9d69ee59ba766adc39e3325ba49a5205ca470fd250c333da4d73c209f1d29ed6"
+}

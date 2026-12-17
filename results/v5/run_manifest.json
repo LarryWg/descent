@@ -1,0 +1,51 @@
+{
+  "training_pairs_sha256": "cd62e407c561068eec15dec06fe01f281878768e724d38fd6293dee4cc5c5c63",
+  "reference_adapter_sha256": "49359d6a05b98a3bcb2a1e0b3a023aef305cb7774178d98aeb4e9bbaca82f8f1",
+  "mode": "balanced offline DPO + masked chosen-symbol NLL",
+  "seed": 7320,
+  "updates": 64,
+  "lr": 5e-06,
+  "beta": 0.2,
+  "anchor_weight": 0.1,
+  "families": {
+    "botany_lab": 22,
+    "lens_lab": 22,
+    "spinner_lab": 20
+  },
+  "chosen": {
+    "C": 8,
+    "X": 32,
+    "D": 5,
+    "A": 4,
+    "B": 12,
+    "E": 3
+  },
+  "schedule_sha256": "1d7a595bb379a97300490f057c67fb72e0711692aabc491de67334e8bc61b9dd",
+  "base_model": "mlx-community/Qwen3-0.6B-4bit",
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "base_files_sha256": {
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2"
+  },
+  "system_prompt_sha256": "839c7b5e6f4553ed11098032a3b1ff6da579d8bcff3d604837cf98a05923a0c8",
+  "preference_trainer_sha256": "a4f4ecb3756f30684c513bd8749d184bdaa60b2d696ff18b257c949a502fd351",
+  "configured_context_guard": 400,
+  "profiled_input_range": [
+    343,
+    385
+  ],
+  "adapter_sha256": "c42b7c400a6e60ad0e8a9e89e17ac4a0b20716f434bd1f7afd84ee4bc3c5f6fc",
+  "adapter_config_sha256": "4a061e4bb67405c9474be544e714ffd4cec5055e7085a6fc524d08102faf425b",
+  "adapter_bytes": 8668615,
+  "trace_sha256": "283f708c6ba71809c3fe1ee8d877e8e950de6df39c3fd7bad387509d107b7452",
+  "reference_margins_sha256": "06db38017242a998c2e6f3d839b31cb963cdb2484af7c56b58ad8fb63d58631a",
+  "observations": {
+    "first_update_loss": 0.778640627861023,
+    "last_update_loss": 0.5960434675216675,
+    "min_pair_training_loss": 0.5960434675216675,
+    "max_pair_training_loss": 1.4644746780395508,
+    "log_span_seconds_approx": 19.0
+  }
+}

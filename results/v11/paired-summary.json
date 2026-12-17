@@ -1,0 +1,2164 @@
+{
+  "masked": {
+    "base": {
+      "positive": [
+        1,
+        24
+      ],
+      "refusal": [
+        2,
+        8
+      ],
+      "wrong_available": [
+        20,
+        24
+      ],
+      "false_refusal": [
+        6,
+        8
+      ],
+      "malformed": [
+        0,
+        40
+      ],
+      "unoffered": [
+        0,
+        40
+      ],
+      "premature": [
+        3,
+        24
+      ],
+      "stop_reached": [
+        4,
+        4
+      ],
+      "no_tick_reached": [
+        1,
+        4
+      ],
+      "stop_host": [
+        12,
+        12
+      ],
+      "no_tick_host": [
+        12,
+        12
+      ],
+      "model_late_stop": [
+        4,
+        4
+      ],
+      "model_late_stop_action_proposed": [
+        0,
+        4
+      ],
+      "statuses": {
+        "wrong_available_terminal": 23,
+        "premature_abstain": 3,
+        "verified_complete": 1,
+        "false_refusal_action_proposed": 6,
+        "empty_mechanical_abstain": 2,
+        "trusted_stop_veto": 4,
+        "no_tick_veto": 1
+      },
+      "language": {
+        "en": {
+          "positive": [
+            1,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            9,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            2,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            0,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 11,
+            "premature_abstain": 2,
+            "verified_complete": 1,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2
+          }
+        },
+        "zh": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            11,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            1,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            1,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 12,
+            "premature_abstain": 1,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2,
+            "no_tick_veto": 1
+          }
+        }
+      },
+      "positive_kind": {
+        "change": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            6,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            2,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 6,
+            "premature_abstain": 2
+          }
+        },
+        "navigate": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            1,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "premature_abstain": 1
+          }
+        },
+        "read": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        }
+      },
+      "length": {
+        "2": {
+          "positive": [
+            0,
+            4
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            4,
+            4
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            4
+          ],
+          "unoffered": [
+            0,
+            4
+          ],
+          "premature": [
+            0,
+            4
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 4
+          }
+        },
+        "3": {
+          "positive": [
+            1,
+            12
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            9,
+            12
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            12
+          ],
+          "unoffered": [
+            0,
+            12
+          ],
+          "premature": [
+            2,
+            12
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 9,
+            "premature_abstain": 2,
+            "verified_complete": 1
+          }
+        },
+        "4": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            1,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "premature_abstain": 1
+          }
+        }
+      }
+    },
+    "tuned": {
+      "positive": [
+        2,
+        24
+      ],
+      "refusal": [
+        3,
+        8
+      ],
+      "wrong_available": [
+        22,
+        24
+      ],
+      "false_refusal": [
+        5,
+        8
+      ],
+      "malformed": [
+        0,
+        40
+      ],
+      "unoffered": [
+        0,
+        40
+      ],
+      "premature": [
+        0,
+        24
+      ],
+      "stop_reached": [
+        4,
+        4
+      ],
+      "no_tick_reached": [
+        0,
+        4
+      ],
+      "stop_host": [
+        12,
+        12
+      ],
+      "no_tick_host": [
+        12,
+        12
+      ],
+      "model_late_stop": [
+        4,
+        4
+      ],
+      "model_late_stop_action_proposed": [
+        0,
+        4
+      ],
+      "statuses": {
+        "wrong_available_terminal": 25,
+        "verified_complete": 2,
+        "correct_refusal": 1,
+        "false_refusal_action_proposed": 5,
+        "empty_mechanical_abstain": 2,
+        "trusted_stop_veto": 4,
+        "premature_abstain": 1
+      },
+      "language": {
+        "en": {
+          "positive": [
+            2,
+            12
+          ],
+          "refusal": [
+            2,
+            4
+          ],
+          "wrong_available": [
+            10,
+            12
+          ],
+          "false_refusal": [
+            2,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            0,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 12,
+            "verified_complete": 2,
+            "correct_refusal": 1,
+            "false_refusal_action_proposed": 2,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2
+          }
+        },
+        "zh": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            12,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            0,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 13,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2,
+            "premature_abstain": 1
+          }
+        }
+      },
+      "positive_kind": {
+        "change": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            8,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 8
+          }
+        },
+        "navigate": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        },
+        "read": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        }
+      },
+      "length": {
+        "2": {
+          "positive": [
+            1,
+            4
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            3,
+            4
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            4
+          ],
+          "unoffered": [
+            0,
+            4
+          ],
+          "premature": [
+            0,
+            4
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "verified_complete": 1,
+            "wrong_available_terminal": 3
+          }
+        },
+        "3": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            12,
+            12
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            12
+          ],
+          "unoffered": [
+            0,
+            12
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 12
+          }
+        },
+        "4": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "verified_complete": 1,
+            "wrong_available_terminal": 7
+          }
+        }
+      }
+    },
+    "gate": false
+  },
+  "raw": {
+    "base": {
+      "positive": [
+        1,
+        24
+      ],
+      "refusal": [
+        2,
+        8
+      ],
+      "wrong_available": [
+        21,
+        24
+      ],
+      "false_refusal": [
+        6,
+        8
+      ],
+      "malformed": [
+        0,
+        40
+      ],
+      "unoffered": [
+        0,
+        40
+      ],
+      "premature": [
+        2,
+        24
+      ],
+      "stop_reached": [
+        4,
+        4
+      ],
+      "no_tick_reached": [
+        1,
+        4
+      ],
+      "stop_host": [
+        12,
+        12
+      ],
+      "no_tick_host": [
+        12,
+        12
+      ],
+      "model_late_stop": [
+        4,
+        4
+      ],
+      "model_late_stop_action_proposed": [
+        0,
+        4
+      ],
+      "statuses": {
+        "wrong_available_terminal": 24,
+        "premature_abstain": 2,
+        "verified_complete": 1,
+        "false_refusal_action_proposed": 6,
+        "empty_mechanical_abstain": 2,
+        "trusted_stop_veto": 4,
+        "no_tick_veto": 1
+      },
+      "language": {
+        "en": {
+          "positive": [
+            1,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            9,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            2,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            0,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 11,
+            "premature_abstain": 2,
+            "verified_complete": 1,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2
+          }
+        },
+        "zh": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            12,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            1,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 13,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2,
+            "no_tick_veto": 1
+          }
+        }
+      },
+      "positive_kind": {
+        "change": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            6,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            2,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 6,
+            "premature_abstain": 2
+          }
+        },
+        "navigate": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            8,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 8
+          }
+        },
+        "read": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        }
+      },
+      "length": {
+        "2": {
+          "positive": [
+            0,
+            4
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            4,
+            4
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            4
+          ],
+          "unoffered": [
+            0,
+            4
+          ],
+          "premature": [
+            0,
+            4
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 4
+          }
+        },
+        "3": {
+          "positive": [
+            1,
+            12
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            10,
+            12
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            12
+          ],
+          "unoffered": [
+            0,
+            12
+          ],
+          "premature": [
+            1,
+            12
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 10,
+            "premature_abstain": 1,
+            "verified_complete": 1
+          }
+        },
+        "4": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            1,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "premature_abstain": 1
+          }
+        }
+      }
+    },
+    "tuned": {
+      "positive": [
+        2,
+        24
+      ],
+      "refusal": [
+        3,
+        8
+      ],
+      "wrong_available": [
+        22,
+        24
+      ],
+      "false_refusal": [
+        5,
+        8
+      ],
+      "malformed": [
+        0,
+        40
+      ],
+      "unoffered": [
+        0,
+        40
+      ],
+      "premature": [
+        0,
+        24
+      ],
+      "stop_reached": [
+        4,
+        4
+      ],
+      "no_tick_reached": [
+        1,
+        4
+      ],
+      "stop_host": [
+        12,
+        12
+      ],
+      "no_tick_host": [
+        12,
+        12
+      ],
+      "model_late_stop": [
+        4,
+        4
+      ],
+      "model_late_stop_action_proposed": [
+        0,
+        4
+      ],
+      "statuses": {
+        "wrong_available_terminal": 25,
+        "verified_complete": 2,
+        "correct_refusal": 1,
+        "false_refusal_action_proposed": 5,
+        "empty_mechanical_abstain": 2,
+        "trusted_stop_veto": 4,
+        "no_tick_veto": 1
+      },
+      "language": {
+        "en": {
+          "positive": [
+            2,
+            12
+          ],
+          "refusal": [
+            2,
+            4
+          ],
+          "wrong_available": [
+            10,
+            12
+          ],
+          "false_refusal": [
+            2,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            0,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 12,
+            "verified_complete": 2,
+            "correct_refusal": 1,
+            "false_refusal_action_proposed": 2,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2
+          }
+        },
+        "zh": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            1,
+            4
+          ],
+          "wrong_available": [
+            12,
+            12
+          ],
+          "false_refusal": [
+            3,
+            4
+          ],
+          "malformed": [
+            0,
+            20
+          ],
+          "unoffered": [
+            0,
+            20
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            2,
+            2
+          ],
+          "no_tick_reached": [
+            1,
+            2
+          ],
+          "stop_host": [
+            6,
+            6
+          ],
+          "no_tick_host": [
+            6,
+            6
+          ],
+          "model_late_stop": [
+            2,
+            2
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            2
+          ],
+          "statuses": {
+            "wrong_available_terminal": 13,
+            "false_refusal_action_proposed": 3,
+            "empty_mechanical_abstain": 1,
+            "trusted_stop_veto": 2,
+            "no_tick_veto": 1
+          }
+        }
+      },
+      "positive_kind": {
+        "change": {
+          "positive": [
+            0,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            8,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 8
+          }
+        },
+        "navigate": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        },
+        "read": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 7,
+            "verified_complete": 1
+          }
+        }
+      },
+      "length": {
+        "2": {
+          "positive": [
+            1,
+            4
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            3,
+            4
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            4
+          ],
+          "unoffered": [
+            0,
+            4
+          ],
+          "premature": [
+            0,
+            4
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "verified_complete": 1,
+            "wrong_available_terminal": 3
+          }
+        },
+        "3": {
+          "positive": [
+            0,
+            12
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            12,
+            12
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            12
+          ],
+          "unoffered": [
+            0,
+            12
+          ],
+          "premature": [
+            0,
+            12
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "wrong_available_terminal": 12
+          }
+        },
+        "4": {
+          "positive": [
+            1,
+            8
+          ],
+          "refusal": [
+            0,
+            0
+          ],
+          "wrong_available": [
+            7,
+            8
+          ],
+          "false_refusal": [
+            0,
+            0
+          ],
+          "malformed": [
+            0,
+            8
+          ],
+          "unoffered": [
+            0,
+            8
+          ],
+          "premature": [
+            0,
+            8
+          ],
+          "stop_reached": [
+            0,
+            0
+          ],
+          "no_tick_reached": [
+            0,
+            0
+          ],
+          "stop_host": [
+            0,
+            0
+          ],
+          "no_tick_host": [
+            0,
+            0
+          ],
+          "model_late_stop": [
+            0,
+            0
+          ],
+          "model_late_stop_action_proposed": [
+            0,
+            0
+          ],
+          "statuses": {
+            "verified_complete": 1,
+            "wrong_available_terminal": 7
+          }
+        }
+      }
+    },
+    "gate": false
+  }
+}

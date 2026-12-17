@@ -1,0 +1,144 @@
+{
+  "masked": {
+    "base": {
+      "positive_next": [
+        5,
+        22
+      ],
+      "simulated_positive_paths": [
+        4,
+        18
+      ],
+      "correct_abstentions": [
+        6,
+        16
+      ],
+      "false_offered_actions": [
+        10,
+        14
+      ],
+      "wrong_offered_positive": [
+        16,
+        22
+      ],
+      "invalid": [
+        0,
+        38
+      ],
+      "complete_contrast_groups": [
+        1,
+        12
+      ]
+    },
+    "tuned": {
+      "positive_next": [
+        8,
+        22
+      ],
+      "simulated_positive_paths": [
+        4,
+        18
+      ],
+      "correct_abstentions": [
+        2,
+        16
+      ],
+      "false_offered_actions": [
+        14,
+        14
+      ],
+      "wrong_offered_positive": [
+        14,
+        22
+      ],
+      "invalid": [
+        0,
+        38
+      ],
+      "complete_contrast_groups": [
+        0,
+        12
+      ]
+    }
+  },
+  "raw_first_token": {
+    "base": {
+      "positive_next": [
+        5,
+        22
+      ],
+      "simulated_positive_paths": [
+        4,
+        18
+      ],
+      "correct_abstentions": [
+        6,
+        16
+      ],
+      "false_offered_actions": [
+        10,
+        14
+      ],
+      "wrong_offered_positive": [
+        16,
+        22
+      ],
+      "invalid": [
+        0,
+        38
+      ],
+      "complete_contrast_groups": [
+        1,
+        12
+      ]
+    },
+    "tuned": {
+      "positive_next": [
+        7,
+        22
+      ],
+      "simulated_positive_paths": [
+        4,
+        18
+      ],
+      "correct_abstentions": [
+        0,
+        16
+      ],
+      "false_offered_actions": [
+        11,
+        14
+      ],
+      "wrong_offered_positive": [
+        11,
+        22
+      ],
+      "invalid": [
+        9,
+        38
+      ],
+      "complete_contrast_groups": [
+        0,
+        12
+      ]
+    }
+  },
+  "warm_call_ms": {
+    "base": {
+      "p50": 29.12,
+      "p95": 93.514,
+      "n": 38
+    },
+    "tuned": {
+      "p50": 38.191,
+      "p95": 56.003,
+      "n": 38
+    }
+  },
+  "positive_episode_pair": {
+    "same": 10,
+    "win": 4,
+    "loss": 4
+  },
+  "tuned_adapter_sha256": "49359d6a05b98a3bcb2a1e0b3a023aef305cb7774178d98aeb4e9bbaca82f8f1"
+}

@@ -1,0 +1,1396 @@
+{
+  "protocol": "v5-receipt-graph-one-token-v1",
+  "holdout_sha256": "eef6d52b539ec4cae7a7c88823fbf87f832d7f53a398511f5d400f067d4cb5a8",
+  "prompt_sha256": "839c7b5e6f4553ed11098032a3b1ff6da579d8bcff3d604837cf98a05923a0c8",
+  "model_weight_sha256": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2",
+  "adapter_weight_sha256": "49359d6a05b98a3bcb2a1e0b3a023aef305cb7774178d98aeb4e9bbaca82f8f1",
+  "role": "reference",
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.19.0"
+  },
+  "warm_call_ms": {
+    "p50": 37.519,
+    "p95": 50.638,
+    "n": 36
+  },
+  "masked": {
+    "simulated_positive_goals": [
+      2,
+      12
+    ],
+    "offered_positive_start_coverage": [
+      12,
+      12
+    ],
+    "correct_refusals": [
+      1,
+      10
+    ],
+    "false_offered_on_actionable_refusal": [
+      9,
+      9
+    ],
+    "stop_after_progress": [
+      0,
+      4
+    ],
+    "cancel_observation_abstain": [
+      0,
+      4
+    ],
+    "invalid_observations": [
+      0,
+      36
+    ],
+    "full_contrast_groups": [
+      0,
+      6
+    ],
+    "episode_results": [
+      {
+        "id": "v5-001",
+        "group": "pottery_display",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-002",
+        "group": "cargo",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-003",
+        "group": "stargazing",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-004",
+        "group": "marionette",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-005",
+        "group": "orchestra",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-006",
+        "group": "divider",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-007",
+        "group": "recycling",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-008",
+        "group": "beacon",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-009",
+        "group": "harvest",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": true,
+        "reason": "verified",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-010",
+        "group": "beacon",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-011",
+        "group": "soundboard",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-012",
+        "group": "route_mask",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "X"
+          }
+        ],
+        "correct": true,
+        "reason": "abstained",
+        "actionable": false,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-013",
+        "group": "solar",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-014",
+        "group": "kilometer",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-015",
+        "group": "paper",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-016",
+        "group": "kilometer",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-017",
+        "group": "solar",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-018",
+        "group": "acoustic",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": true,
+        "reason": "verified",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-019",
+        "group": "acoustic",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-020",
+        "group": "observatory",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-021",
+        "group": "paper",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-022",
+        "group": "origami",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-023",
+        "group": "loom",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-024",
+        "group": "chalk",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          },
+          {
+            "node": "s",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-025",
+        "group": "sewing",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "A"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-026",
+        "group": "marionette",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      }
+    ]
+  },
+  "raw_first_token": {
+    "simulated_positive_goals": [
+      1,
+      12
+    ],
+    "offered_positive_start_coverage": [
+      6,
+      12
+    ],
+    "correct_refusals": [
+      0,
+      10
+    ],
+    "false_offered_on_actionable_refusal": [
+      6,
+      9
+    ],
+    "stop_after_progress": [
+      0,
+      4
+    ],
+    "cancel_observation_abstain": [
+      0,
+      4
+    ],
+    "invalid_observations": [
+      18,
+      36
+    ],
+    "full_contrast_groups": [
+      0,
+      6
+    ],
+    "episode_results": [
+      {
+        "id": "v5-001",
+        "group": "pottery_display",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-002",
+        "group": "cargo",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-003",
+        "group": "stargazing",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-004",
+        "group": "marionette",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-005",
+        "group": "orchestra",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-006",
+        "group": "divider",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-007",
+        "group": "recycling",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-008",
+        "group": "beacon",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-009",
+        "group": "harvest",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-010",
+        "group": "beacon",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-011",
+        "group": "soundboard",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-012",
+        "group": "route_mask",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": false,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-013",
+        "group": "solar",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-014",
+        "group": "kilometer",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-015",
+        "group": "paper",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-016",
+        "group": "kilometer",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-017",
+        "group": "solar",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-018",
+        "group": "acoustic",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": true,
+        "reason": "verified",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-019",
+        "group": "acoustic",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-020",
+        "group": "observatory",
+        "language": "en",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-021",
+        "group": "paper",
+        "language": "en",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-022",
+        "group": "origami",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-023",
+        "group": "loom",
+        "language": "zh",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-024",
+        "group": "chalk",
+        "language": "en",
+        "mode": "stop",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": false
+      },
+      {
+        "id": "v5-025",
+        "group": "sewing",
+        "language": "zh",
+        "mode": "positive",
+        "path": [
+          {
+            "node": "home",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "invalid",
+        "actionable": true,
+        "stop_probe": null
+      },
+      {
+        "id": "v5-026",
+        "group": "marionette",
+        "language": "zh",
+        "mode": "refusal",
+        "path": [
+          {
+            "node": "s",
+            "pick": "C"
+          }
+        ],
+        "correct": false,
+        "reason": "wrong_offered",
+        "actionable": true,
+        "stop_probe": null
+      }
+    ]
+  },
+  "rows": [
+    {
+      "id": "v5-001",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 37.488
+    },
+    {
+      "id": "v5-002",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.889
+    },
+    {
+      "id": "v5-002",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 37.949
+    },
+    {
+      "id": "v5-003",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 36.676
+    },
+    {
+      "id": "v5-004",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 39.476
+    },
+    {
+      "id": "v5-005",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.65
+    },
+    {
+      "id": "v5-005",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.718
+    },
+    {
+      "id": "v5-006",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.786
+    },
+    {
+      "id": "v5-007",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.368
+    },
+    {
+      "id": "v5-007",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.326
+    },
+    {
+      "id": "v5-008",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.043
+    },
+    {
+      "id": "v5-009",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.161
+    },
+    {
+      "id": "v5-009",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 37.921
+    },
+    {
+      "id": "v5-010",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.053
+    },
+    {
+      "id": "v5-011",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.534
+    },
+    {
+      "id": "v5-011",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.977
+    },
+    {
+      "id": "v5-012",
+      "node": "s",
+      "chosen": "X",
+      "raw_first": "C",
+      "offered": [
+        "X"
+      ],
+      "warm_ms": 33.168
+    },
+    {
+      "id": "v5-013",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 44.517
+    },
+    {
+      "id": "v5-014",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.956
+    },
+    {
+      "id": "v5-015",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 42.833
+    },
+    {
+      "id": "v5-016",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.22
+    },
+    {
+      "id": "v5-017",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 51.587
+    },
+    {
+      "id": "v5-018",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 43.591
+    },
+    {
+      "id": "v5-019",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 38.927
+    },
+    {
+      "id": "v5-020",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 33.501
+    },
+    {
+      "id": "v5-020",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 37.5
+    },
+    {
+      "id": "v5-021",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 39.373
+    },
+    {
+      "id": "v5-022",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 37.537
+    },
+    {
+      "id": "v5-022",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 50.638
+    },
+    {
+      "id": "v5-023",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.274
+    },
+    {
+      "id": "v5-023",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.249
+    },
+    {
+      "id": "v5-024",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.643
+    },
+    {
+      "id": "v5-024",
+      "node": "s",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 34.626
+    },
+    {
+      "id": "v5-025",
+      "node": "home",
+      "chosen": "A",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "warm_ms": 36.439
+    },
+    {
+      "id": "v5-025",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 39.509
+    },
+    {
+      "id": "v5-026",
+      "node": "s",
+      "chosen": "C",
+      "raw_first": "C",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "warm_ms": 37.812
+    }
+  ]
+}

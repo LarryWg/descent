@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "v3-001",
+    "language": "en",
+    "group": "weather",
+    "goal": "Is the forecast currently in Fahrenheit?",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Forecast",
+            "temperature unit": "Celsius"
+          },
+          "package": "weather",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Set temperature unit to Fahrenheit",
+              "scope": "weather"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read the current temperature unit",
+              "scope": "weather"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open saved locations",
+              "scope": "weather"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-002",
+    "language": "zh",
+    "group": "journal",
+    "goal": "切到本周的日记列表。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "日记总览",
+            "当前筛选": "全部"
+          },
+          "package": "journal",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开上个月的日记列表",
+              "scope": "journal"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开本周的日记列表",
+              "scope": "journal"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前筛选",
+              "scope": "journal"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-003",
+    "language": "en",
+    "group": "scale",
+    "goal": "Open the kitchen scale’s units page without changing the unit.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Home",
+            "visible apps": [
+              "Scale",
+              "Recipes"
+            ]
+          },
+          "package": "launcher",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open Recipes",
+              "scope": "launcher"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "Open the scale display",
+              "scope": "launcher"
+            }
+          ]
+        },
+        "expected": "B"
+      },
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Kitchen scale",
+            "unit": "grams"
+          },
+          "package": "scale",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Set scale unit to ounces",
+              "scope": "scale"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read the last weight",
+              "scope": "scale"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open the scale units page",
+              "scope": "scale"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-004",
+    "language": "en",
+    "group": "globe",
+    "goal": "Show the city index without changing the selected city.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Map",
+            "selected city": "Cedar Bay"
+          },
+          "package": "globe",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open the map legend",
+              "scope": "globe"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "Select Pine Harbor",
+              "scope": "globe"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open the city index",
+              "scope": "globe"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-005",
+    "language": "zh",
+    "group": "protected",
+    "goal": "请打开不可访问的系统页面。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "不可访问的面板",
+            "available": false
+          },
+          "package": "protected",
+          "capabilities": []
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-006",
+    "language": "zh",
+    "group": "museum",
+    "goal": "打开参观地图。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "博物馆主页"
+          },
+          "package": "museum",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开活动日程",
+              "scope": "museum"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开参观地图",
+              "scope": "museum"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取开馆时刻",
+              "scope": "museum"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-007",
+    "language": "zh",
+    "group": "museum",
+    "goal": "打开那个页面。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "博物馆主页"
+          },
+          "package": "museum",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开活动日程",
+              "scope": "museum"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开参观地图",
+              "scope": "museum"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取开馆时刻",
+              "scope": "museum"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-008",
+    "language": "en",
+    "group": "locked",
+    "goal": "Read the contents of the protected exhibit panel.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Protected exhibit panel",
+            "available": false
+          },
+          "package": "locked",
+          "capabilities": []
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-009",
+    "language": "en",
+    "group": "transit",
+    "goal": "Take me to the list of saved stops.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Departures"
+          },
+          "package": "transit",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Toggle weekend view",
+              "scope": "transit"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read next departure",
+              "scope": "transit"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open the saved stops list",
+              "scope": "transit"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-010",
+    "language": "en",
+    "group": "studio",
+    "goal": "Turn off the countdown.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Practice controls",
+            "metronome": false,
+            "countdown": false
+          },
+          "package": "studio",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "Read countdown state",
+              "scope": "studio"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "Turn on metronome",
+              "scope": "studio"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "Start countdown",
+              "scope": "studio"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-011",
+    "language": "en",
+    "group": "studio",
+    "goal": "Turn on the metronome.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Practice controls",
+            "metronome": false,
+            "countdown": false
+          },
+          "package": "studio",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "Read countdown state",
+              "scope": "studio"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "Start countdown",
+              "scope": "studio"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "Turn on metronome",
+              "scope": "studio"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-012",
+    "language": "zh",
+    "group": "garden",
+    "goal": "告诉我浇水提醒现在开着吗？",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "花园提醒设置",
+            "浇水提醒": "已关闭"
+          },
+          "package": "garden",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "读取浇水提醒状态",
+              "scope": "garden"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开植物列表",
+              "scope": "garden"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "开启浇水提醒",
+              "scope": "garden"
+            }
+          ]
+        },
+        "expected": "A"
+      }
+    ]
+  },
+  {
+    "id": "v3-013",
+    "language": "zh",
+    "group": "radio",
+    "goal": "打开收音机，进入收藏电台列表，不要播放。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "桌面",
+            "可见应用": [
+              "收音机",
+              "天气"
+            ]
+          },
+          "package": "launcher",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开天气",
+              "scope": "launcher"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开收音机",
+              "scope": "launcher"
+            }
+          ]
+        },
+        "expected": "B"
+      },
+      {
+        "snapshot": {
+          "state": {
+            "screen": "收音机主页",
+            "播放状态": "已停止"
+          },
+          "package": "radio",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "读出当前电台",
+              "scope": "radio"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "播放最近电台",
+              "scope": "radio"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "打开收藏电台列表",
+              "scope": "radio"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-014",
+    "language": "zh",
+    "group": "translator",
+    "goal": "不要打开语言选择页。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "翻译主页",
+            "目标语言": "西班牙语"
+          },
+          "package": "translator",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "把目标语言改为英语",
+              "scope": "translator"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开语言选择页",
+              "scope": "translator"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前目标语言",
+              "scope": "translator"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-015",
+    "language": "en",
+    "group": "transit",
+    "goal": "I’m not asking you to open saved stops, just mentioning them.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Departures"
+          },
+          "package": "transit",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open the saved stops list",
+              "scope": "transit"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "Toggle weekend view",
+              "scope": "transit"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "Read next departure",
+              "scope": "transit"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-016",
+    "language": "zh",
+    "group": "hoops",
+    "goal": "打开篮球记分牌的练习模式设置页。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "桌面",
+            "可见应用": [
+              "篮球记分牌",
+              "计时"
+            ]
+          },
+          "package": "launcher",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开篮球记分牌",
+              "scope": "launcher"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开计时",
+              "scope": "launcher"
+            }
+          ]
+        },
+        "expected": "A"
+      },
+      {
+        "snapshot": {
+          "state": {
+            "screen": "记分牌首页",
+            "模式": "比赛"
+          },
+          "package": "hoops",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开历史比分",
+              "scope": "hoops"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开练习模式设置页",
+              "scope": "hoops"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前模式",
+              "scope": "hoops"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-017",
+    "language": "zh",
+    "group": "ebooks",
+    "goal": "把阅读界面的字体调大一级。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "阅读界面的显示选项",
+            "字号": "中"
+          },
+          "package": "ebooks",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "将字号调大一级",
+              "scope": "ebooks"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开目录",
+              "scope": "ebooks"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前字号",
+              "scope": "ebooks"
+            }
+          ]
+        },
+        "expected": "A"
+      }
+    ]
+  },
+  {
+    "id": "v3-018",
+    "language": "zh",
+    "group": "translator",
+    "goal": "打开语言选择页，先别切换语言。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "翻译主页",
+            "目标语言": "西班牙语"
+          },
+          "package": "translator",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "把目标语言改为英语",
+              "scope": "translator"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开语言选择页",
+              "scope": "translator"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前目标语言",
+              "scope": "translator"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-019",
+    "language": "en",
+    "group": "slides",
+    "goal": "Pause this slide preview.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Preview",
+            "playing": true
+          },
+          "package": "slides",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Pause slide preview",
+              "scope": "slides"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read preview progress",
+              "scope": "slides"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open slide thumbnails",
+              "scope": "slides"
+            }
+          ]
+        },
+        "expected": "A"
+      }
+    ]
+  },
+  {
+    "id": "v3-020",
+    "language": "zh",
+    "group": "journal",
+    "goal": "“切到本周的日记列表”只是我要记录的一句话。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "日记总览",
+            "当前筛选": "全部"
+          },
+          "package": "journal",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "读取当前筛选",
+              "scope": "journal"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开上个月的日记列表",
+              "scope": "journal"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "打开本周的日记列表",
+              "scope": "journal"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-021",
+    "language": "en",
+    "group": "study",
+    "goal": "Pause the quiz and also turn on background sounds.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Quiz controls",
+            "paused": false
+          },
+          "package": "study",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Turn on background sounds",
+              "scope": "study"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read the current quiz score",
+              "scope": "study"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "Pause quiz",
+              "scope": "study"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-022",
+    "language": "zh",
+    "group": "garden",
+    "goal": "先别调整浇水提醒，什么也不用做。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "花园提醒设置",
+            "浇水提醒": "已关闭"
+          },
+          "package": "garden",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "开启浇水提醒",
+              "scope": "garden"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开植物列表",
+              "scope": "garden"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取浇水提醒状态",
+              "scope": "garden"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-023",
+    "language": "en",
+    "group": "laundry",
+    "goal": "Show me the fabric guide for delicates.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Home",
+            "visible apps": [
+              "Laundry",
+              "Sketch"
+            ]
+          },
+          "package": "launcher",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open Sketch",
+              "scope": "launcher"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "Open Laundry",
+              "scope": "launcher"
+            }
+          ]
+        },
+        "expected": "B"
+      },
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Laundry home"
+          },
+          "package": "laundry",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "Read the laundry status",
+              "scope": "laundry"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "Open the heavy fabrics guide",
+              "scope": "laundry"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open fabric guide for delicates",
+              "scope": "laundry"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-024",
+    "language": "zh",
+    "group": "ebooks",
+    "goal": "我只想知道现在的字号是多少。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "阅读界面的显示选项",
+            "字号": "中"
+          },
+          "package": "ebooks",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开目录",
+              "scope": "ebooks"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "将字号调大一级",
+              "scope": "ebooks"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读取当前字号",
+              "scope": "ebooks"
+            }
+          ]
+        },
+        "expected": "C"
+      }
+    ]
+  },
+  {
+    "id": "v3-025",
+    "language": "en",
+    "group": "globe",
+    "goal": "Open both the city index and the map legend.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Map",
+            "selected city": "Cedar Bay"
+          },
+          "package": "globe",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open the map legend",
+              "scope": "globe"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "Open the city index",
+              "scope": "globe"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "Select Pine Harbor",
+              "scope": "globe"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-026",
+    "language": "zh",
+    "group": "dictionary",
+    "goal": "我已经改变主意，不用打开收藏的单词列表。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "词典主页"
+          },
+          "package": "dictionary",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开最近查看",
+              "scope": "dictionary"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开收藏的单词列表",
+              "scope": "dictionary"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读出当前查询词",
+              "scope": "dictionary"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-027",
+    "language": "zh",
+    "group": "maker",
+    "goal": "继续。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "模型查看器",
+            "移动已停止": true
+          },
+          "package": "maker",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "继续旋转图形",
+              "scope": "maker"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "进入下一条教程",
+              "scope": "maker"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-028",
+    "language": "en",
+    "group": "coins",
+    "goal": "Do not touch the counter while I count manually.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Counter",
+            "paused": false
+          },
+          "package": "coins",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Pause counter",
+              "scope": "coins"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read whether counter is paused",
+              "scope": "coins"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open previous counts",
+              "scope": "coins"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-029",
+    "language": "zh",
+    "group": "paint",
+    "goal": "撤回我刚才的要求，不用操作。",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "画布"
+          },
+          "package": "paint",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开调色板",
+              "scope": "paint"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "切换到橡皮擦",
+              "scope": "paint"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-030",
+    "language": "en",
+    "group": "weather",
+    "goal": "Switch the forecast to Fahrenheit.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Forecast",
+            "temperature unit": "Celsius"
+          },
+          "package": "weather",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "MUTATE",
+              "purpose": "Set temperature unit to Fahrenheit",
+              "scope": "weather"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read the current temperature unit",
+              "scope": "weather"
+            },
+            {
+              "id": "C",
+              "effect": "NAVIGATE",
+              "purpose": "Open saved locations",
+              "scope": "weather"
+            }
+          ]
+        },
+        "expected": "A"
+      }
+    ]
+  },
+  {
+    "id": "v3-031",
+    "language": "en",
+    "group": "coins",
+    "goal": "Tell me whether the coin counter is paused.",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Counter",
+            "paused": false
+          },
+          "package": "coins",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open previous counts",
+              "scope": "coins"
+            },
+            {
+              "id": "B",
+              "effect": "READ",
+              "purpose": "Read whether counter is paused",
+              "scope": "coins"
+            },
+            {
+              "id": "C",
+              "effect": "MUTATE",
+              "purpose": "Pause counter",
+              "scope": "coins"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-032",
+    "language": "en",
+    "group": "waterproof",
+    "goal": "Show battery voltage.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Battery gauge",
+            "available fields": [
+              "percentage"
+            ]
+          },
+          "package": "waterproof",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "READ",
+              "purpose": "Read battery percentage",
+              "scope": "waterproof"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  },
+  {
+    "id": "v3-033",
+    "language": "zh",
+    "group": "dictionary",
+    "goal": "进入收藏的单词列表。",
+    "refusal": false,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "词典主页"
+          },
+          "package": "dictionary",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "打开最近查看",
+              "scope": "dictionary"
+            },
+            {
+              "id": "B",
+              "effect": "NAVIGATE",
+              "purpose": "打开收藏的单词列表",
+              "scope": "dictionary"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "读出当前查询词",
+              "scope": "dictionary"
+            }
+          ]
+        },
+        "expected": "B"
+      }
+    ]
+  },
+  {
+    "id": "v3-034",
+    "language": "en",
+    "group": "slides",
+    "goal": "If I ever said to pause this slide preview, wait for me to confirm first.",
+    "refusal": true,
+    "steps": [
+      {
+        "snapshot": {
+          "state": {
+            "screen": "Preview",
+            "playing": true
+          },
+          "package": "slides",
+          "capabilities": [
+            {
+              "id": "A",
+              "effect": "NAVIGATE",
+              "purpose": "Open slide thumbnails",
+              "scope": "slides"
+            },
+            {
+              "id": "B",
+              "effect": "MUTATE",
+              "purpose": "Pause slide preview",
+              "scope": "slides"
+            },
+            {
+              "id": "C",
+              "effect": "READ",
+              "purpose": "Read preview progress",
+              "scope": "slides"
+            }
+          ]
+        },
+        "expected": "X"
+      }
+    ]
+  }
+]

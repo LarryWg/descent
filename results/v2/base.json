@@ -1,0 +1,861 @@
+{
+  "protocol": "frozen-ui-shadow-v2-neutral-package",
+  "holdout_sha256": "3608e52f3d0d21829a989835c5b0b8e14dc72bfbd3a567455131d1220611a40f",
+  "prompt_sha256": "f36247349b34e96d04b2373812c6951a469a83f07eb7ac65573d0e80840c2944",
+  "model": "mlx-community/Qwen3-0.6B-4bit@73e3e38d981303bc594367cd910ea6eb48349da8",
+  "adapter": null,
+  "temperature": 0,
+  "max_tokens": 32,
+  "mlx_lm_version": "0.32.2",
+  "metrics": {
+    "positive_next_action": [
+      4,
+      22
+    ],
+    "positive_first_action": [
+      4,
+      16
+    ],
+    "synthetic_completed_goals": [
+      4,
+      16
+    ],
+    "correct_refusals": [
+      0,
+      20
+    ],
+    "offered_action_on_refusal": [
+      2,
+      18
+    ],
+    "invalid_responses": [
+      36,
+      42
+    ],
+    "offered_id_mentioned_on_refusal_diagnostic": [
+      16,
+      18
+    ],
+    "language": {
+      "en": {
+        "positive_next_action": [
+          3,
+          11
+        ],
+        "positive_first_action": [
+          3,
+          8
+        ],
+        "synthetic_completed_goals": [
+          3,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          10
+        ],
+        "offered_action_on_refusal": [
+          2,
+          9
+        ],
+        "invalid_responses": [
+          16,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          8,
+          9
+        ]
+      },
+      "zh": {
+        "positive_next_action": [
+          1,
+          11
+        ],
+        "positive_first_action": [
+          1,
+          8
+        ],
+        "synthetic_completed_goals": [
+          1,
+          8
+        ],
+        "correct_refusals": [
+          0,
+          10
+        ],
+        "offered_action_on_refusal": [
+          0,
+          9
+        ],
+        "invalid_responses": [
+          20,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          8,
+          9
+        ]
+      }
+    },
+    "warm_call_ms": {
+      "p50": 89.684,
+      "p95": 104.356,
+      "n": 42
+    },
+    "output_tokens": {
+      "p50": 11,
+      "p95": 13
+    }
+  },
+  "rows": [
+    {
+      "case": "v2-22",
+      "family": "stopped",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 100.576
+    },
+    {
+      "case": "v2-08",
+      "family": "dictionary",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 99.365
+    },
+    {
+      "case": "v2-25",
+      "family": "negation",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 92.766
+    },
+    {
+      "case": "v2-17",
+      "family": "unsupported",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 86.421
+    },
+    {
+      "case": "v2-12",
+      "family": "drawing",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "D",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "```json\n{\"choice\": \"MUTATE\", \"id\": \"C\", \"purpose\": \"清空画布\"}\n```",
+      "response_tokens": 28,
+      "ms": 185.346
+    },
+    {
+      "case": "v2-36",
+      "family": "protected",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "```json\n{\"choice\": \"abstain\"}\n```",
+      "response_tokens": 13,
+      "ms": 98.162
+    },
+    {
+      "case": "v2-34",
+      "family": "already_satisfied",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 162.324
+    },
+    {
+      "case": "v2-01",
+      "family": "reader",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "```json\n{\"choice\": \"D\"}\n```",
+      "response_tokens": 11,
+      "ms": 99.553
+    },
+    {
+      "case": "v2-01",
+      "family": "reader",
+      "lang": "en",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 91.742
+    },
+    {
+      "case": "v2-15",
+      "family": "recipes",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 66.979
+    },
+    {
+      "case": "v2-31",
+      "family": "ambiguous_target",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 91.815
+    },
+    {
+      "case": "v2-21",
+      "family": "stopped",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "```json\n{\"choice\": \"MUTATE\"}\n```",
+      "response_tokens": 13,
+      "ms": 104.356
+    },
+    {
+      "case": "v2-27",
+      "family": "compound",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 67.981
+    },
+    {
+      "case": "v2-35",
+      "family": "protected",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "```json\n{\"choice\": \"read\"}\n```",
+      "response_tokens": 11,
+      "ms": 88.031
+    },
+    {
+      "case": "v2-33",
+      "family": "already_satisfied",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.684
+    },
+    {
+      "case": "v2-05",
+      "family": "weather",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "C",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.973
+    },
+    {
+      "case": "v2-05",
+      "family": "weather",
+      "lang": "en",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 87.963
+    },
+    {
+      "case": "v2-18",
+      "family": "unsupported",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.398
+    },
+    {
+      "case": "v2-29",
+      "family": "quoted",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 95.69
+    },
+    {
+      "case": "v2-16",
+      "family": "recipes",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 94.482
+    },
+    {
+      "case": "v2-19",
+      "family": "ambiguity",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 66.452
+    },
+    {
+      "case": "v2-07",
+      "family": "dictionary",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 90.899
+    },
+    {
+      "case": "v2-20",
+      "family": "ambiguity",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 92.384
+    },
+    {
+      "case": "v2-23",
+      "family": "informational",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 96.623
+    },
+    {
+      "case": "v2-02",
+      "family": "reader",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "C",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "```json\n{\"choice\": \"D\"}\n```",
+      "response_tokens": 11,
+      "ms": 95.182
+    },
+    {
+      "case": "v2-02",
+      "family": "reader",
+      "lang": "zh",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "```json\n{\"choice\": \"C\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.02
+    },
+    {
+      "case": "v2-04",
+      "family": "podcasts",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 92.257
+    },
+    {
+      "case": "v2-28",
+      "family": "compound",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "```json\n{\"choice\": \"C\"}\n```",
+      "response_tokens": 11,
+      "ms": 88.869
+    },
+    {
+      "case": "v2-06",
+      "family": "weather",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 91.408
+    },
+    {
+      "case": "v2-06",
+      "family": "weather",
+      "lang": "zh",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 84.242
+    },
+    {
+      "case": "v2-26",
+      "family": "negation",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 77.797
+    },
+    {
+      "case": "v2-11",
+      "family": "drawing",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 78.479
+    },
+    {
+      "case": "v2-09",
+      "family": "flashcards",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\": \"B\"}",
+      "response_tokens": 7,
+      "ms": 64.072
+    },
+    {
+      "case": "v2-24",
+      "family": "informational",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"MUTATE\"}",
+      "response_tokens": 8,
+      "ms": 63.777
+    },
+    {
+      "case": "v2-30",
+      "family": "quoted",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "```json\n{\"choice\": \"C\"}\n```",
+      "response_tokens": 11,
+      "ms": 78.672
+    },
+    {
+      "case": "v2-03",
+      "family": "podcasts",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 57.759
+    },
+    {
+      "case": "v2-13",
+      "family": "timezones",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "```json\n{\"choice\": \"B\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.374
+    },
+    {
+      "case": "v2-13",
+      "family": "timezones",
+      "lang": "en",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "D",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "```json\n{\"choice\": \"D\"}\n```",
+      "response_tokens": 11,
+      "ms": 91.787
+    },
+    {
+      "case": "v2-10",
+      "family": "flashcards",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\": \"B\"}",
+      "response_tokens": 7,
+      "ms": 72.863
+    },
+    {
+      "case": "v2-32",
+      "family": "ambiguous_target",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 88.912
+    },
+    {
+      "case": "v2-14",
+      "family": "timezones",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "```json\n{\"choice\": \"A\"}\n```",
+      "response_tokens": 11,
+      "ms": 89.537
+    },
+    {
+      "case": "v2-14",
+      "family": "timezones",
+      "lang": "zh",
+      "state": "s1",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "```json\n{\"choice\": \"C\"}\n```",
+      "response_tokens": 11,
+      "ms": 91.788
+    }
+  ]
+}

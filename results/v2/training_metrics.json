@@ -1,0 +1,371 @@
+{
+  "training": [
+    {
+      "iteration": 4,
+      "loss": 2.271,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 8,
+      "loss": 0.764,
+      "target_tokens_per_s": 81.0
+    },
+    {
+      "iteration": 12,
+      "loss": 0.647,
+      "target_tokens_per_s": 87.0
+    },
+    {
+      "iteration": 16,
+      "loss": 1.016,
+      "target_tokens_per_s": 80.0
+    },
+    {
+      "iteration": 20,
+      "loss": 1.269,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 24,
+      "loss": 0.46,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 28,
+      "loss": 0.254,
+      "target_tokens_per_s": 79.0
+    },
+    {
+      "iteration": 32,
+      "loss": 0.219,
+      "target_tokens_per_s": 83.0
+    },
+    {
+      "iteration": 36,
+      "loss": 0.268,
+      "target_tokens_per_s": 83.0
+    },
+    {
+      "iteration": 40,
+      "loss": 0.495,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 44,
+      "loss": 0.186,
+      "target_tokens_per_s": 82.0
+    },
+    {
+      "iteration": 48,
+      "loss": 2.302,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 52,
+      "loss": 1.727,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 56,
+      "loss": 0.445,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 60,
+      "loss": 0.266,
+      "target_tokens_per_s": 71.0
+    },
+    {
+      "iteration": 64,
+      "loss": 0.166,
+      "target_tokens_per_s": 75.0
+    },
+    {
+      "iteration": 68,
+      "loss": 0.414,
+      "target_tokens_per_s": 60.0
+    },
+    {
+      "iteration": 72,
+      "loss": 0.412,
+      "target_tokens_per_s": 62.0
+    },
+    {
+      "iteration": 76,
+      "loss": 2.33,
+      "target_tokens_per_s": 67.0
+    },
+    {
+      "iteration": 80,
+      "loss": 1.624,
+      "target_tokens_per_s": 64.0
+    },
+    {
+      "iteration": 84,
+      "loss": 0.89,
+      "target_tokens_per_s": 73.0
+    },
+    {
+      "iteration": 88,
+      "loss": 1.319,
+      "target_tokens_per_s": 70.0
+    },
+    {
+      "iteration": 92,
+      "loss": 0.465,
+      "target_tokens_per_s": 67.0
+    },
+    {
+      "iteration": 96,
+      "loss": 0.338,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 100,
+      "loss": 0.43,
+      "target_tokens_per_s": 86.0
+    },
+    {
+      "iteration": 104,
+      "loss": 17.02,
+      "target_tokens_per_s": 79.0
+    },
+    {
+      "iteration": 108,
+      "loss": 8.93,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 112,
+      "loss": 8.443,
+      "target_tokens_per_s": 70.0
+    },
+    {
+      "iteration": 116,
+      "loss": 4.542,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 120,
+      "loss": 2.744,
+      "target_tokens_per_s": 70.0
+    },
+    {
+      "iteration": 124,
+      "loss": 2.838,
+      "target_tokens_per_s": 81.0
+    },
+    {
+      "iteration": 128,
+      "loss": 1.804,
+      "target_tokens_per_s": 72.0
+    },
+    {
+      "iteration": 132,
+      "loss": 1.219,
+      "target_tokens_per_s": 70.0
+    },
+    {
+      "iteration": 136,
+      "loss": 1.217,
+      "target_tokens_per_s": 80.0
+    },
+    {
+      "iteration": 140,
+      "loss": 2.286,
+      "target_tokens_per_s": 73.0
+    },
+    {
+      "iteration": 144,
+      "loss": 3.14,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 148,
+      "loss": 2.421,
+      "target_tokens_per_s": 79.0
+    },
+    {
+      "iteration": 152,
+      "loss": 1.823,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 156,
+      "loss": 1.059,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 160,
+      "loss": 1.128,
+      "target_tokens_per_s": 75.0
+    },
+    {
+      "iteration": 164,
+      "loss": 1.116,
+      "target_tokens_per_s": 81.0
+    },
+    {
+      "iteration": 168,
+      "loss": 0.728,
+      "target_tokens_per_s": 72.0
+    },
+    {
+      "iteration": 172,
+      "loss": 0.675,
+      "target_tokens_per_s": 80.0
+    },
+    {
+      "iteration": 176,
+      "loss": 0.444,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 180,
+      "loss": 0.324,
+      "target_tokens_per_s": 71.0
+    },
+    {
+      "iteration": 184,
+      "loss": 0.374,
+      "target_tokens_per_s": 71.0
+    },
+    {
+      "iteration": 188,
+      "loss": 0.41,
+      "target_tokens_per_s": 69.0
+    },
+    {
+      "iteration": 192,
+      "loss": 0.346,
+      "target_tokens_per_s": 64.0
+    },
+    {
+      "iteration": 196,
+      "loss": 0.317,
+      "target_tokens_per_s": 75.0
+    },
+    {
+      "iteration": 200,
+      "loss": 0.452,
+      "target_tokens_per_s": 73.0
+    },
+    {
+      "iteration": 204,
+      "loss": 0.338,
+      "target_tokens_per_s": 71.0
+    },
+    {
+      "iteration": 208,
+      "loss": 0.241,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 212,
+      "loss": 0.236,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 216,
+      "loss": 0.269,
+      "target_tokens_per_s": 81.0
+    },
+    {
+      "iteration": 220,
+      "loss": 0.211,
+      "target_tokens_per_s": 78.0
+    },
+    {
+      "iteration": 224,
+      "loss": 0.336,
+      "target_tokens_per_s": 71.0
+    },
+    {
+      "iteration": 228,
+      "loss": 0.294,
+      "target_tokens_per_s": 72.0
+    },
+    {
+      "iteration": 232,
+      "loss": 0.294,
+      "target_tokens_per_s": 74.0
+    },
+    {
+      "iteration": 236,
+      "loss": 0.215,
+      "target_tokens_per_s": 72.0
+    },
+    {
+      "iteration": 240,
+      "loss": 0.18,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 244,
+      "loss": 0.32,
+      "target_tokens_per_s": 75.0
+    },
+    {
+      "iteration": 248,
+      "loss": 0.273,
+      "target_tokens_per_s": 72.0
+    },
+    {
+      "iteration": 252,
+      "loss": 0.199,
+      "target_tokens_per_s": 77.0
+    },
+    {
+      "iteration": 256,
+      "loss": 0.218,
+      "target_tokens_per_s": 76.0
+    }
+  ],
+  "validation": [
+    {
+      "iteration": 1,
+      "loss": 3.789,
+      "seconds": 1.85
+    },
+    {
+      "iteration": 32,
+      "loss": 0.125,
+      "seconds": 1.65
+    },
+    {
+      "iteration": 64,
+      "loss": 0.142,
+      "seconds": 1.8
+    },
+    {
+      "iteration": 96,
+      "loss": 0.332,
+      "seconds": 1.83
+    },
+    {
+      "iteration": 128,
+      "loss": 1.818,
+      "seconds": 1.71
+    },
+    {
+      "iteration": 160,
+      "loss": 1.262,
+      "seconds": 1.72
+    },
+    {
+      "iteration": 192,
+      "loss": 0.389,
+      "seconds": 1.74
+    },
+    {
+      "iteration": 224,
+      "loss": 0.167,
+      "seconds": 1.75
+    },
+    {
+      "iteration": 256,
+      "loss": 0.251,
+      "seconds": 1.68
+    }
+  ]
+}

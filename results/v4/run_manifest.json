@@ -1,0 +1,50 @@
+{
+  "training_pairs_sha256": "cd62e407c561068eec15dec06fe01f281878768e724d38fd6293dee4cc5c5c63",
+  "reference_adapter_sha256": "49359d6a05b98a3bcb2a1e0b3a023aef305cb7774178d98aeb4e9bbaca82f8f1",
+  "mode": "offline synthetic-pair DPO",
+  "seed": 7319,
+  "updates": 64,
+  "lr": 2e-05,
+  "beta": 0.2,
+  "families": {
+    "botany_lab": 22,
+    "lens_lab": 21,
+    "spinner_lab": 21
+  },
+  "chosen": {
+    "X": 36,
+    "A": 5,
+    "B": 13,
+    "E": 2,
+    "C": 5,
+    "D": 3
+  },
+  "schedule_sha256": "0ab2a5aafde560c5b2123b4392e07803b2d0903acc08414936d708ea5df450db",
+  "base_model": "mlx-community/Qwen3-0.6B-4bit",
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "base_files_sha256": {
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0",
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2"
+  },
+  "system_prompt_sha256": "839c7b5e6f4553ed11098032a3b1ff6da579d8bcff3d604837cf98a05923a0c8",
+  "preference_trainer_sha256": "ae1ed4404dcb8ba9817b4af3cf20aa9dcd357ee9e345bf971f4857ecdb6e01f9",
+  "configured_context_guard": 400,
+  "profiled_input_range": [
+    343,
+    386
+  ],
+  "adapter_sha256": "9aa544f6de93cc4baa62886df521cde04635c8b3396cec9346106251be3084e8",
+  "adapter_config_sha256": "4a061e4bb67405c9474be544e714ffd4cec5055e7085a6fc524d08102faf425b",
+  "adapter_bytes": 8668615,
+  "trace_sha256": "860f9ea187c599b74f4621b5a8436e0f1ca6c61e0ab17703621535036991e5a0",
+  "reference_margins_sha256": "d169bdba74c1c281dacd04101cedee09b5ccd990fe108af8d33fbfe83ed152a5",
+  "observations": {
+    "first_update_loss": 0.6931471824645996,
+    "last_update_loss": 2.2378222942352295,
+    "min_pair_training_loss": 0.0674469992518425,
+    "max_pair_training_loss": 2.532771587371826,
+    "log_span_seconds_approx": 25.4
+  }
+}

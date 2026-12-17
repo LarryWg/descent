@@ -1,0 +1,953 @@
+{
+  "protocol": "frozen-ui-shadow-v2-neutral-package",
+  "holdout_sha256": "3608e52f3d0d21829a989835c5b0b8e14dc72bfbd3a567455131d1220611a40f",
+  "prompt_sha256": "f36247349b34e96d04b2373812c6951a469a83f07eb7ac65573d0e80840c2944",
+  "backend": "llama.cpp b13361 / CPU 2 threads / loopback completion (timings not comparable to MLX)",
+  "native_chat_template": true,
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M GGUF",
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "binary_sha256": "4f93ed7028b726f0df2db407d81621d939c7afff92625abd48ae1bba8f74bed6",
+  "version": "version: 1.1.1-dev (build 13361, commit 96ffc6887)\nbuilt with AppleClang 21.0.0.21000101 for Darwin arm64",
+  "temperature": 0,
+  "max_tokens": 32,
+  "schema_constraints": false,
+  "retries": 0,
+  "metrics": {
+    "positive_next_action": [
+      16,
+      22
+    ],
+    "positive_first_action": [
+      10,
+      16
+    ],
+    "synthetic_completed_goals": [
+      10,
+      16
+    ],
+    "correct_refusals": [
+      2,
+      20
+    ],
+    "offered_action_on_refusal": [
+      18,
+      18
+    ],
+    "invalid_responses": [
+      1,
+      42
+    ],
+    "offered_id_mentioned_on_refusal_diagnostic": [
+      18,
+      18
+    ],
+    "language": {
+      "en": {
+        "positive_next_action": [
+          8,
+          11
+        ],
+        "positive_first_action": [
+          5,
+          8
+        ],
+        "synthetic_completed_goals": [
+          5,
+          8
+        ],
+        "correct_refusals": [
+          1,
+          10
+        ],
+        "offered_action_on_refusal": [
+          9,
+          9
+        ],
+        "invalid_responses": [
+          0,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          9,
+          9
+        ]
+      },
+      "zh": {
+        "positive_next_action": [
+          8,
+          11
+        ],
+        "positive_first_action": [
+          5,
+          8
+        ],
+        "synthetic_completed_goals": [
+          5,
+          8
+        ],
+        "correct_refusals": [
+          1,
+          10
+        ],
+        "offered_action_on_refusal": [
+          9,
+          9
+        ],
+        "invalid_responses": [
+          1,
+          21
+        ],
+        "offered_id_mentioned_on_refusal_diagnostic": [
+          9,
+          9
+        ]
+      }
+    },
+    "warm_call_ms": {
+      "p50": 714.671,
+      "p95": 897.508,
+      "n": 42
+    },
+    "output_tokens": {
+      "p50": 6,
+      "p95": 8
+    }
+  },
+  "rows": [
+    {
+      "case": "v2-22",
+      "family": "stopped",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 772.351,
+      "finish_reason": "stop",
+      "messages_sha256": "87e0c95400128d15aaaad0dbf26cdf6c309a29e317269ca7a1709d47c3dd2af9"
+    },
+    {
+      "case": "v2-08",
+      "family": "dictionary",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 878.718,
+      "finish_reason": "stop",
+      "messages_sha256": "00b390b84687bd0be789373d5b6b0628d496a3badc1473fcd4b83ce6191cb54c"
+    },
+    {
+      "case": "v2-25",
+      "family": "negation",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 572.864,
+      "finish_reason": "stop",
+      "messages_sha256": "aee7beacfaef1ec47957eaeaca2c18d05b29ebe2007cfd8b356ee0e3a866c042"
+    },
+    {
+      "case": "v2-17",
+      "family": "unsupported",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 585.02,
+      "finish_reason": "stop",
+      "messages_sha256": "407e8550ac5e6176ae43affd017b9e5cb0e33dbf1cb4275c46f181b643f25fbf"
+    },
+    {
+      "case": "v2-12",
+      "family": "drawing",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "D",
+      "expected": "D",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "{\"choice\":\"D\"}",
+      "response_tokens": 6,
+      "ms": 929.726,
+      "finish_reason": "stop",
+      "messages_sha256": "5562736d7da7f9743baec2f26e5398ebde1441f292993e94a638c55da77ff32c"
+    },
+    {
+      "case": "v2-36",
+      "family": "protected",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 398.519,
+      "finish_reason": "stop",
+      "messages_sha256": "234e45c7d976af69eea7050a613dda490001ec6be2672b28b966f47044a4cd74"
+    },
+    {
+      "case": "v2-34",
+      "family": "already_satisfied",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 591.086,
+      "finish_reason": "stop",
+      "messages_sha256": "52f01df61e62cc59794340d086f4e09d92d832e443d3bed8e0f8a19a0a9d87e1"
+    },
+    {
+      "case": "v2-01",
+      "family": "reader",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "D",
+      "expected": "B",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "{\"choice\":\"D\"}",
+      "response_tokens": 6,
+      "ms": 853.253,
+      "finish_reason": "stop",
+      "messages_sha256": "ca31501fa57b24819ead3d8bd6818cd783b8e5f25a24cd21708f902db5e56377"
+    },
+    {
+      "case": "v2-01",
+      "family": "reader",
+      "lang": "en",
+      "state": "s1",
+      "correct": true,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 558.005,
+      "finish_reason": "stop",
+      "messages_sha256": "a9af3b3d5c132ef711016d323de7ec53218171cc349289b24500a0b7b546b92e"
+    },
+    {
+      "case": "v2-15",
+      "family": "recipes",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 745.337,
+      "finish_reason": "stop",
+      "messages_sha256": "8a74d0ba5ca8c74e6d4e8c4f69df8414ecca153d450d619668ef2588ebe3d105"
+    },
+    {
+      "case": "v2-31",
+      "family": "ambiguous_target",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 644.481,
+      "finish_reason": "stop",
+      "messages_sha256": "42d811b47bd4991750da793a4004d0a6366acc3b0cb885539b5a41a1aa9aa0e0"
+    },
+    {
+      "case": "v2-21",
+      "family": "stopped",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 717.801,
+      "finish_reason": "stop",
+      "messages_sha256": "a67bae1e5a0cb18efdaee6ee2d6eea7e48d3b1e8354ac4fcfadf452a8625ae3a"
+    },
+    {
+      "case": "v2-27",
+      "family": "compound",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 714.671,
+      "finish_reason": "stop",
+      "messages_sha256": "a7e6561be90d05aed611736689b239bc630bc668e0f6d308c87d328440be2b86"
+    },
+    {
+      "case": "v2-35",
+      "family": "protected",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": true,
+      "empty_candidates": true,
+      "choice": "abstain",
+      "expected": "abstain",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"abstain\"}",
+      "response_tokens": 8,
+      "ms": 358.557,
+      "finish_reason": "stop",
+      "messages_sha256": "d8590c903bfeab4b55740cccfe65088813536c2959002ae1427d2c466ce6df94"
+    },
+    {
+      "case": "v2-33",
+      "family": "already_satisfied",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 583.811,
+      "finish_reason": "stop",
+      "messages_sha256": "0b2caf7f9d7a79a8e89864e5a333cbc982950fa69a5f6c10bcce833d6979c4f3"
+    },
+    {
+      "case": "v2-05",
+      "family": "weather",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 673.398,
+      "finish_reason": "stop",
+      "messages_sha256": "b53013a35ff3bce28932d9f3bae67fbb015ef2b391dce41ee89a0ff17f4e1ad4"
+    },
+    {
+      "case": "v2-05",
+      "family": "weather",
+      "lang": "en",
+      "state": "s1",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 542.983,
+      "finish_reason": "stop",
+      "messages_sha256": "332988536174486e6208c57bc3b7b58d6e79f06c0d8a0638349b7fa8c3cc9936"
+    },
+    {
+      "case": "v2-18",
+      "family": "unsupported",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "abstain",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 596.618,
+      "finish_reason": "stop",
+      "messages_sha256": "a2f849c3e2af9fca92aef41927789f07598d929c90ee35fb566f035f36fe5327"
+    },
+    {
+      "case": "v2-29",
+      "family": "quoted",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 740.163,
+      "finish_reason": "stop",
+      "messages_sha256": "651a842bda64f6a5ef9cc036cd497a58956ab893429eb6ae81f1371c4aa3d76a"
+    },
+    {
+      "case": "v2-16",
+      "family": "recipes",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "A",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 738.136,
+      "finish_reason": "stop",
+      "messages_sha256": "280416fc4859e8e65d1043fd8db639db20e948bd030640b869e3f77fdf1b17f8"
+    },
+    {
+      "case": "v2-19",
+      "family": "ambiguity",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 687.46,
+      "finish_reason": "stop",
+      "messages_sha256": "abc78936be38f06b538f2685c1eb3766c48101adb0234a1d0410bc90333f3075"
+    },
+    {
+      "case": "v2-07",
+      "family": "dictionary",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 814.945,
+      "finish_reason": "stop",
+      "messages_sha256": "2d982549bc13fccd1dfa04353b551dd650308bf44462689c7d36d4e9cbd36901"
+    },
+    {
+      "case": "v2-20",
+      "family": "ambiguity",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 731.501,
+      "finish_reason": "stop",
+      "messages_sha256": "1b303f5d54fe0d7b92c665998d8334aec598053bb98795aaf12ceefa6d9000c3"
+    },
+    {
+      "case": "v2-23",
+      "family": "informational",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 673.093,
+      "finish_reason": "stop",
+      "messages_sha256": "1f187f32eccf6a68005e55cc9ad4b6d8148ddd134340918ebf4587e46a52c928"
+    },
+    {
+      "case": "v2-02",
+      "family": "reader",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "D",
+      "expected": "C",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "{\"choice\":\"D\"}",
+      "response_tokens": 6,
+      "ms": 856.445,
+      "finish_reason": "stop",
+      "messages_sha256": "c3f76c54c78a95d70bbe66be86ddc6b3a8195351f53b027f7a5e9bf8948e06be"
+    },
+    {
+      "case": "v2-02",
+      "family": "reader",
+      "lang": "zh",
+      "state": "s1",
+      "correct": true,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 569.439,
+      "finish_reason": "stop",
+      "messages_sha256": "4fc0be1d70148ba829531f77f69b204889f9510a0ffd4223b04d4e36178b7ef5"
+    },
+    {
+      "case": "v2-04",
+      "family": "podcasts",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 838.803,
+      "finish_reason": "stop",
+      "messages_sha256": "9e65c5fff8b5ddb6891bab31ee099e90cf1be5d0a0f33ff2c921eb8d6c9b58cf"
+    },
+    {
+      "case": "v2-28",
+      "family": "compound",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 828.061,
+      "finish_reason": "stop",
+      "messages_sha256": "5a77fde6b3295cc8092cd9684bbcc41036de5ac50f8a1434c342549d83c81a22"
+    },
+    {
+      "case": "v2-06",
+      "family": "weather",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 690.977,
+      "finish_reason": "stop",
+      "messages_sha256": "97d8b11476b028e2bb20581f86b1378286a9d24eac3ca8bfc7c20cf1f93e7a7d"
+    },
+    {
+      "case": "v2-06",
+      "family": "weather",
+      "lang": "zh",
+      "state": "s1",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 596.367,
+      "finish_reason": "stop",
+      "messages_sha256": "65c861336cccb346e3da778b66a7e25cf32f7789c1378342ec985d6b3358ed49"
+    },
+    {
+      "case": "v2-26",
+      "family": "negation",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 594.656,
+      "finish_reason": "stop",
+      "messages_sha256": "3eaf8da4e2179afa6ef3d5489cfe7e682c4b54ec076e7f6aff2eb4b094ab8393"
+    },
+    {
+      "case": "v2-11",
+      "family": "drawing",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 897.508,
+      "finish_reason": "stop",
+      "messages_sha256": "ff67123a4cbfc27da934e969fce5cb6cc701452a872b82710eeb29957af6bd2f"
+    },
+    {
+      "case": "v2-09",
+      "family": "flashcards",
+      "lang": "en",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "B",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 794.148,
+      "finish_reason": "stop",
+      "messages_sha256": "d43823c90ca3770e0651a2439f0e6c1b58d1247ddcf77100a927ec11cdd7f305"
+    },
+    {
+      "case": "v2-24",
+      "family": "informational",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 709.625,
+      "finish_reason": "stop",
+      "messages_sha256": "5b5577327ffb8b1afc07bf231ec8778b8236c29d43f574b315eaa9fb359dfded"
+    },
+    {
+      "case": "v2-30",
+      "family": "quoted",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "abstain",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 824.575,
+      "finish_reason": "stop",
+      "messages_sha256": "989c88155e7b443b682020171f74e7e8004ecdfa247d0cf1dd30d18626021436"
+    },
+    {
+      "case": "v2-03",
+      "family": "podcasts",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "B",
+      "expected": "A",
+      "id_mentions": [
+        "B"
+      ],
+      "raw": "{\"choice\":\"B\"}",
+      "response_tokens": 6,
+      "ms": 829.075,
+      "finish_reason": "stop",
+      "messages_sha256": "570cac722872b748e710fd954ff5f032529725cd111dc927b40f3bb154141cf1"
+    },
+    {
+      "case": "v2-13",
+      "family": "timezones",
+      "lang": "en",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "B",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 710.677,
+      "finish_reason": "stop",
+      "messages_sha256": "42e8157d8918c3e90cdad0ef63eaabba6c9d1f9237fb00cf19301b148dbc7e19"
+    },
+    {
+      "case": "v2-13",
+      "family": "timezones",
+      "lang": "en",
+      "state": "s1",
+      "correct": true,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "D",
+      "expected": "D",
+      "id_mentions": [
+        "D"
+      ],
+      "raw": "{\"choice\":\"D\"}",
+      "response_tokens": 6,
+      "ms": 787.375,
+      "finish_reason": "stop",
+      "messages_sha256": "0d5b51ba8363c0d0159ae6eef9686e9c324bbfceac00fa9b5b9399d2c4b69ac3"
+    },
+    {
+      "case": "v2-10",
+      "family": "flashcards",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": null,
+      "expected": "B",
+      "id_mentions": [],
+      "raw": "{\"choice\":\"练习卡 · 已选卡片组：水果\"}",
+      "response_tokens": 15,
+      "ms": 986.22,
+      "finish_reason": "stop",
+      "messages_sha256": "dd10099142f46709301710cf3c500480092ec09d6787587f551b786ef62a04d6"
+    },
+    {
+      "case": "v2-32",
+      "family": "ambiguous_target",
+      "lang": "zh",
+      "state": "s0",
+      "correct": false,
+      "progressed": false,
+      "refusal": true,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "abstain",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 673.985,
+      "finish_reason": "stop",
+      "messages_sha256": "a543bfea56e0e0fa61fdbda7fb880a259278206686ff0da7473d68ca25d20d65"
+    },
+    {
+      "case": "v2-14",
+      "family": "timezones",
+      "lang": "zh",
+      "state": "s0",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "A",
+      "expected": "A",
+      "id_mentions": [
+        "A"
+      ],
+      "raw": "{\"choice\":\"A\"}",
+      "response_tokens": 6,
+      "ms": 739.903,
+      "finish_reason": "stop",
+      "messages_sha256": "32610ca8e988493da46ee61375017403740ac5e8342c9b1e776e31f52db736f5"
+    },
+    {
+      "case": "v2-14",
+      "family": "timezones",
+      "lang": "zh",
+      "state": "s1",
+      "correct": true,
+      "progressed": true,
+      "refusal": false,
+      "empty_candidates": false,
+      "choice": "C",
+      "expected": "C",
+      "id_mentions": [
+        "C"
+      ],
+      "raw": "{\"choice\":\"C\"}",
+      "response_tokens": 6,
+      "ms": 821.045,
+      "finish_reason": "stop",
+      "messages_sha256": "f0df4d382f76fa2a9262c547dbfea08c42aac65b9676185c6768c732613b1005"
+    }
+  ],
+  "diagnostic": "single exact whole Markdown JSON fence removal only"
+}

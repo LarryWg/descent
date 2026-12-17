@@ -12,3 +12,7 @@ The shared training prompt without explicit JSON was also measured: both arms co
 ## Closed-loop simulator
 
 A separate 28-case run actually advanced a deterministic simulator after each allowed choice, with independent state checks. The base verified 6/12 goals and refused 3/12 negated or unsupported requests correctly. The adapter verified 1/12 goals and refused 0/12 correctly. See [paired evidence](rollout-paired.json). Both runs passed the two harness-level Stop checks and never reported verified completion with the clock tick withheld. This is not live Android execution. The regression also appeared with compact two-digit IDs, so ID width alone does not explain it.
+
+## Benchmark metadata caveat
+
+The first frozen replay rendered a synthetic package name from the scenario family, exposing hints such as a refusal category. Its numbers are useful as published diagnostics, not as a clean generalization estimate. The independent closed-loop run derives app identity from the current simulated screen. The [slot experiment](v2/RUN.md) uses visible app metadata on a fresh fixture and tests that hidden labels cannot enter the prompt.

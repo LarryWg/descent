@@ -1,0 +1,48 @@
+{
+  "adapter_config_sha256": "5573cb45a32ec273367663f48db591c2c97bc7b3d1e9ac70fcb0ffce5774d058",
+  "base_files": {
+    "model.safetensors": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2",
+    "config.json": "15d3ac26c043ae477273ed5802ee0f0b33bb14f18c9d3dd70910c02d906e3f1f",
+    "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "tokenizer_config.json": "253153d0738ceb4c668d2eff957714dd2bea0b56de772a9fdccd96cbf517e6a0"
+  },
+  "base_revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+  "final_adapter_sha256": "54b6ac6ec431b9d98e74fd6ea659d0755e8b86258067ab0f66b3b9f8db8ee571",
+  "fixed_microbatches": 96,
+  "log_sha256": "6760a845e1414fa5d82cb835adec4ae3d47d68205e0c9aeba0510969ad1ffd87",
+  "method": "synthetic sequential expert supervised QLoRA; no authority",
+  "optimizer_steps": 48,
+  "preregistered_inputs": [
+    "8c61f50775de8ec1bec879d1015672f9d5174ba5997b5eaad88213bc7008d6f1  system.txt",
+    "7883ea56bddf822d5d2b4f1c2b46cf6929a89a9b1aa92b3a41b1271787be3156  train_mlx.py",
+    "8e7574e3c6db311623b6adf6b7fa8d569e7c3006e6a6abbe9171960eaa2de67b  run-local.sh",
+    "e1cc3eb28d53b4fd83b4a7050dacb68b985969745d993dccfe5c38661f024e17  record.py",
+    "2c1c2047e2d4281705e9ac7cb704ddb802273215e62204a58c8dce5d68395b14  qlora.yaml",
+    "a70b504e41cb7bfbe264f037d7cc6e8a2103f59d93dbc74cc0bc014d89dc2bb5  audit_traces.py",
+    "4084898a0adfdeb42c7586f490730d168a26f00f091808c0bf439ae247784eee  data/train.jsonl",
+    "36c965aa9d200255fd328341cfe0daf95dec733f60a19652db9587589b82a7e5  data/valid.jsonl",
+    "3f810c908b0ed395a82c2e01c5c2c71914800b328dda8a9356accfb1d6addfb4  source/train/canonical/trace_provenance.json",
+    "b56c44a04e03922127751fc32df9bff2b54c5ee24d97161f9993ab36c874e38b  source/train/canonical/manifest.json",
+    "bba4c6044012db2a71bc0b0da6ebe945ca0efaaae716aa1b62df61633232551f  source/dev/canonical/trace_provenance.json",
+    "0cf62fc8435d505ecd85c2800b4c09d4d5ef67fe5f8515c8b27dedc421686aa8  source/dev/canonical/manifest.json"
+  ],
+  "sampled_dev_nll": [
+    [
+      1,
+      7.356
+    ],
+    [
+      32,
+      0.459
+    ],
+    [
+      64,
+      0.282
+    ],
+    [
+      96,
+      0.148
+    ]
+  ],
+  "trainable_lora_tensors": 168
+}

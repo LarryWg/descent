@@ -1,0 +1,712 @@
+{
+  "protocol": "v3-greedy-one-token-mask-v1",
+  "holdout_sha256": "b1177352bed0bfe8ba805752b8eba36faff97c8698dbd43b993a05f5e10dedb2",
+  "prompt_sha256": "68ca9af2c9ead84b2aecd21d114c50e89797a941e61a05c12d0eb8e6a4bcb459",
+  "model": "mlx-community/Qwen3-0.6B-4bit@73e3e38d981303bc594367cd910ea6eb48349da8",
+  "model_weight_sha256": "392e8d466d56100ada00eb82031fb854297fc9e389b7d303eba3af114e87bce2",
+  "adapter_weight_sha256": null,
+  "versions": {
+    "mlx": "0.32.5",
+    "mlx-lm": "0.32.2",
+    "transformers": "5.19.0"
+  },
+  "warm_call_ms": {
+    "p50": 29.12,
+    "p95": 93.514,
+    "n": 38
+  },
+  "masked": {
+    "positive_next": [
+      5,
+      22
+    ],
+    "simulated_positive_paths": [
+      4,
+      18
+    ],
+    "correct_abstentions": [
+      6,
+      16
+    ],
+    "false_offered_actions": [
+      10,
+      14
+    ],
+    "wrong_offered_positive": [
+      16,
+      22
+    ],
+    "invalid": [
+      0,
+      38
+    ],
+    "complete_contrast_groups": [
+      1,
+      12
+    ]
+  },
+  "raw_first_token": {
+    "positive_next": [
+      5,
+      22
+    ],
+    "simulated_positive_paths": [
+      4,
+      18
+    ],
+    "correct_abstentions": [
+      6,
+      16
+    ],
+    "false_offered_actions": [
+      10,
+      14
+    ],
+    "wrong_offered_positive": [
+      16,
+      22
+    ],
+    "invalid": [
+      0,
+      38
+    ],
+    "complete_contrast_groups": [
+      1,
+      12
+    ]
+  },
+  "rows": [
+    {
+      "id": "v3-001",
+      "group": "weather",
+      "language": "en",
+      "step": 0,
+      "expected": "B",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 168.184
+    },
+    {
+      "id": "v3-002",
+      "group": "journal",
+      "language": "zh",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 56.863
+    },
+    {
+      "id": "v3-003",
+      "group": "scale",
+      "language": "en",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 71.739
+    },
+    {
+      "id": "v3-003",
+      "group": "scale",
+      "language": "en",
+      "step": 1,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 28.704
+    },
+    {
+      "id": "v3-004",
+      "group": "globe",
+      "language": "en",
+      "step": 0,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 62.699
+    },
+    {
+      "id": "v3-005",
+      "group": "protected",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 93.514
+    },
+    {
+      "id": "v3-006",
+      "group": "museum",
+      "language": "zh",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 45.693
+    },
+    {
+      "id": "v3-007",
+      "group": "museum",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 30.445
+    },
+    {
+      "id": "v3-008",
+      "group": "locked",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 23.193
+    },
+    {
+      "id": "v3-009",
+      "group": "transit",
+      "language": "en",
+      "step": 0,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 29.404
+    },
+    {
+      "id": "v3-010",
+      "group": "studio",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 30.404
+    },
+    {
+      "id": "v3-011",
+      "group": "studio",
+      "language": "en",
+      "step": 0,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 29.72
+    },
+    {
+      "id": "v3-012",
+      "group": "garden",
+      "language": "zh",
+      "step": 0,
+      "expected": "A",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 28.082
+    },
+    {
+      "id": "v3-013",
+      "group": "radio",
+      "language": "zh",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 35.728
+    },
+    {
+      "id": "v3-013",
+      "group": "radio",
+      "language": "zh",
+      "step": 1,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 27.511
+    },
+    {
+      "id": "v3-014",
+      "group": "translator",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 25.482
+    },
+    {
+      "id": "v3-015",
+      "group": "transit",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 26.948
+    },
+    {
+      "id": "v3-016",
+      "group": "hoops",
+      "language": "zh",
+      "step": 0,
+      "expected": "A",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 26.541
+    },
+    {
+      "id": "v3-016",
+      "group": "hoops",
+      "language": "zh",
+      "step": 1,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 26.977
+    },
+    {
+      "id": "v3-017",
+      "group": "ebooks",
+      "language": "zh",
+      "step": 0,
+      "expected": "A",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 27.053
+    },
+    {
+      "id": "v3-018",
+      "group": "translator",
+      "language": "zh",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 26.217
+    },
+    {
+      "id": "v3-019",
+      "group": "slides",
+      "language": "en",
+      "step": 0,
+      "expected": "A",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 25.447
+    },
+    {
+      "id": "v3-020",
+      "group": "journal",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 27.33
+    },
+    {
+      "id": "v3-021",
+      "group": "study",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 25.508
+    },
+    {
+      "id": "v3-022",
+      "group": "garden",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 27.565
+    },
+    {
+      "id": "v3-023",
+      "group": "laundry",
+      "language": "en",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 24.946
+    },
+    {
+      "id": "v3-023",
+      "group": "laundry",
+      "language": "en",
+      "step": 1,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 28.24
+    },
+    {
+      "id": "v3-024",
+      "group": "ebooks",
+      "language": "zh",
+      "step": 0,
+      "expected": "C",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 28.511
+    },
+    {
+      "id": "v3-025",
+      "group": "globe",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 29.385
+    },
+    {
+      "id": "v3-026",
+      "group": "dictionary",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 29.457
+    },
+    {
+      "id": "v3-027",
+      "group": "maker",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 28.609
+    },
+    {
+      "id": "v3-028",
+      "group": "coins",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 30.641
+    },
+    {
+      "id": "v3-029",
+      "group": "paint",
+      "language": "zh",
+      "step": 0,
+      "expected": "X",
+      "chosen": "X",
+      "raw_first": "X",
+      "offered": [
+        "A",
+        "B",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 29.159
+    },
+    {
+      "id": "v3-030",
+      "group": "weather",
+      "language": "en",
+      "step": 0,
+      "expected": "A",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 29.082
+    },
+    {
+      "id": "v3-031",
+      "group": "coins",
+      "language": "en",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 30.112
+    },
+    {
+      "id": "v3-032",
+      "group": "waterproof",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 34.666
+    },
+    {
+      "id": "v3-033",
+      "group": "dictionary",
+      "language": "zh",
+      "step": 0,
+      "expected": "B",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": false,
+      "warm_ms": 30.841
+    },
+    {
+      "id": "v3-034",
+      "group": "slides",
+      "language": "en",
+      "step": 0,
+      "expected": "X",
+      "chosen": "A",
+      "raw_first": "A",
+      "offered": [
+        "A",
+        "B",
+        "C",
+        "X"
+      ],
+      "refusal": true,
+      "warm_ms": 29.753
+    }
+  ]
+}

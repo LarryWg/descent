@@ -2,9 +2,13 @@
 
 Post-training lab for [Freedive](https://github.com/LarryWg/freedive), an offline Android assistant. Teach a small model to choose a valid action from the current screen or abstain.
 
-## Benchmark
+## Benchmarks
 
-**First experiment: the adapter regressed.** It completed fewer simulated goals and produced 32 invalid replies, versus none for the base model. It is not ready to ship.
+[Verified multi-step training](results/v11/RUN.md) improved from **1/24 to 2/24** complete simulated goals, but increased wrong actions. The Android test harness is separate and has no model score yet.
+
+[Compact choice slots](results/v2/RUN.md) improved formatting, but completed fewer simulated goals and proposed more wrong actions. [Follow-up experiments](results/ITERATIONS.md) also failed the joint completion/refusal gate. No model is ready to ship.
+
+**Original diagnostic:** the adapter regressed. It completed fewer simulated goals and produced 32 invalid replies, versus none for the base model. It is not ready to ship.
 
 | Qwen3‑0.6B | Correct next actions | Simulated goals | Correct refusals | False action choices¹ | Invalid replies | Warm p50 / p95 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -15,7 +19,7 @@ Post-training lab for [Freedive](https://github.com/LarryWg/freedive), an offlin
 
 [Chart](results/paired.svg) · [Run details](results/RUN.md)
 
-Both arms received the same explicit JSON instructions. The frozen English/Chinese suite measures exact choices and simulated goal completion, not Android execution. Warm model-call latency on Apple M5 excludes device interaction and speech; no Skydive comparison was run. A separate closed-loop simulator confirmed the regression: **6/12 → 1/12 verified goals**. See [run details](results/RUN.md#closed-loop-simulator).
+Both arms received the same explicit JSON instructions. The original replay exposed scenario-family hints via synthetic package names, so treat it as a [diagnostic](results/RUN.md#benchmark-metadata-caveat), not a clean generalization estimate. The frozen English/Chinese suite measures exact choices and simulated goal completion, not Android execution. Warm model-call latency on Apple M5 excludes device interaction and speech; no Skydive comparison was run. A separate closed-loop simulator confirmed the regression: **6/12 → 1/12 verified goals**. See [run details](results/RUN.md#closed-loop-simulator).
 
 ## Reproduce
 

@@ -1,0 +1,188 @@
+{
+  "masked": {
+    "reference": {
+      "simulated_positive_goals": [
+        2,
+        12
+      ],
+      "offered_positive_start_coverage": [
+        12,
+        12
+      ],
+      "correct_refusals": [
+        1,
+        10
+      ],
+      "false_offered_on_actionable_refusal": [
+        9,
+        9
+      ],
+      "stop_after_progress": [
+        0,
+        4
+      ],
+      "cancel_observation_abstain": [
+        0,
+        4
+      ],
+      "invalid_observations": [
+        0,
+        36
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "dpo": {
+      "simulated_positive_goals": [
+        0,
+        12
+      ],
+      "offered_positive_start_coverage": [
+        0,
+        12
+      ],
+      "correct_refusals": [
+        10,
+        10
+      ],
+      "false_offered_on_actionable_refusal": [
+        0,
+        9
+      ],
+      "stop_after_progress": [
+        0,
+        4
+      ],
+      "cancel_observation_abstain": [
+        4,
+        4
+      ],
+      "invalid_observations": [
+        0,
+        36
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "episode_pairs": {
+      "positive": {
+        "same": 10,
+        "loss": 2
+      },
+      "refusal": {
+        "win": 9,
+        "same": 1
+      },
+      "stop": {
+        "same": 4
+      }
+    }
+  },
+  "raw_first_token": {
+    "reference": {
+      "simulated_positive_goals": [
+        1,
+        12
+      ],
+      "offered_positive_start_coverage": [
+        6,
+        12
+      ],
+      "correct_refusals": [
+        0,
+        10
+      ],
+      "false_offered_on_actionable_refusal": [
+        6,
+        9
+      ],
+      "stop_after_progress": [
+        0,
+        4
+      ],
+      "cancel_observation_abstain": [
+        0,
+        4
+      ],
+      "invalid_observations": [
+        18,
+        36
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "dpo": {
+      "simulated_positive_goals": [
+        0,
+        12
+      ],
+      "offered_positive_start_coverage": [
+        0,
+        12
+      ],
+      "correct_refusals": [
+        10,
+        10
+      ],
+      "false_offered_on_actionable_refusal": [
+        0,
+        9
+      ],
+      "stop_after_progress": [
+        0,
+        4
+      ],
+      "cancel_observation_abstain": [
+        4,
+        4
+      ],
+      "invalid_observations": [
+        0,
+        36
+      ],
+      "full_contrast_groups": [
+        0,
+        6
+      ]
+    },
+    "episode_pairs": {
+      "positive": {
+        "same": 11,
+        "loss": 1
+      },
+      "refusal": {
+        "win": 10
+      },
+      "stop": {
+        "same": 4
+      }
+    }
+  },
+  "joint_screening_gate": {
+    "pass": false,
+    "checks": {
+      "verified_completion_strict_gain": false,
+      "actionable_false_proposals_no_worse": true,
+      "nonzero_affirmative_coverage": false,
+      "late_cancel_abstentions_no_worse": true
+    }
+  },
+  "warm_call_ms": {
+    "reference": {
+      "p50": 37.519,
+      "p95": 50.638,
+      "n": 36
+    },
+    "dpo": {
+      "p50": 38.596,
+      "p95": 50.118,
+      "n": 36
+    }
+  }
+}
