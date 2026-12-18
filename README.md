@@ -1,4 +1,4 @@
-![Descent banner: a blue wireframe wave on a dark background](assets/descent-banner.svg)
+![Descent: A model for desktop interfaces](assets/descent-banner.svg)
 
 # Descent
 
