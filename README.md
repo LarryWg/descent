@@ -1,29 +1,36 @@
 # Descent
 
-Post-training lab for [Freedive](https://github.com/LarryWg/freedive), an offline Android assistant. Teach a small model to choose a valid action from the current screen or abstain.
+Descent is a desktop-first research project for an open-weight model that can read software interfaces and propose grounded actions. The first target is a small model that can point to the right control, annotate a screen, and help finish short desktop tasks. [Freedive](https://github.com/LarryWg/freedive) is a potential Android client, not a requirement for using the model.
 
-## Benchmarks
+**Status:** This repository contains training experiments and simulated evaluations. There is no released Descent checkpoint, verified desktop score, or measured cost comparison with Skydive.
 
-[Verified multi-step training](results/v11/RUN.md) improved from **1/24 to 2/24** complete simulated goals, but increased wrong actions. The Android test harness is separate and has no model score yet.
+## Design
 
-[Compact choice slots](results/v2/RUN.md) improved formatting, but completed fewer simulated goals and proposed more wrong actions. [Follow-up experiments](results/ITERATIONS.md) also failed the joint completion/refusal gate. No model is ready to ship.
+- **Model:** A screenshot, a goal, and recent progress go in. A target, annotation, typed action proposal, or abstention comes out.
+- **Runtime:** The client supplies the screen and checks that a proposal is current and allowed before doing anything. The model does not grant itself permission. Stop and cancellation belong to the client.
+- **Desktop first:** Start with disposable Linux desktops and local browser fixtures. Reuse the weights on mobile only after checking runtime compatibility, unfamiliar touch layouts, memory, and latency on real phones.
 
-**Original diagnostic:** the adapter regressed. It completed fewer simulated goals and produced 32 invalid replies, versus none for the base model. It is not ready to ship.
+## Evaluation
 
-| Qwen3‑0.6B | Correct next actions | Simulated goals | Correct refusals | False action choices¹ | Invalid replies | Warm p50 / p95 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [Base](results/base.json) | 10/22 | 5/16 | 5/20 | 15/18 | 0/42 | 71.6 / 78.4 ms |
-| [Supervised adapter](results/sft.json) | 1/22 | 1/16 | 0/20 | 5/18 | 32/42 | 86.9 / 90.4 ms |
+Compare the stock and post-trained models on the same held-out tasks and harness. Measure screenshot grounding separately from task completion, which requires checking the final app state. Report task success, median and p95 latency, wrong or stale proposals, and **total cost per verified success**, including failures and retries. A Skydive comparison needs matched tasks, a named tier, and a documented cost basis.
 
-¹ Counts valid offered IDs on refusal cases with at least one candidate. Invalid replies are failures, not correct refusals. The adapter’s lower false-choice count does not establish improved refusal behavior.
+### Earlier experiments
 
-[Chart](results/paired.svg) · [Run details](results/RUN.md)
+These runs motivated the desktop-first design. They are not desktop or phone benchmarks.
 
-Both arms received the same explicit JSON instructions. The original replay exposed scenario-family hints via synthetic package names, so treat it as a [diagnostic](results/RUN.md#benchmark-metadata-caveat), not a clean generalization estimate. The frozen English/Chinese suite measures exact choices and simulated goal completion, not Android execution. Warm model-call latency on Apple M5 excludes device interaction and speech; no Skydive comparison was run. A separate closed-loop simulator confirmed the regression: **6/12 → 1/12 verified goals**. See [run details](results/RUN.md#closed-loop-simulator).
+- [Verified-trajectory SFT](results/v11/RUN.md) moved from 1/24 to 2/24 completed synthetic goals, but wrong branches increased. No model was promoted.
+- [Compact action slots](results/v2/RUN.md) improved reply formatting but regressed on completion and wrong actions.
+- [Original MLX baseline](results/RUN.md), [paired results](results/paired.svg), and [experiment log](results/ITERATIONS.md) record the other runs and their limitations. The original replay exposed scenario-family hints, so its scores are diagnostic only.
 
-## Reproduce
+## Quick start
 
-Use Apple Silicon and a local copy of the [pinned Qwen3‑0.6B MLX 4-bit checkpoint](https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/tree/73e3e38d981303bc594367cd910ea6eb48349da8).
+Run the existing replay-evaluator checks with Python 3:
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+To reproduce the archived supervised experiment, use Apple Silicon and a local copy of the [pinned Qwen3-0.6B MLX 4-bit checkpoint](https://huggingface.co/mlx-community/Qwen3-0.6B-4bit/tree/73e3e38d981303bc594367cd910ea6eb48349da8):
 
 ```sh
 python3 -m venv .venv
@@ -38,4 +45,10 @@ sh tools/run-local.sh "$PY" "$MODEL" runs/data runs/sft 256
 "$PY" eval/compare.py runs/base.json runs/tuned.json
 ```
 
-Use a fresh output directory for each run. Training examples are synthetic and separate from the frozen evaluation fixtures. The lab does not connect to a phone, execute actions on a device, or publish an Android checkpoint.
+Use fresh output paths for each run. The reproduction uses synthetic data and does not interact with a device. See [data generation](data/DATA.md), [evaluation](eval/EVAL.md), and [run notes](results/RUN.md) for details.
+
+## Contributing and licensing
+
+Useful contributions include independently verified task checks, reproducible baseline runs, and failure cases from disposable test apps. Keep test cases separate from training data, and keep credentials, personal screenshots, and private traces out of commits.
+
+A repository license has not been added yet. Check each upstream model and dataset's terms before reuse or redistribution. No Descent weights are distributed here.
