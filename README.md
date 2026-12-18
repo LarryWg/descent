@@ -1,3 +1,5 @@
+![Descent cover: a blue wireframe wave on a dark background](assets/descent-cover.png)
+
 # Descent
 
 Descent is a desktop-first research project for an open-weight model that can read software interfaces and propose grounded actions. The first target is a small model that can point to the right control, annotate a screen, and help finish short desktop tasks. [Freedive](https://github.com/LarryWg/freedive) is a potential Android client, not a requirement for using the model.
