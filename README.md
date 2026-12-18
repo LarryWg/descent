@@ -1,4 +1,4 @@
-![Descent cover: a blue wireframe wave on a dark background](assets/descent-cover.png)
+![Descent banner: a blue wireframe wave on a dark background](assets/descent-banner.svg)
 
 # Descent
 
