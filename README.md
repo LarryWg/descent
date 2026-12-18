@@ -1,4 +1,4 @@
-![Descent: A model for desktop interfaces](assets/descent-banner.svg)
+![Descent: A model for desktop interfaces](assets/descent-contours.svg)
 
 # Descent
 
