@@ -1,5 +1,6 @@
 import hashlib
 import json
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -8,6 +9,8 @@ from subprocess import check_output
 
 from generate_preferences import LabEpisode, diagnostics, generate, look, payload
 from simulator import ABSTAIN, Kind, Screen, State
+
+HERE = Path(__file__).resolve().parent
 
 
 class PreferenceTests(unittest.TestCase):
@@ -70,7 +73,7 @@ class PreferenceTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp_dir:
             dirs = [Path(temp_dir)/mark for mark in ("a", "b")]
             for target in dirs:
-                check_output(["python3", "generate_preferences.py", "--out", str(target)])
+                check_output([sys.executable, str(HERE/"generate_preferences.py"), "--out", str(target)])
             left, right = [p.joinpath("preferences.jsonl").read_bytes() for p in dirs]
             self.assertEqual(left, right)
             manifest = json.loads(dirs[0].joinpath("manifest.json").read_text())
