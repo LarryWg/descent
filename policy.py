@@ -39,7 +39,7 @@ def candidates(rows):
     return [None, *valid]
 
 
-def numeric_fields(rows, goal, *, progress=False):
+def aligned_digits(rows, goal):
     """Align named quantities with visible digit positions, without choosing a key."""
     keys = {r[1] for r in rows if "tap" in r[3].split()}
     if not set("123456789").issubset(keys) or len(goal) > 600:
@@ -79,7 +79,14 @@ def numeric_fields(rows, goal, *, progress=False):
             return None
         wanted.append(number[0].zfill(len(value)))
     current = "".join(value for value, _ in fields)
-    desired = "".join(wanted)
+    return current, "".join(wanted)
+
+
+def numeric_fields(rows, goal, *, progress=False):
+    values = aligned_digits(rows, goal)
+    if values is None:
+        return None
+    current, desired = values
     aligned = f"Displayed digits by field: {current}\nGoal digits at the same widths: {desired}"
     if not progress:
         return aligned

@@ -66,6 +66,7 @@ Look for `blind` in the output. It reports 655 matches, 80 gains and 22 losses. 
 | Goal | Start here |
 | --- | --- |
 | Understand how Pip chooses a control | [Policy](policy.py) · [Learning code](learner.py) · [Inference](docs/INFERENCE.md) |
+| Train the compact controller | [Local training](compact/README.md) · [Compact results](compact/RESULTS.md) · [Android runtime](compact/android/README.md) |
 | Train an adapter | [Setup](docs/README.md) · [AndroidControl data](docs/DATA.md) · [8B recipe](docs/TRAINING.md) |
 | Run an Android task | [Descent Lab](training_app/README.md) · [Emulator setup](docs/DEVICE.md) · [Pip integration](docs/PIP.md) |
 | Audit the experiments | [Evaluation protocol](docs/EVALUATION.md) · [Device records](benchmarks/live-summary.json) · [Confirmation studies](benchmarks/README.md#confirmation-studies) |
