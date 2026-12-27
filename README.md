@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/descent.svg" width="100%" alt="Descent · Android agent post-training for Freedive’s Pip">
+  <img src="docs/assets/descent-header.svg" width="100%" alt="Descent">
 </p>
 
 <p align="center">

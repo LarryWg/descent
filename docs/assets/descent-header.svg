@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="248" viewBox="0 0 1280 248" role="img" aria-labelledby="title desc">
+  <title id="title">Descent</title>
+  <desc id="desc">A small pearl cursor rests inside a field of blue contour lines.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1280" height="248" rx="18"/>
+    </clipPath>
+    <linearGradient id="sea">
+      <stop stop-color="#101a29"/>
+      <stop offset="1" stop-color="#16283b"/>
+    </linearGradient>
+    <linearGradient id="depth" x1=".08" x2=".94" y1=".7" y2=".2">
+      <stop stop-color="#7293b8"/>
+      <stop offset="1" stop-color="#86b8c0"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1=".1" x2=".6" y1=".1" y2="1">
+      <stop stop-color="#f2f6fb"/>
+      <stop offset="1" stop-color="#bdcce2"/>
+    </linearGradient>
+    <path id="line" d="M-284 16 C-259 -58 -195 -53 -147 -73 S-89 -143 -4 -124 S72 -67 141 -78 S288 -43 259 24 S119 55 60 92 S-37 167 -103 111 S-313 103 -284 16Z" fill="none" stroke="url(#depth)" stroke-width="1.55" vector-effect="non-scaling-stroke"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="248" fill="url(#sea)"/>
+    <g transform="translate(955 124) rotate(-14)">
+      <use xlink:href="#line" transform="scale(.26 .38) rotate(8)" opacity=".6"/>
+      <use xlink:href="#line" transform="scale(.34 .48) rotate(7)" opacity=".57"/>
+      <use xlink:href="#line" transform="scale(.42 .58) rotate(6)" opacity=".54"/>
+      <use xlink:href="#line" transform="scale(.50 .68) rotate(5)" opacity=".51"/>
+      <use xlink:href="#line" transform="scale(.58 .78) rotate(4)" opacity=".48"/>
+      <use xlink:href="#line" transform="scale(.66 .88) rotate(3)" opacity=".45"/>
+      <use xlink:href="#line" transform="scale(.74 .98) rotate(2)" opacity=".42"/>
+      <use xlink:href="#line" transform="scale(.82 1.08) rotate(1)" opacity=".39"/>
+      <use xlink:href="#line" transform="scale(.90 1.18)" opacity=".36"/>
+      <use xlink:href="#line" transform="scale(.98 1.28) rotate(-1)" opacity=".33"/>
+      <use xlink:href="#line" transform="scale(1.06 1.38) rotate(-2)" opacity=".30"/>
+      <use xlink:href="#line" transform="scale(1.14 1.48) rotate(-3)" opacity=".27"/>
+      <use xlink:href="#line" transform="scale(1.22 1.58) rotate(-4)" opacity=".24"/>
+      <use xlink:href="#line" transform="scale(1.30 1.68) rotate(-5)" opacity=".21"/>
+      <use xlink:href="#line" transform="scale(1.38 1.78) rotate(-6)" opacity=".18"/>
+      <use xlink:href="#line" transform="scale(1.46 1.88) rotate(-7)" opacity=".15"/>
+      <use xlink:href="#line" transform="scale(1.54 1.98) rotate(-8)" opacity=".12"/>
+      <use xlink:href="#line" transform="scale(1.62 2.08) rotate(-9)" opacity=".09"/>
+      <use xlink:href="#line" transform="scale(1.70 2.18) rotate(-10)" opacity=".06"/>
+    </g>
+    <g transform="translate(955 124) rotate(-12) scale(.69)">
+      <path d="M-41 -34 Q-46 -49 -30 -42 L34 -15 C58 -4 44 21 20 19 L10 19 Q5 19 3 26 C-2 51 -25 49 -28 25Z" fill="url(#pearl)"/>
+      <g fill="#243249">
+        <ellipse cx="-16" cy="-9" rx="3.4" ry="4.8"/>
+        <ellipse cx="8" cy="-9" rx="3.4" ry="4.8"/>
+      </g>
+      <path d="M-9 -4 Q-4 2 1 -4" fill="none" stroke="#243249" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <text x="70" y="161" fill="#edf2f7" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="108" font-weight="650" letter-spacing="-3.5">Descent</text>
+  </g>
+</svg>
