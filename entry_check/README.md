@@ -1,5 +1,7 @@
 # Replaying Pip confirmation choices
 
+A fresh checkout includes the [saved balanced model scores](../benchmarks/confirmation/balanced.json). The replay and inference commands below require the separate local experiment bundle.
+
 Use these adapters to inspect proposals for a populated Android form. A proposal has no authority to tap. The original selector and all three research studies remain separate. Read the [results](RESULTS.md) before trying the examples.
 
 ## Check the package without a GPU

@@ -1,5 +1,7 @@
 # Inspect the two-question adapter
 
+A fresh checkout includes the [saved two-question model scores](../benchmarks/confirmation/two-questions.json). The replay and inference commands below require the separate local experiment bundle.
+
 Start with [measured results](RESULTS.md) and the [protocol](PLAN.md). The adapter is experimental. A suggestion cannot grant permission or verify execution. This package contains no Android installer, persistent endpoint or automatic execution.
 
 ## Recheck locally

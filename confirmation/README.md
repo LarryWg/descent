@@ -1,5 +1,7 @@
 # Android form experiment
 
+A fresh checkout includes the [saved form scores](../benchmarks/confirmation/forms.json). The replay and inference commands below require the separate local experiment bundle.
+
 Start with the [results](RESULTS.md) and the [newer entry check](../entry_check/README.md). These are frozen research checkpoints. They are unreliable on incomplete names. No component executes Android actions.
 
 ## Reproduce the decisions

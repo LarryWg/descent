@@ -22,7 +22,7 @@ Enable only Freedive Control under Accessibility. The test requires `adb -s emul
 
 ## Use a warmed model
 
-Run `python3 -m unittest -v test_pip_smoke` in Descent for host checks. They start a local HTTP server with simulated Pip requests and mock all device access.
+Run `python3 -m unittest -v tests.test_pip_smoke` in Descent for host checks. They start a local HTTP server with simulated Pip requests and mock all device access.
 
 Inside an authorized model session call the following from the Descent root. The supplied `policy` must accept one dictionary containing `app`, `goal`, `history`, `rows` and optional `pixels` bytes. Return an integer ID from the current controls or `None`. For a connected Descent `interactive.Session` with version zero, the adapter callback is:
 

@@ -10,7 +10,7 @@ import device_eval
 import lab_data
 import training_app as lab
 from approval import kitchen
-from test_lab_data import visible
+from tests.test_lab_data import visible
 
 
 def answer(uid=None, wait=None):

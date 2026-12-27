@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 import launch_data as launch
 from policy import describe
-from test_android_data import app, control
+from tests.test_android_data import app, control
 
 
 def feature(*values):

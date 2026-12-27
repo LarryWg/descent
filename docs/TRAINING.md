@@ -1,8 +1,8 @@
 # Reproducing the Pip 8B experiments
 
-Start with [the environment](README.md), [public taps](DATA.md), [mixed operations](NAVIGATION.md), [launch choices](LAUNCH.md), [destination pairs](DESTINATIONS.md), [device checks](DEVICE.md) and [the training app](training_app/README.md). Prepare both the navigation and search demonstrations in the training app. Use the default dataset seeds. The training scripts run from the Descent root and charge the active Modal workspace. Check its current credits before launching any stage.
+Start with [the environment](README.md), [public taps](DATA.md), [mixed operations](NAVIGATION.md), [launch choices](LAUNCH.md), [destination pairs](DESTINATIONS.md), [device checks](DEVICE.md) and [the training app](../training_app/README.md). Prepare both the navigation and search demonstrations in the training app. Use the default dataset seeds. The training scripts run from the Descent root and charge the active Modal workspace. Check its current credits before launching any stage.
 
-These commands use new run names. Each stage loads an adapter from the previous stage and starts a fresh optimizer. A run name can be used once. The public Qwen3-VL-8B-Instruct base revision and image dependencies are pinned in [platform_modal.py](platform_modal.py). The original experiments stored predictions, configuration, training IDs, timing and local checkpoints under `runs`. Those folders are excluded from version control.
+These commands use new run names. Each stage loads an adapter from the previous stage and starts a fresh optimizer. A run name can be used once. The public Qwen3-VL-8B-Instruct base revision and image dependencies are pinned in [platform_modal.py](../platform_modal.py). The original experiments stored predictions, configuration, training IDs, timing and local checkpoints under `runs`. Those folders are excluded from version control.
 
 A local replay with images disabled reproduced the selected example IDs and order for all seven supervised stages through the targeted dialog training. Each parent archive matched the digest in its child run. The training commands use images. Random seeds do not guarantee identical GPU weights or emulator screenshots.
 
@@ -84,7 +84,7 @@ python experiment.py repeat-arrival8 --adapter runs/repeat-consent8/sft-1.zip \
   --synthetic-train 288
 ```
 
-For an individual supervised stage, run `python compare.py runs/repeat-arrival8/start runs/repeat-arrival8/sft-1` with the corresponding run name. The first stage used `--no-baseline`, so its only score is `sft-1`. Keep final evaluation separate from development and selection. See [the results](RESULTS.md) for experiments that did not advance to the next stage.
+For an individual supervised stage, run `python compare.py runs/repeat-arrival8/start runs/repeat-arrival8/sft-1` with the corresponding run name. The first stage used `--no-baseline`, so its only score is `sft-1`. Keep final evaluation separate from development and selection. See [the results](../RESULTS.md) for experiments that did not advance to the next stage.
 
 ## Learn from calculator outcomes
 
@@ -133,7 +133,7 @@ Compare the results with `python compare.py runs/repeat-calc-transfer8/start run
 
 ## Rehearse decisions on dialogs, reports and the calculator
 
-Prepare [recorded Android dialogs](training_app/README.md#matched-android-dialogs) and the [calculator demonstrations](CALCULATOR.md). This stage reuses a subset of the newly imported public episodes. It scores the same development states with the parent and candidate, including current control states in mixed prompts. The original run selected 8,903 training decisions.
+Prepare [recorded Android dialogs](../training_app/README.md#matched-android-dialogs) and the [calculator demonstrations](CALCULATOR.md). This stage reuses a subset of the newly imported public episodes. It scores the same development states with the parent and candidate, including current control states in mixed prompts. The original run selected 8,903 training decisions.
 
 ```sh
 python experiment.py repeat-focus8 --adapter runs/repeat-broad8/sft-1.zip --size 8b \
@@ -180,7 +180,7 @@ Use `python compare.py runs/repeat-focus8/sft-1 runs/repeat-polish8/bandit-1`. A
 
 ## Teach when to stop on native reports
 
-Use [the training app](training_app/README.md#android-report-screens) to collect 96 Android report screens. This stage uses all 480 of the associated requests and all 640 paired dialog decisions. The remaining examples include previously used public episodes and recorded tasks. The original run selected 3,180 training decisions.
+Use [the training app](../training_app/README.md#android-report-screens) to collect 96 Android report screens. This stage uses all 480 of the associated requests and all 640 paired dialog decisions. The remaining examples include previously used public episodes and recorded tasks. The original run selected 3,180 training decisions.
 
 ```sh
 python experiment.py repeat-reports8 --adapter runs/repeat-polish8/bandit-1.zip \

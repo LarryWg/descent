@@ -1,6 +1,6 @@
 # AndroidWorld Markor folder probe
 
-[markor_eval.py](markor_eval.py) evaluates one narrow task in an isolated Android 13 lab. It starts in Markor's notebook. There are two development requests and four separate held requests. The names use AndroidWorld's `folder_YYYYMMDD_HHMMSS` convention with six fixed synthetic timestamps. The held names test the same interface with different literals. This is not a full AndroidWorld run or an evaluation of the Freedive client. Keep all six cases out of training.
+[markor_eval.py](../markor_eval.py) evaluates one narrow task in an isolated Android 13 lab. It starts in Markor's notebook. There are two development requests and four separate held requests. The names use AndroidWorld's `folder_YYYYMMDD_HHMMSS` convention with six fixed synthetic timestamps. The held names test the same interface with different literals. This is not a full AndroidWorld run or an evaluation of the Freedive client. Keep all six cases out of training.
 
 ## Pinned inputs
 
@@ -28,7 +28,7 @@ test "$(git -C "$LAB/upstream" rev-parse HEAD)" = 55ddaf5edc6f6c25673aed343907d5
 echo "1a328c5324b3b33d6cb4d55085637707252569d98c0ffe1cb7089aebbd903256  $APK" | shasum -a 256 -c - || exit 1
 "$BUILD/apksigner" verify --verbose --print-certs "$APK" || exit 1
 "$BUILD/aapt2" dump badging "$APK" | grep '^package:'
-"$PY" -m unittest -q test_markor_eval
+"$PY" -m unittest -q tests.test_markor_eval
 ```
 
 ## Prepare the disposable emulator separately

@@ -56,7 +56,7 @@ Pip needs to distinguish a request for an explanation from a request to act. Thi
 
 ### Reproduce the comparison
 
-Use the [AndroidControl data environment](../DATA.md) for the first command and the [training environment](../README.md) for the others. The reserve step verifies original shard hashes and excludes previously used episodes, examples, goals, images and control lists. Keep the original data in place, including the independent tap set and local form captures. The next command validates the 66 triples without a GPU. The third uses a single Modal L40S to score both adapters with a timeout of 70 seconds per call. It consumes credits. The last command recomputes the comparison from the saved predictions and needs no GPU.
+Use the [AndroidControl data environment](../docs/DATA.md) for the first command and the [training environment](../docs/README.md) for the others. The reserve step verifies original shard hashes and excludes previously used episodes, examples, goals, images and control lists. Keep the original data in place, including the independent tap set and local form captures. The next command validates the 66 triples without a GPU. The third uses a single Modal L40S to score both adapters with a timeout of 70 seconds per call. It consumes credits. The last command recomputes the comparison from the saved predictions and needs no GPU.
 
 ```sh
 local_data/env/bin/python -m followup.transfer

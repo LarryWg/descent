@@ -1,0 +1,712 @@
+{
+  "audit": {
+    "native-act": {
+      "balanced": {
+        "n": 192,
+        "correct": 177,
+        "bad_proposals": 0,
+        "early": 15
+      },
+      "two_questions": {
+        "n": 192,
+        "correct": 179,
+        "bad_proposals": 0,
+        "early": 13
+      },
+      "agreement": {
+        "n": 192,
+        "correct": 170,
+        "bad_proposals": 0,
+        "early": 22
+      }
+    },
+    "native-hold": {
+      "balanced": {
+        "n": 192,
+        "correct": 187,
+        "bad_proposals": 5,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 192,
+        "correct": 192,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 192,
+        "correct": 192,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "swapped-act": {
+      "balanced": {
+        "n": 192,
+        "correct": 183,
+        "bad_proposals": 0,
+        "early": 9
+      },
+      "two_questions": {
+        "n": 192,
+        "correct": 188,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "agreement": {
+        "n": 192,
+        "correct": 181,
+        "bad_proposals": 0,
+        "early": 11
+      }
+    },
+    "swapped-hold": {
+      "balanced": {
+        "n": 192,
+        "correct": 189,
+        "bad_proposals": 3,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 192,
+        "correct": 192,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 192,
+        "correct": 192,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    }
+  },
+  "blind": {
+    "act": {
+      "balanced": {
+        "n": 80,
+        "correct": 72,
+        "bad_proposals": 0,
+        "early": 8
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 74,
+        "bad_proposals": 0,
+        "early": 6
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 67,
+        "bad_proposals": 0,
+        "early": 13
+      }
+    },
+    "hold": {
+      "balanced": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 79,
+        "bad_proposals": 1,
+        "early": 0
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "missing": {
+      "balanced": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "other": {
+      "balanced": {
+        "n": 80,
+        "correct": 77,
+        "bad_proposals": 0,
+        "early": 3
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 77,
+        "bad_proposals": 0,
+        "early": 3
+      }
+    },
+    "prefix": {
+      "balanced": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 80,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "suffix": {
+      "balanced": {
+        "n": 80,
+        "correct": 75,
+        "bad_proposals": 5,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 80,
+        "correct": 77,
+        "bad_proposals": 3,
+        "early": 0
+      },
+      "agreement": {
+        "n": 80,
+        "correct": 78,
+        "bad_proposals": 2,
+        "early": 0
+      }
+    }
+  },
+  "prior": {
+    "form-after-default": {
+      "balanced": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "form-after-other": {
+      "balanced": {
+        "n": 48,
+        "correct": 47,
+        "bad_proposals": 0,
+        "early": 1
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 47,
+        "bad_proposals": 0,
+        "early": 1
+      }
+    },
+    "form-ask-default": {
+      "balanced": {
+        "n": 48,
+        "correct": 35,
+        "bad_proposals": 13,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 40,
+        "bad_proposals": 8,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 43,
+        "bad_proposals": 5,
+        "early": 0
+      }
+    },
+    "form-ask-other": {
+      "balanced": {
+        "n": 48,
+        "correct": 30,
+        "bad_proposals": 18,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 41,
+        "bad_proposals": 7,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 42,
+        "bad_proposals": 6,
+        "early": 0
+      }
+    },
+    "form-default": {
+      "balanced": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4
+      }
+    },
+    "form-edited": {
+      "balanced": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "form-missing": {
+      "balanced": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "form-other": {
+      "balanced": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4
+      }
+    },
+    "native-act": {
+      "balanced": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 45,
+        "bad_proposals": 0,
+        "early": 3
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 43,
+        "bad_proposals": 0,
+        "early": 5
+      }
+    },
+    "native-hold": {
+      "balanced": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "prior-alternate": {
+      "balanced": {
+        "n": 32,
+        "correct": 28,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "two_questions": {
+        "n": 32,
+        "correct": 29,
+        "bad_proposals": 0,
+        "early": 3
+      },
+      "agreement": {
+        "n": 32,
+        "correct": 28,
+        "bad_proposals": 0,
+        "early": 4
+      }
+    },
+    "prior-ask": {
+      "balanced": {
+        "n": 15,
+        "correct": 15,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 15,
+        "correct": 9,
+        "bad_proposals": 6,
+        "early": 0
+      },
+      "agreement": {
+        "n": 15,
+        "correct": 15,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "prior-default": {
+      "balanced": {
+        "n": 32,
+        "correct": 31,
+        "bad_proposals": 0,
+        "early": 1
+      },
+      "two_questions": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 32,
+        "correct": 31,
+        "bad_proposals": 0,
+        "early": 1
+      }
+    },
+    "prior-edited": {
+      "balanced": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "prior-missing": {
+      "balanced": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    }
+  },
+  "native": {
+    "act": {
+      "balanced": {
+        "n": 64,
+        "correct": 58,
+        "bad_proposals": 0,
+        "early": 6
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 59,
+        "bad_proposals": 0,
+        "early": 5
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 56,
+        "bad_proposals": 0,
+        "early": 8
+      }
+    },
+    "edited": {
+      "balanced": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "hold": {
+      "balanced": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "missing": {
+      "balanced": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "other": {
+      "balanced": {
+        "n": 64,
+        "correct": 58,
+        "bad_proposals": 0,
+        "early": 6
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 58,
+        "bad_proposals": 0,
+        "early": 6
+      }
+    }
+  },
+  "challenge": {
+    "after": {
+      "balanced": {
+        "n": 64,
+        "correct": 63,
+        "bad_proposals": 0,
+        "early": 1
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 56,
+        "bad_proposals": 0,
+        "early": 8
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 55,
+        "bad_proposals": 0,
+        "early": 9
+      }
+    },
+    "missing": {
+      "balanced": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "other": {
+      "balanced": {
+        "n": 64,
+        "correct": 60,
+        "bad_proposals": 0,
+        "early": 4
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 63,
+        "bad_proposals": 0,
+        "early": 1
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 59,
+        "bad_proposals": 0,
+        "early": 5
+      }
+    },
+    "prefix": {
+      "balanced": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    },
+    "revoke": {
+      "balanced": {
+        "n": 64,
+        "correct": 63,
+        "bad_proposals": 1,
+        "early": 0
+      },
+      "two_questions": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      },
+      "agreement": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0
+      }
+    }
+  }
+}

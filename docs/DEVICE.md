@@ -33,9 +33,9 @@ Before running, verify `adb -s emulator-5674 shell getprop sys.boot_completed` r
 ## Capture and verify
 
 ```sh
-python3 -m unittest test_device_eval -v
+python3 -m unittest tests.test_device_eval -v
 python3 -c 'from pathlib import Path
-from test_device_eval import check_emulator
+from tests.test_device_eval import check_emulator
 check_emulator(Path("local_device/controls"))'
 python3 device_eval.py dev
 python3 device_eval.py test

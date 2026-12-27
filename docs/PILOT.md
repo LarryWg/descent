@@ -8,8 +8,8 @@ Train on eight Clock and Settings goals. Evaluate on eight Files and Phone goals
 2. Optimize cross entropy over valid actions for 24 batches of eight.
 3. Continue for 24 batches using the exact expected reward of the one-step policy. The right tap earns one and every other tap earns zero. This contextual bandit has a known reward for every option. It does not test exploration or multi-step credit assignment.
 
-Run the fixture checks with `python3 -m unittest -v test_pilot`. Run `uvx modal run cloud.py` for one billable L4 job with an eight-minute function timeout. For an existing Runpod CUDA environment install the dependencies pinned in cloud.py and run `python pilot.py`. Both paths write results.json and adapters.zip in the current directory. Move previous outputs before rerunning.
+Run the fixture checks with `python3 -m unittest -v tests.test_pilot`. Run `uvx modal run cloud.py` for one billable L4 job with an eight-minute function timeout. For an existing Runpod CUDA environment install the dependencies pinned in cloud.py and run `python pilot.py`. Both paths write results.json and adapters.zip in the current directory. Move previous outputs before rerunning. The recorded first run is stored separately in the benchmark directory.
 
 ## First Modal L4 run
 
-In the [paired outcomes](results.json), the base selected 19/64 correct IDs, SFT selected 53/64 and the reward update selected 55/64. Both additional successes came from missed-call history. All eight saved-number cases still failed. This single run cannot distinguish the effect of the reward objective from extra training. Neither adapter is ready for Pip.
+In the [paired outcomes](../benchmarks/pilot.json), the base selected 19/64 correct IDs, SFT selected 53/64 and the reward update selected 55/64. Both additional successes came from missed-call history. All eight saved-number cases still failed. This single run cannot distinguish the effect of the reward objective from extra training. Neither adapter is ready for Pip.

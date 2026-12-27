@@ -1,5 +1,7 @@
 # Checking when Pip should pause
 
+A fresh checkout includes the [saved timing scores](../benchmarks/confirmation/timing.json). The replay and inference commands below require the separate local experiment bundle.
+
 Pip uses its original visual selector to suggest a control. A second adapter on the same base reads the user request, recent actions and the proposed control label. It can replace a suggestion with a stop. A stop cannot tell Pip whether a task was completed, blocked or awaiting permission. The filter grants no permission, never approves a prompt and never chooses a different control.
 
 The [original protocol](PLAN.md) specifies selection and evaluation. The [extra pass](EXTENSION.md) uses additional form and timing examples after the initial development errors. The fixed visual selector remains separate throughout. These are optional server-side experiments on taps and the form menu in the study. They do not support arbitrary Android intents or execute tool calls.

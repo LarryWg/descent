@@ -14,7 +14,7 @@ Use a single epoch at a learning rate of 0.000003 on 1,368 decisions. The 768 ne
 
 ## Reproduce
 
-Use the [Android lab](../training_app/README.md), the full public training splits, the existing 8B release and the same Python environment as the [original training run](../TRAINING.md). Capture the new synthetic forms on the dedicated Android 15 emulator with the matching lab APK. The first two commands do not use a GPU. The last command launches a single H100 on Modal with a 270-second function timeout and no retries. Check credits first.
+Use the [Android lab](../training_app/README.md), the full public training splits, the existing 8B release and the same Python environment as the [original training run](../docs/TRAINING.md). Capture the new synthetic forms on the dedicated Android 15 emulator with the matching lab APK. The first two commands do not use a GPU. The last command launches a single H100 on Modal with a 270-second function timeout and no retries. Check credits first.
 
 ```sh
 python -m followup.approval

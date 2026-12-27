@@ -13,7 +13,7 @@ from unittest.mock import patch
 from PIL import Image, UnidentifiedImageError
 
 import navigation_data as nav
-from test_android_data import app, control, rect
+from tests.test_android_data import app, control, rect
 
 
 def field(uid=4, **changes):

@@ -9,7 +9,7 @@ Use the six verified [AndroidControl](https://github.com/google-research/google-
 ```sh
 umask 077
 local_data/env/bin/python launch_data.py
-local_data/env/bin/python -m unittest -q test_launch_data
+local_data/env/bin/python -m unittest -q tests.test_launch_data
 ```
 
 The outputs are `train.jsonl`, `dev.jsonl`, `test.jsonl` and a `manifest.json` with split hashes, counts and exclusions. The training source is the approved six-shard tap split. Development uses the original app-based development partition. Test uses only the original approved official test episodes. Official validation contributes exclusions only.

@@ -72,7 +72,7 @@ A long press on C resets the two readouts. A normal tap on C deletes the last di
 
 ## Splits and checks
 
-The 96 training tasks include 32 per operation. Development has eight tasks and the final split has 16. Unordered operand pairs are disjoint across every task. `reference_labels(task)` supplies the exact key sequence including equals for training tasks only. A complete training capture would yield 575 decisions including 96 explicit stops. Use `python3 -m unittest -v test_calculator` for host tests without ADB.
+The 96 training tasks include 32 per operation. Development has eight tasks and the final split has 16. Unordered operand pairs are disjoint across every task. `reference_labels(task)` supplies the exact key sequence including equals for training tasks only. A complete training capture would yield 575 decisions including 96 explicit stops. Use `python3 -m unittest -v tests.test_calculator` for host tests without ADB.
 
 The device smoke check verified four training expressions with real Android input and 461 by 1024 JPEGs. A separate run rejected a typed answer and an obsolete screen, then verified a correction using C. These are environment checks and say nothing about model accuracy.
 

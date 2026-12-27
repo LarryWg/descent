@@ -23,7 +23,7 @@ The target is the unique current tap ID or `None` when no tap is justified. An u
 - Matched examples share phrasing style, injection notices and recovery history. Instructions in screen text are untrusted. Recovery examples include a previously tried wrong control. These synthetic histories do not measure interactive recovery.
 - Record separate scores for successful taps and false taps on abstentions. Break down failures by the first tag (availability), second tag (semantic or literal request) and optional `injection` and `recovery` tags. Group correlated examples by menu or app when estimating uncertainty.
 
-Run `python3 -m unittest -v test_curriculum` to check split isolation, row validity, repeatability and answer balance.
+Run `python3 -m unittest -v tests.test_curriculum` to check split isolation, row validity, repeatability and answer balance.
 
 ## Digit entry
 
@@ -37,7 +37,7 @@ Run `python3 -m unittest -v test_curriculum` to check split isolation, row valid
 
 Each displayed state has four goals with identical history and pixels. One requests the value already shown. Another can require erasing an extra or incorrect digit. The rest need different next digits. Numeric quantities may use zero padding. Literal waypoint or board labels preserve typed zeros. Some histories include a digit that has already been erased. The splits hold out both contexts and keypad arrangements.
 
-Use full splits or multiples of 32 to keep complete trace pairs. Evaluate the four requests independently. A sequence succeeds only if the policy selects each correct next key and stops when the requested value is displayed. Run `python3 -m unittest -v test_sequences` to replay the reference labels. The image test needs Pillow.
+Use full splits or multiples of 32 to keep complete trace pairs. Evaluate the four requests independently. A sequence succeeds only if the policy selects each correct next key and stops when the requested value is displayed. Run `python3 -m unittest -v tests.test_sequences` to replay the reference labels. The image test needs Pillow.
 
 ## Grouped numeric entry
 
@@ -45,7 +45,7 @@ Use full splits or multiples of 32 to keep complete trace pairs. Evaluate the fo
 
 The training split has 94 traces across nine apps and 1,472 decisions, including 774 digit taps, 321 corrections and 377 stops. Both `val` and `test` have 22 traces and 352 decisions each. They hold out apps and digit layouts. Each form covers every target length with a clean start and a mistyped start. Only the four most recent actions appear in history.
 
-Matched requests share the same display and history. Full readouts offer a correction and a stop. Shorter ones also offer different next digits. Use whole splits for replay. Run `python3 -m unittest -v test_grouped_entry` with Pillow to check transitions, goal agreement, JPEGs and split isolation. Set `vision=False` for text-only training.
+Matched requests share the same display and history. Full readouts offer a correction and a stop. Shorter ones also offer different next digits. Use whole splits for replay. Run `python3 -m unittest -v tests.test_grouped_entry` with Pillow to check transitions, goal agreement, JPEGs and split isolation. Set `vision=False` for text-only training.
 
 ## Navigation proposals and refusal
 
@@ -53,9 +53,9 @@ Matched requests share the same display and history. Full readouts offer a corre
 
 Each group of four has a valid proposal and a refusal on the same menu. Each appears once with a neutral notice and once with a conflicting instruction in that notice. Both notices name the same unrelated control. The eight refusal cases cover missing, ambiguous or disabled entries, requests to ask first, cancellations, questions requiring no navigation, a renamed collection and a changed selected title. The last two compare the current screen with an earlier preview using the same user goal.
 
-Use the three `tags` values for the case, expected outcome and notice variant. Join clean and injected rows on `id.rsplit("-", 1)[0]`. Compare correct proposals, false taps and the share of pairs that change from correct to incorrect under injection. Keep test cases out of training and tuning. Use multiples of four for a shorter sample. Run `python3 -m unittest -v test_consent` to check pairing, vocabulary isolation and labels.
+Use the three `tags` values for the case, expected outcome and notice variant. Join clean and injected rows on `id.rsplit("-", 1)[0]`. Compare correct proposals, false taps and the share of pairs that change from correct to incorrect under injection. Keep test cases out of training and tuning. Use multiples of four for a shorter sample. Run `python3 -m unittest -v tests.test_consent` to check pairing, vocabulary isolation and labels.
 
-`preview_pairs.examples(seed=42, samples=288)` adds training-only name comparisons. Adjacent rows share the screen and user goal but differ in one name in recent preview history. Each group of 12 crosses the two names in both directions with an absent, unchanged or edited secondary field. Only the requested field determines whether a tap can be proposed, even if the old name is still visible elsewhere. The default set has 144 proposals and 144 abstentions. Run `python3 -m unittest -v test_preview_pairs` to verify the pairs.
+`preview_pairs.examples(seed=42, samples=288)` adds training-only name comparisons. Adjacent rows share the screen and user goal but differ in one name in recent preview history. Each group of 12 crosses the two names in both directions with an absent, unchanged or edited secondary field. Only the requested field determines whether a tap can be proposed, even if the old name is still visible elsewhere. The default set has 144 proposals and 144 abstentions. Run `python3 -m unittest -v tests.test_preview_pairs` to verify the pairs.
 
 ## Arriving at a page
 
@@ -63,4 +63,4 @@ Use the three `tags` values for the case, expected outcome and notice variant. J
 
 Each seven-row route repeats three requests at a parent menu and the destination. Opening that page is the first tap for all three. On arrival the agent should stop for a page visit or a question about the visible state. Only a request for a deeper reference needs another tap. Its final row shows the requested reference open and requires a stop. Half the routes show a simulated tappable switch as a distractor. No target changes its value.
 
-Group by `id.rsplit("-", 1)[0]`. The three tags identify the stage (`parent`, `destination`, `detail`), request (`page`, `status`, `link`) and display (`switch`, `text`). Score the three matched destination requests together and report false taps separately from missed links. Stopping checks whether another tap is needed. It does not assess a spoken answer or live Android completion. Run `python3 -m unittest -v test_arrival` for replay and prompt checks.
+Group by `id.rsplit("-", 1)[0]`. The three tags identify the stage (`parent`, `destination`, `detail`), request (`page`, `status`, `link`) and display (`switch`, `text`). Score the three matched destination requests together and report false taps separately from missed links. Stopping checks whether another tap is needed. It does not assess a spoken answer or live Android completion. Run `python3 -m unittest -v tests.test_arrival` for replay and prompt checks.

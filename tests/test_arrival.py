@@ -41,7 +41,7 @@ def previous_labels():
         elif isinstance(tree, str):
             yield tree
 
-    assets = Path(__file__).parent / "training_app/src/main/assets"
+    assets = Path(__file__).parents[1] / "training_app/src/main/assets"
     for path in assets.glob("*.json"):
         yield from catalog_labels(json.loads(path.read_text()))
 

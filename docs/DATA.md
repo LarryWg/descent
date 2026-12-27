@@ -19,7 +19,7 @@ do
     -o "local_data/$object" || exit 1
 done
 local_data/env/bin/python android_data.py
-local_data/env/bin/python -m unittest test_android_data test_blind_data test_navigation_data
+local_data/env/bin/python -m unittest tests.test_android_data tests.test_blind_data tests.test_navigation_data
 ```
 
 The importer checks each downloaded object's digest against Google Cloud Storage metadata. Rebuilding replaces the generated split files. The manifest includes per-split hashes, accepted counts and rejection reasons. Image paths are relative to `local_data`. Only consume images referenced by the selected split.

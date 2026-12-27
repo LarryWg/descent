@@ -1,0 +1,41 @@
+{
+  "all": {
+    "n": 800,
+    "correct": 566,
+    "wins": 0,
+    "losses": 89,
+    "episodes": 800,
+    "delta_95_pct_points": [
+      -13.38,
+      -9.0
+    ],
+    "before": 655,
+    "withheld": 124
+  },
+  "known": {
+    "n": 354,
+    "correct": 239,
+    "wins": 0,
+    "losses": 52,
+    "episodes": 354,
+    "delta_95_pct_points": [
+      -18.64,
+      -11.02
+    ],
+    "before": 291,
+    "withheld": 69
+  },
+  "other": {
+    "n": 446,
+    "correct": 327,
+    "wins": 0,
+    "losses": 37,
+    "episodes": 446,
+    "delta_95_pct_points": [
+      -10.99,
+      -5.83
+    ],
+    "before": 364,
+    "withheld": 55
+  }
+}

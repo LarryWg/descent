@@ -12,7 +12,7 @@ from PIL import Image
 
 import destinations as dest
 from policy import candidates, describe
-from test_android_data import app, control
+from tests.test_android_data import app, control
 
 
 def text(uid, label, *, top=5, bottom=15, **changes):

@@ -15,3 +15,5 @@ __pycache__/
 local_data/
 local_device/
 runs/
+
+/results.json

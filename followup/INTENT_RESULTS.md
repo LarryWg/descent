@@ -39,7 +39,7 @@ On the 66 public requests to wait, the classifier alone predicted wait 51 times.
 
 From the unpacked bundle, run `python -m followup.intent_score runs/intent8`. This reads the saved predictions and references with the Python standard library. It checks the example IDs and reports the gains and losses. The plan, saved results and weights are in `runs/intent-recorded.json` and `runs/intent8`. The classifier SHA-256 is `a40155e1c582736b9810c4c45f4ccad09dc89cfbc63d87955b8575a8603cd2a5`.
 
-For an offline experiment, use the agent loaded by the [inference example](../INFERENCE.md). The GPU run also serialized and reloaded the head and repeated the first four evaluations. Both passes produced wait, continue, wait, continue. The following code scores only user-authored requests.
+For an offline experiment, use the agent loaded by the [inference example](../docs/INFERENCE.md). The GPU run also serialized and reloaded the head and repeated the first four evaluations. Both passes produced wait, continue, wait, continue. The following code scores only user-authored requests.
 
 ```python
 from followup.intent import waits

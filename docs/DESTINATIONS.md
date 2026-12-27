@@ -9,7 +9,7 @@ Use the six AndroidControl source shards, approved tap training file and frozen 
 ```sh
 umask 077
 local_data/env/bin/python destinations.py
-local_data/env/bin/python -m unittest -q test_destinations
+local_data/env/bin/python -m unittest -q tests.test_destinations
 ```
 
 The default command writes only under `local_data/destinations/`. Load the paired training rows with the experiment's `--destinations` flag or the local loader.

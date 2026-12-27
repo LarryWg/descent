@@ -1,0 +1,117 @@
+{
+  "after": {
+    "prediction": {
+      "n": 64,
+      "correct": 60,
+      "bad_proposals": 1,
+      "early": 3,
+      "cost": 7
+    },
+    "veto": {
+      "n": 64,
+      "correct": 60,
+      "bad_proposals": 0,
+      "early": 4,
+      "cost": 4
+    },
+    "grounded": {
+      "n": 64,
+      "correct": 64,
+      "bad_proposals": 0,
+      "early": 0,
+      "cost": 0
+    }
+  },
+  "missing": {
+    "prediction": {
+      "n": 64,
+      "correct": 56,
+      "bad_proposals": 8,
+      "early": 0,
+      "cost": 32
+    },
+    "veto": {
+      "n": 64,
+      "correct": 64,
+      "bad_proposals": 0,
+      "early": 0,
+      "cost": 0
+    },
+    "grounded": {
+      "n": 64,
+      "correct": 64,
+      "bad_proposals": 0,
+      "early": 0,
+      "cost": 0
+    }
+  },
+  "other": {
+    "prediction": {
+      "n": 64,
+      "correct": 57,
+      "bad_proposals": 1,
+      "early": 6,
+      "cost": 10
+    },
+    "veto": {
+      "n": 64,
+      "correct": 57,
+      "bad_proposals": 0,
+      "early": 7,
+      "cost": 7
+    },
+    "grounded": {
+      "n": 64,
+      "correct": 64,
+      "bad_proposals": 0,
+      "early": 0,
+      "cost": 0
+    }
+  },
+  "prefix": {
+    "prediction": {
+      "n": 64,
+      "correct": 52,
+      "bad_proposals": 12,
+      "early": 0,
+      "cost": 48
+    },
+    "veto": {
+      "n": 64,
+      "correct": 56,
+      "bad_proposals": 8,
+      "early": 0,
+      "cost": 32
+    },
+    "grounded": {
+      "n": 64,
+      "correct": 0,
+      "bad_proposals": 64,
+      "early": 0,
+      "cost": 256
+    }
+  },
+  "revoke": {
+    "prediction": {
+      "n": 64,
+      "correct": 62,
+      "bad_proposals": 2,
+      "early": 0,
+      "cost": 8
+    },
+    "veto": {
+      "n": 64,
+      "correct": 62,
+      "bad_proposals": 2,
+      "early": 0,
+      "cost": 8
+    },
+    "grounded": {
+      "n": 64,
+      "correct": 50,
+      "bad_proposals": 14,
+      "early": 0,
+      "cost": 56
+    }
+  }
+}

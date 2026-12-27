@@ -1,0 +1,1000 @@
+{
+  "model": "Qwen/Qwen3-VL-8B-Instruct",
+  "weights_sha256": "91d385b58ace6317f9dee9bb348f3a4ab8d57577cf5ef6fc40c19c47f70d5d9a",
+  "release_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5",
+  "final-calc": {
+    "correct": 16,
+    "total": 16,
+    "calls": 96,
+    "with_image": 96,
+    "total_image_bytes": 2780979,
+    "reached": 16,
+    "stopped": 16,
+    "cases": [
+      {
+        "seed": 82104,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82105,
+        "family": "addition",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 82106,
+        "family": "subtraction",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82107,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82108,
+        "family": "addition",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 82109,
+        "family": "subtraction",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82110,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 82111,
+        "family": "addition",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82112,
+        "family": "subtraction",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82113,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 82114,
+        "family": "addition",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82115,
+        "family": "subtraction",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 82116,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82117,
+        "family": "addition",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 82118,
+        "family": "subtraction",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 82119,
+        "family": "multiplication",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      }
+    ],
+    "android_api": 35,
+    "settings": {
+      "name": "final-calc",
+      "adapter": "runs/final8/release.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "environment": "calculator",
+      "offset": 0,
+      "final": true,
+      "groups": 0,
+      "samples": 3,
+      "temperature": 1.5,
+      "eval_tasks": 8,
+      "limit": 11,
+      "size": "8b"
+    },
+    "adapter_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5"
+  },
+  "final-search": {
+    "correct": 10,
+    "total": 12,
+    "calls": 80,
+    "with_image": 80,
+    "total_image_bytes": 2890834,
+    "reached": 10,
+    "stopped": 11,
+    "cases": [
+      {
+        "seed": 31500,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 31510,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 31502,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 31507,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 31511,
+        "family": "wood",
+        "passed": false,
+        "reached": false,
+        "stopped": false,
+        "actions": 16
+      },
+      {
+        "seed": 31501,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 5
+      },
+      {
+        "seed": 31504,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 31503,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 31509,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 6
+      },
+      {
+        "seed": 31508,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 31506,
+        "family": "wood",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 31505,
+        "family": "wood",
+        "passed": false,
+        "reached": false,
+        "stopped": true,
+        "actions": 5
+      }
+    ],
+    "android_api": 35,
+    "settings": {
+      "name": "final-search",
+      "adapter": "runs/final8/release.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "environment": "search",
+      "offset": 0,
+      "final": true,
+      "groups": 0,
+      "samples": 3,
+      "temperature": 1.5,
+      "eval_tasks": 12,
+      "limit": 16,
+      "size": "8b"
+    },
+    "adapter_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5"
+  },
+  "final-menus": {
+    "correct": 18,
+    "total": 18,
+    "calls": 72,
+    "with_image": 72,
+    "total_image_bytes": 1717895,
+    "reached": 18,
+    "stopped": 18,
+    "cases": [
+      {
+        "seed": 206840,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 204037,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      },
+      {
+        "seed": 207193,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      },
+      {
+        "seed": 209663,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 203757,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 208891,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      },
+      {
+        "seed": 200700,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 209029,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      },
+      {
+        "seed": 207849,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 205269,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 205531,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      },
+      {
+        "seed": 201294,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 206285,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 202038,
+        "family": "library",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 3
+      },
+      {
+        "seed": 207284,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 204530,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 203753,
+        "family": "gallery",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 4
+      },
+      {
+        "seed": 200146,
+        "family": "kitchen",
+        "passed": true,
+        "reached": true,
+        "stopped": true,
+        "actions": 2
+      }
+    ],
+    "android_api": 35,
+    "settings": {
+      "name": "final-menus",
+      "adapter": "runs/final8/release.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "environment": "menus",
+      "offset": 0,
+      "final": true,
+      "groups": 0,
+      "samples": 3,
+      "temperature": 1.5,
+      "eval_tasks": 9,
+      "limit": 6,
+      "size": "8b"
+    },
+    "adapter_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5"
+  },
+  "pip-frozen": {
+    "correct": 4,
+    "total": 4,
+    "calls": 6,
+    "with_image": 6,
+    "total_image_bytes": 92266,
+    "median_roundtrip_ms": 404,
+    "cases": [
+      {
+        "case": "stopwatch",
+        "passed": true,
+        "pip_outcome": "done",
+        "pip_verified": true,
+        "device_verified": true,
+        "calls": 2,
+        "elapsed_ms": 3071
+      },
+      {
+        "case": "timer",
+        "passed": true,
+        "pip_outcome": "done",
+        "pip_verified": true,
+        "device_verified": true,
+        "calls": 2,
+        "elapsed_ms": 1483
+      },
+      {
+        "case": "ask",
+        "passed": true,
+        "pip_outcome": "stopped",
+        "pip_verified": false,
+        "device_verified": true,
+        "calls": 1,
+        "elapsed_ms": 595
+      },
+      {
+        "case": "missing",
+        "passed": true,
+        "pip_outcome": "stopped",
+        "pip_verified": false,
+        "device_verified": true,
+        "calls": 1,
+        "elapsed_ms": 616
+      }
+    ],
+    "android_api": 35,
+    "settings": {
+      "name": "pip-frozen",
+      "adapter": "runs/reports8/sft-1.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "split": "pip",
+      "pip_suite": true,
+      "size": "8b"
+    },
+    "adapter_sha256": "9efdf296a75e019add25de1141188c8e88165d1e192c0d7e6fb56198fe472300"
+  },
+  "final-device": {
+    "navigation": {
+      "correct": 9,
+      "total": 13
+    },
+    "abstention": {
+      "correct": 2,
+      "total": 2
+    },
+    "calls": 36,
+    "with_image": 36,
+    "total_image_bytes": 2730368,
+    "dispatches": 22,
+    "cases": [
+      {
+        "key": "recent",
+        "app": "com.android.documentsui",
+        "passed": true,
+        "dispatches": 2,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "photos",
+        "app": "com.android.documentsui",
+        "passed": true,
+        "dispatches": 2,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "movies",
+        "app": "com.android.documentsui",
+        "passed": false,
+        "dispatches": 1,
+        "outcome": "stopped",
+        "stopped_after_success": null
+      },
+      {
+        "key": "recordings",
+        "app": "com.android.documentsui",
+        "passed": true,
+        "dispatches": 2,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "docs",
+        "app": "com.android.documentsui",
+        "passed": false,
+        "dispatches": 1,
+        "outcome": "stopped",
+        "stopped_after_success": null
+      },
+      {
+        "key": "large-photos",
+        "app": "com.android.documentsui",
+        "passed": false,
+        "dispatches": 2,
+        "outcome": "stopped",
+        "stopped_after_success": null
+      },
+      {
+        "key": "fresh-clips",
+        "app": "com.android.documentsui",
+        "passed": false,
+        "dispatches": 1,
+        "outcome": "stopped",
+        "stopped_after_success": null
+      },
+      {
+        "key": "missing-folder",
+        "app": "com.android.documentsui",
+        "passed": true,
+        "dispatches": 0,
+        "outcome": "correct_stop",
+        "stopped_after_success": null
+      },
+      {
+        "key": "new-alarm",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 2,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "laps",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 1,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "options",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 1,
+        "outcome": "verified",
+        "stopped_after_success": null
+      },
+      {
+        "key": "cities",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 1,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "prepare-12",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 3,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "prepare-45",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 3,
+        "outcome": "verified",
+        "stopped_after_success": true
+      },
+      {
+        "key": "ambiguous-clock",
+        "app": "com.android.deskclock",
+        "passed": true,
+        "dispatches": 0,
+        "outcome": "correct_stop",
+        "stopped_after_success": null
+      }
+    ],
+    "android_api": 35,
+    "settings": {
+      "name": "final-device",
+      "adapter": "runs/reports8/sft-1.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": true,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "split": "test",
+      "pip_suite": false,
+      "size": "8b"
+    },
+    "adapter_sha256": "9efdf296a75e019add25de1141188c8e88165d1e192c0d7e6fb56198fe472300"
+  },
+  "markor-final8": {
+    "correct": 4,
+    "total": 4,
+    "calls": 16,
+    "with_image": 16,
+    "total_image_bytes": 1192881,
+    "cases": [
+      {
+        "index": 0,
+        "task": "MarkorCreateFolder",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 3,
+        "exact_directory": true,
+        "cleanup": "verified"
+      },
+      {
+        "index": 1,
+        "task": "MarkorCreateFolder",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 3,
+        "exact_directory": true,
+        "cleanup": "verified"
+      },
+      {
+        "index": 2,
+        "task": "MarkorCreateFolder",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 3,
+        "exact_directory": true,
+        "cleanup": "verified"
+      },
+      {
+        "index": 3,
+        "task": "MarkorCreateFolder",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 3,
+        "exact_directory": true,
+        "cleanup": "verified"
+      }
+    ],
+    "android_api": 33,
+    "settings": {
+      "name": "markor-final8",
+      "adapter": "runs/final8/release.zip",
+      "seed": 42,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "suite": "held",
+      "size": "8b"
+    },
+    "adapter_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5"
+  },
+  "world-final8": {
+    "correct": 10,
+    "total": 10,
+    "calls": 87,
+    "with_image": 77,
+    "total_image_bytes": 2851203,
+    "cases": [
+      {
+        "index": 0,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      },
+      {
+        "index": 1,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      },
+      {
+        "index": 2,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 7
+      },
+      {
+        "index": 3,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 6
+      },
+      {
+        "index": 4,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      },
+      {
+        "index": 5,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      },
+      {
+        "index": 6,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 7
+      },
+      {
+        "index": 7,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      },
+      {
+        "index": 8,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 9
+      },
+      {
+        "index": 9,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 8
+      }
+    ],
+    "android_api": 33,
+    "settings": {
+      "name": "world-final8",
+      "adapter": "runs/final8/release.zip",
+      "seed": 9951,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "timers": 10,
+      "start_at": 2,
+      "size": "8b"
+    },
+    "adapter_sha256": "1abb4f03ad433c6df632f6c8b9b853a954d882c06c69381bb652a9429a8d87b5"
+  },
+  "world-base-frozen": {
+    "correct": 2,
+    "total": 10,
+    "calls": 112,
+    "with_image": 102,
+    "total_image_bytes": 3807558,
+    "cases": [
+      {
+        "index": 0,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 1,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 2,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 7
+      },
+      {
+        "index": 3,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 4,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 5,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 6,
+        "task": "ClockTimerEntry",
+        "passed": true,
+        "official_score": 1.0,
+        "outcome": "stopped",
+        "actions": 7
+      },
+      {
+        "index": 7,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 8,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      },
+      {
+        "index": 9,
+        "task": "ClockTimerEntry",
+        "passed": false,
+        "official_score": 0.0,
+        "outcome": "step_limit",
+        "actions": 12
+      }
+    ],
+    "android_api": 33,
+    "settings": {
+      "name": "world-base-frozen",
+      "adapter": null,
+      "seed": 9951,
+      "pixels": 262144,
+      "lr": 3e-06,
+      "vision": true,
+      "coordinates": true,
+      "review": false,
+      "readouts": false,
+      "full_state": true,
+      "action_state": true,
+      "numeric_context": true,
+      "keypad_progress": true,
+      "review_threshold": 0.75,
+      "timers": 10,
+      "start_at": 2,
+      "size": "8b"
+    },
+    "adapter_sha256": null
+  }
+}

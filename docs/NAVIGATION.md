@@ -5,7 +5,7 @@ Build a mixed action dataset from the public [AndroidControl](https://github.com
 ```sh
 umask 077
 local_data/env/bin/python navigation_data.py
-local_data/env/bin/python -m unittest test_navigation_data
+local_data/env/bin/python -m unittest tests.test_navigation_data
 ```
 
 The outputs are `train.jsonl`, `dev.jsonl`, `test.jsonl`, the split hashes and counts in `manifest.json`, and JPEGs under `images/`. Resolve each record's image relative to `local_data/nav/`. Load only referenced images. Keep private data local. The importer rejects password screens and formatted contact text but cannot guarantee anonymity or detect private details in pixels.
@@ -30,7 +30,7 @@ Complete the [twenty-shard tap import](DATA.md) first. The navigation expansion 
 ```sh
 umask 077
 local_data/env/bin/python -u navigation_data.py --shards 20
-local_data/env/bin/python -m unittest -q test_navigation_data test_android_data test_blind_data
+local_data/env/bin/python -m unittest -q tests.test_navigation_data tests.test_android_data tests.test_blind_data
 ```
 
 The outputs are `local_data/nav/train20.jsonl`, `local_data/nav/manifest20.json` and images referenced by the new rows. Use the expanded file alone. Its first 5,437 rows are the exact bytes of `local_data/nav/train6.jsonl`. The importer verifies prior hashes and prefixes, scans only shard numbers 6 through 19 for new demonstrations, and refuses a conflicting image instead of overwriting it. Only episodes added by the approved tap expansion can contribute rows. The split files and image paths for development and test remain unchanged.

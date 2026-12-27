@@ -24,8 +24,8 @@ The final drivers log `image_bytes` alongside each returned choice. This is the 
 
 | Environment | Frozen check | What counts |
 | --- | --- | --- |
-| [Descent Lab](training_app/README.md) | 18 routes | Exact path verified by the app and a policy stop |
-| [Search](training_app/README.md#search-scroll-and-return) | 12 workflows | Query, result, required order, any return, and stop |
+| [Descent Lab](../training_app/README.md) | 18 routes | Exact path verified by the app and a policy stop |
+| [Search](../training_app/README.md#search-scroll-and-return) | 12 workflows | Query, result, required order, any return, and stop |
 | [Fossify Calculator](CALCULATOR.md) | 16 expressions | Exact formula, equal sign, correct result, and stop |
 | [Android 15 Files and Clock](DEVICE.md) | 13 navigation requests and two no-tap requests | Independently observed destination, then a separate voluntary-stop score. No-tap requests require abstention |
 | [AndroidWorld Markor](MARKOR.md) | Four new names | Upstream success, exact directory, voluntary stop, and verified cleanup |

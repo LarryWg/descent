@@ -1,10 +1,12 @@
 # Pip Android experiments
 
+You can [replay the paired comparisons](benchmarks/README.md) from a fresh clone. The [live task records](benchmarks/live-summary.json) include the separate Android checks.
+
 All numbers below come from local Descent runs. A correct recorded choice, reaching a destination in an app, and stopping there are three different outcomes. The native training app has synthetic catalogs. The public data contains human demonstrations. Neither establishes success on an arbitrary phone.
 
 ## Frozen 8B evaluation
 
-The selected adapter matched **655 of 800 next taps (81.9%)**, compared with 597 (74.6%) for the unmodified Qwen3-VL-8B-Instruct base. The improvement was 7.25 percentage points, with a paired 95% bootstrap interval of 4.75 to 9.75 points. It corrected 80 decisions and lost 22. Each request came from a different [AndroidControl test episode](DATA.md#blind-evaluation). The 800 episodes covered 277 apps. The model received the goal, current choices, recent actions and a screenshot. No test data entered the optimizer.
+The selected adapter matched **655 of 800 next taps (81.9%)**, compared with 597 (74.6%) for the unmodified Qwen3-VL-8B-Instruct base. The improvement was 7.25 percentage points, with a paired 95% bootstrap interval of 4.75 to 9.75 points. It corrected 80 decisions and lost 22. Each request came from a different [AndroidControl test episode](docs/DATA.md#blind-evaluation). The 800 episodes covered 277 apps. The model received the goal, current choices, recent actions and a screenshot. No test data entered the optimizer.
 
 | Recorded task | Base | Selected | Gains | Losses |
 | --- | ---: | ---: | ---: | ---: |
@@ -80,7 +82,7 @@ The screenshot corrected 116 of the selected model's tap decisions and lost 31, 
 
 The largest dependence on screenshots appeared on the 32 populated dialog screens. The selected model matched 13/64 positive requests without an image and 62/64 with one. Inappropriate proposals fell from 11 to six on the other 64 requests. When Pip lacks permission to share an image, these results give no reason to assume that control labels alone deliver the same reliability.
 
-The paired records are under `runs/rows-base8` and `runs/rows-only8`. Use `python compare.py runs/rows-only8/start runs/final8/start` to check the selected model's paired results. To repeat this supplemental evaluation on a GPU, use the following two commands after [preparing the evaluation data](TRAINING.md#freeze-and-evaluate).
+The paired records are under `benchmarks/text-base` and `benchmarks/text-descent`. Use `python3 compare.py benchmarks/text-descent/start benchmarks/descent/start` to check the selected model's paired results. To repeat this supplemental evaluation on a GPU, use the following two commands after [preparing the evaluation data](docs/TRAINING.md#freeze-and-evaluate).
 
 ```sh
 python experiment.py repeat-rows-base8 --size 8b --batch 6 --gpu H100 --timeout 77 \
@@ -95,7 +97,7 @@ python experiment.py repeat-rows-only8 --adapter runs/final8/release.zip \
 
 ### Actual Pip client
 
-The frozen adapter passed all four [Pip checks](PIP.md) on the dedicated Android 15 emulator. It proposed a single tap in each navigation case, then selected stop on the updated screen. The bridge supplied the observed selection as evidence. Both Pip and the independent Clock check verified the result. In each refusal case the model abstained before any tap. Pip reported a stop, and the independent driver verified the starting screen was unchanged.
+The frozen adapter passed all four [Pip checks](docs/PIP.md) on the dedicated Android 15 emulator. It proposed a single tap in each navigation case, then selected stop on the updated screen. The bridge supplied the observed selection as evidence. Both Pip and the independent Clock check verified the result. In each refusal case the model abstained before any tap. Pip reported a stop, and the independent driver verified the starting screen was unchanged.
 
 | Clock request | Model | Pip result | Independent check | Elapsed |
 | --- | --- | --- | --- | ---: |
@@ -116,7 +118,7 @@ The driver requested a separate decision after reaching each destination that st
 
 ### Live arithmetic and navigation
 
-The exported adapter solved all 16 held-out problems in [Fossify Calculator](CALCULATOR.md). It entered the exact expression and equals key, produced the expected visible result and stopped on every case. The set has five additions, five subtractions and six multiplications. The driver sent a screenshot with each of 96 decisions, including the 16 stops. These are new operand pairs in a familiar app.
+The exported adapter solved all 16 held-out problems in [Fossify Calculator](docs/CALCULATOR.md). It entered the exact expression and equals key, produced the expected visible result and stopped on every case. The set has five additions, five subtractions and six multiplications. The driver sent a screenshot with each of 96 decisions, including the 16 stops. These are new operand pairs in a familiar app.
 
 On a [new search catalog](training_app/README.md#search-scroll-and-return) the policy completed 10/12 workflows, including two of four that required returning from one item to inspect another. It supplied the correct literal query on all 12. All 80 decisions used images. The app checked the requested order and visit history as well as the visible result.
 
@@ -126,15 +128,15 @@ All 18 held-out [Descent Lab](training_app/README.md) routes passed. The model f
 
 ### AndroidWorld tasks on Android 13
 
-In [Markor](MARKOR.md), the model completed all four requests with new synthetic folder names. It opened the creation dialog, entered the literal name, chose Folder and stopped. Each attempt passed the upstream check and a stricter check that the requested path was a directory. The driver verified cleanup on all four attempts. All 16 decisions included images. The score on the Folder choice ranged from 0.487 to 0.904.
+In [Markor](docs/MARKOR.md), the model completed all four requests with new synthetic folder names. It opened the creation dialog, entered the literal name, chose Folder and stopped. Each attempt passed the upstream check and a stricter check that the requested path was a directory. The driver verified cleanup on all four attempts. All 16 decisions included images. The score on the Folder choice ranged from 0.487 to 0.904.
 
 This test begins in the app. It used an offline, disposable notebook with seeded distractors. The lab blocked generic file confirmation, which had prevented wrong file creation in development. After the test, the notebook was empty and the temporary storage permission was revoked before removing Markor and restoring networking.
 
-The selected model passed the [AndroidWorld timer task](WORLD.md) on all ten new requests. The upstream scorer confirmed the requested hours, minutes and seconds on every attempt. The model stopped voluntarily each time. No Start action was dispatched. The 87 policy calls included ten text-only app lists and 77 fresh images inside Clock. On one case, the model deleted a correct digit and entered it again before finishing.
+The selected model passed the [AndroidWorld timer task](docs/WORLD.md) on all ten new requests. The upstream scorer confirmed the requested hours, minutes and seconds on every attempt. The model stopped voluntarily each time. No Start action was dispatched. The 87 policy calls included ten text-only app lists and 77 fresh images inside Clock. On one case, the model deleted a correct digit and entered it again before finishing.
 
 The timer protocol provides a deterministic numeric hint derived from the request and the current display. It presents a restricted menu of installed apps and permits only Clock to launch. These results cover one AndroidWorld task with ten parameter settings.
 
-In a follow-up comparison, the base model passed two of the same ten requests. It reached the 12-decision limit on the other eight and often cycled between a number and backspace. The base used 112 model calls, including 102 with screenshots. The two runs used the same code, goals, display hints, permitted actions and stopping rules. They observed different screens once they made different choices. To repeat the base run, use the [timer protocol](EVALUATION.md#live-android) with the same seed and omit the adapter argument.
+In a follow-up comparison, the base model passed two of the same ten requests. It reached the 12-decision limit on the other eight and often cycled between a number and backspace. The base used 112 model calls, including 102 with screenshots. The two runs used the same code, goals, display hints, permitted actions and stopping rules. They observed different screens once they made different choices. To repeat the base run, use the [timer protocol](docs/EVALUATION.md#live-android) with the same seed and omit the adapter argument.
 
 ## Separate study after the release
 
@@ -218,7 +220,7 @@ The 2B search policy also completed all 12 development routes. In a fresh RL run
 
 The 8B recovery trial started one menu off course. The environment selected the initial wrong turn and excluded it from the policy gradient. The search checkpoint completed all nine development routes before RL. During training, 36 of 48 samples succeeded and eight of 16 groups produced a gradient. The updated model completed eight of nine. On the failed case it cycled between a menu and the same detail until the step limit. The original checkpoint remained available.
 
-The matched destination checkpoint entered exact expressions in the [Fossify Calculator app](CALCULATOR.md) on Android. An initial attempt stopped on a reset error after four cases. A busy emulator had interpreted a long press as a single backspace. The corrected driver verifies an empty expression and a zero result before each new task. The following numbers use a complete rerun.
+The matched destination checkpoint entered exact expressions in the [Fossify Calculator app](docs/CALCULATOR.md) on Android. An initial attempt stopped on a reset error after four cases. A busy emulator had interpreted a long press as a single backspace. The corrected driver verifies an empty expression and a zero result before each new task. The following numbers use a complete rerun.
 
 The starting model solved six of eight development problems. During RL it earned 28 rewards across 48 samples and 341 decisions. Addition succeeded 11/18 times, subtraction 12/15 and multiplication 5/15. Five of the 16 groups produced an update. Afterward the policy solved all eight development problems, including the previously missed multiplication and subtraction. Total greedy decisions fell from 54 to 49. Success required the expression in the requested order, a matching result in the app and an explicit stop. This small set has only three arithmetic operations and uses no personal data.
 
@@ -230,7 +232,7 @@ In the first live Settings run, the balanced 2B adapter reached seven of eight r
 
 An experimental second pass can only veto proposals. In its first trained 2B run it lowered synthetic menu accuracy from 247/288 to 125/288 and did not help completed Settings screens. The default remains a single pass. Adding up to 16 visible, non-actionable text rows preserved all 18 Settings decisions but helped on just one of the eight completed pages.
 
-The 8B expanded policy reached seven of eight live Settings destinations and abstained correctly twice. The separate [AndroidWorld Clock check](WORLD.md) uses a Google Android 13 image. Both 8B base and expanded policies passed the two stopwatch cases and missed all four seeded timer entries. The context adapter passed both stopwatch cases and one timer. The other three entries hit the action limit. The paused case starts with the stopwatch reset.
+The 8B expanded policy reached seven of eight live Settings destinations and abstained correctly twice. The separate [AndroidWorld Clock check](docs/WORLD.md) uses a Google Android 13 image. Both 8B base and expanded policies passed the two stopwatch cases and missed all four seeded timer entries. The context adapter passed both stopwatch cases and one timer. The other three entries hit the action limit. The paused case starts with the stopwatch reset.
 
 The 8B refusal checkpoint with readouts reached all eight Settings destinations in 16 dispatched taps. It correctly stopped on both no-tap tasks. The initial control rows matched the earlier run in all ten cases. A separate test on the completed pages found only four of eight correct stops with readouts and three without them. This gap matters because the live harness itself ends a task when it can independently verify the goal. On AndroidWorld the same model with aligned numeric fields passed both stopwatch tasks and two timers. Giving it the remaining digit sequence from the left-padded readout left the timer result at two of four.
 
@@ -250,7 +252,7 @@ It followed 59/60 complete synthetic destination paths and proposed one unreques
 
 ## Acting on populated forms
 
-On the two [Markor development tasks](MARKOR.md), the calculator RL adapter opened the correct dialog and entered the requested name twice. One attempt created the exact directory and stopped. On the other it proposed the generic confirmation control. The harness blocked that proposal before it could create a file. Both trials verified cleanup. The probe uses synthetic names and starts inside the correct app.
+On the two [Markor development tasks](docs/MARKOR.md), the calculator RL adapter opened the correct dialog and entered the requested name twice. One attempt created the exact directory and stopped. On the other it proposed the generic confirmation control. The harness blocked that proposal before it could create a file. Both trials verified cleanup. The probe uses synthetic names and starts inside the correct app.
 
 The failure motivated [a separate dialog exercise](training_app/README.md#matched-android-dialogs) with unrelated catalogs. No Markor screens, filenames or goals enter training. Before training on these forms, the same adapter with visible action states got 45/96 requests right on 24 development screens. It picked the correct default operation 24/24 times and the alternative 14/24 times. Of 48 requests requiring a stop it got seven right. It missed all 24 edited names and all 13 missing options. It stopped on seven of the 11 approval requests.
 

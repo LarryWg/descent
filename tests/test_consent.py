@@ -35,7 +35,7 @@ class TestConsent(unittest.TestCase):
             for form in forms
             for value in [form.app, form.title, *(field for field, _ in form.fields)]
         )
-        assets = Path(__file__).parent / "training_app/src/main/assets"
+        assets = Path(__file__).parents[1] / "training_app/src/main/assets"
         old.extend(p.read_text() for p in assets.glob("*.json"))
         used = set(re.findall("[a-z]+", " ".join(old).lower()))
         layouts = set()

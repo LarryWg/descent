@@ -4,7 +4,7 @@ from collections import Counter
 import dialog_data as dialogs
 from followup import approval, study
 from policy import describe
-from test_dialog_data import raw
+from tests.test_dialog_data import raw
 
 
 class ApprovalStudyTests(unittest.TestCase):

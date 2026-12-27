@@ -26,12 +26,12 @@ Use the current debug APK on the dedicated idle emulator. The collector checks t
 ```sh
 python dialog_data.py dev train test
 python dialog_data.py contrast
-python -m unittest -q test_dialog_data
+python -m unittest -q tests.test_dialog_data
 ```
 
 Each form has a default operation in its title, an alternative button, a generic confirmation button and Cancel. The filled name, image, history and offered actions stay identical for four different requests. One requests the default, one requests the alternative and two require a stop. A mismatched name requires a stop because editing the existing name is outside the offered operations. The last request either asks for an unavailable item or explicitly requires approval. Button positions and menu order vary.
 
-The split holds out catalog names, item types and entry names. The 160 training dialogs yield 640 decisions. Development uses 24 dialogs and the frozen test uses 32. Recordings are in `local_device/dialogs`. The standard mixed-action index refers to the offered operation, including index zero. A null target represents stopping. Scores measure decisions on recorded forms. [Markor](../MARKOR.md) separately exercises actual directory creation.
+The split holds out catalog names, item types and entry names. The 160 training dialogs yield 640 decisions. Development uses 24 dialogs and the frozen test uses 32. Recordings are in `local_device/dialogs`. The standard mixed-action index refers to the offered operation, including index zero. A null target represents stopping. Scores measure decisions on recorded forms. [Markor](../docs/MARKOR.md) separately exercises actual directory creation.
 
 The optional `contrast` command reads only the training split. It replaces the default type in 80 dialog titles and the alternative button in 80 other dialogs, then captures 160 new screens. Two new requests are repeated on both versions of each dialog. A type offered on the first screen is missing from the second and vice versa. The action menu and filled name stay fixed. These 640 decisions include 320 missing options, 160 default operations and 160 alternate operations. Use `--contrast-train 640` to include them.
 
@@ -41,7 +41,7 @@ The report collector uses the eight fictional training catalogs in [panels.py](.
 
 ```sh
 python report_data.py
-python -m unittest -q test_report_data
+python -m unittest -q tests.test_report_data
 ```
 
 The 32 groups contain 96 screens and 480 decisions. The same request can require navigation in an overview and a stop at the destination. An explicit request to change a value requires a proposal only if the value differs. The collector supplies the goal, history and labels locally. It never acts on the proposals. These are constructed matching tasks, so the sequence of screens does not demonstrate a real transition.
@@ -82,7 +82,7 @@ With a fixed family, consecutive seeds cycle through a shuffled list of all vali
 Only use the isolated DescentEval35 emulator on port 5674 with no other process controlling it. With the APK installed, run these commands from the Descent root. Capture replaces the three fixture JSONL files under the ignored `local_device` directory.
 
 ```sh
-python3 -m unittest -v test_lab_data
+python3 -m unittest -v tests.test_lab_data
 uv run --no-project --with pillow==11.3.0 python lab_data.py
 ```
 
@@ -109,7 +109,7 @@ Each group has six routes. Half require a sort, half request a specific detail a
 Use the build and install steps above. The search driver uses only the dedicated DescentEval35 emulator on port 5674. No other workload should use that emulator during a run. From the repo root, run the capture with Pillow available.
 
 ```sh
-python3 -m unittest -v test_search_lab
+python3 -m unittest -v tests.test_search_lab
 uv run --no-project --with pillow==11.3.0 python search_lab.py
 ```
 

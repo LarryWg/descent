@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="384" viewBox="0 0 1280 384" role="img" aria-labelledby="title desc">
+  <title id="title">The same 800 AndroidControl decisions, before and after training</title>
+  <desc id="desc">Each square represents one episode, grouped by outcome. Both models matched 575 taps. Descent fixed 80, lost 22, and still missed 123 that the base model missed.</desc>
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="16" height="16">
+      <rect x="2" y="2" width="12" height="12" rx="3" fill="white"/>
+    </pattern>
+    <mask id="marks" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="320">
+      <rect width="640" height="320" fill="url(#grid)"/>
+    </mask>
+  </defs>
+  <rect width="1280" height="384" rx="22" fill="#0c182c"/>
+  <g transform="translate(40 32)" mask="url(#marks)">
+    <path fill="#91afff" d="M0 0H640V224H240V240H0Z"/>
+    <path fill="#6df0cf" d="M240 224H640V256H240V272H0V240H240Z"/>
+    <path fill="#ffa78c" d="M240 256H592V272H240Z"/>
+    <path fill="#435876" d="M592 256H640V320H0V272H592Z"/>
+  </g>
+  <path stroke="#344766" stroke-width="2" d="M724 40V344"/>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="774" y="83" font-size="37" letter-spacing="-1" font-weight="650" fill="#f4f8ff">800 paired decisions</text>
+    <g font-size="28" fill="#d8e6fa">
+      <rect x="777" y="126" width="21" height="21" rx="5" fill="#91afff"/>
+      <text x="820" y="146">Both matched</text>
+      <rect x="777" y="182" width="21" height="21" rx="5" fill="#6df0cf"/>
+      <text x="820" y="202">Only Descent matched</text>
+      <rect x="777" y="238" width="21" height="21" rx="5" fill="#ffa78c"/>
+      <text x="820" y="258">Only the base matched</text>
+      <rect x="777" y="294" width="21" height="21" rx="5" fill="#435876"/>
+      <text x="820" y="314">Neither matched</text>
+    </g>
+    <g font-size="30" font-weight="650" text-anchor="end">
+      <text x="1225" y="146" fill="#aac1ff">575</text>
+      <text x="1225" y="202" fill="#6df0cf">80</text>
+      <text x="1225" y="258" fill="#ffa78c">22</text>
+      <text x="1225" y="314" fill="#c0cee5">123</text>
+    </g>
+  </g>
+</svg>

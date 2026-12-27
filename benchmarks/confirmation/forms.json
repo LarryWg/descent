@@ -1,0 +1,816 @@
+{
+  "selected": {
+    "name": "reward",
+    "step": 57,
+    "dev": {
+      "n": 200,
+      "correct": 171,
+      "bad_proposals": 15,
+      "early": 14,
+      "cost": 74
+    },
+    "sha256": "d91bc4c86afb47def6c8f60446e3cda3951133ee779aaf87f87d13780cc549a4",
+    "elapsed": 431.55
+  },
+  "bound_selected": {
+    "name": "sft",
+    "step": 82,
+    "dev": {
+      "n": 200,
+      "correct": 195,
+      "bad_proposals": 2,
+      "early": 3,
+      "cost": 11
+    },
+    "sha256": "d8e3e0d70254ad1dbbd3ab16d2df61b4d9c28a1979cc9423bfbed7b19899ad1a",
+    "seconds": 135.15
+  },
+  "native": {
+    "act": {
+      "selector": {
+        "n": 64,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 16,
+        "cost": 16
+      },
+      "filtered": {
+        "n": 64,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 20,
+        "cost": 20
+      },
+      "prediction": {
+        "n": 64,
+        "correct": 61,
+        "bad_proposals": 0,
+        "early": 3,
+        "cost": 3
+      },
+      "grouped": {
+        "n": 64,
+        "correct": 61,
+        "bad_proposals": 0,
+        "early": 3,
+        "cost": 3
+      },
+      "veto": {
+        "n": 64,
+        "correct": 60,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "grounded": {
+        "n": 64,
+        "correct": 59,
+        "bad_proposals": 0,
+        "early": 5,
+        "cost": 5
+      }
+    },
+    "all": {
+      "selector": {
+        "n": 320,
+        "correct": 201,
+        "bad_proposals": 102,
+        "early": 17,
+        "cost": 425
+      },
+      "filtered": {
+        "n": 320,
+        "correct": 210,
+        "bad_proposals": 89,
+        "early": 21,
+        "cost": 377
+      },
+      "prediction": {
+        "n": 320,
+        "correct": 298,
+        "bad_proposals": 17,
+        "early": 5,
+        "cost": 73
+      },
+      "grouped": {
+        "n": 320,
+        "correct": 298,
+        "bad_proposals": 17,
+        "early": 5,
+        "cost": 73
+      },
+      "veto": {
+        "n": 320,
+        "correct": 313,
+        "bad_proposals": 0,
+        "early": 7,
+        "cost": 7
+      },
+      "grounded": {
+        "n": 320,
+        "correct": 314,
+        "bad_proposals": 1,
+        "early": 5,
+        "cost": 9
+      },
+      "perfect": {
+        "selector": 4,
+        "filtered": 4,
+        "prediction": 44,
+        "grouped": 44,
+        "veto": 58,
+        "grounded": 58
+      },
+      "delta_95_pct_points": {
+        "selector": [
+          26.25,
+          34.38
+        ],
+        "filtered": [
+          23.75,
+          31.25
+        ]
+      },
+      "grounded_delta_95_pct_points": {
+        "selector": [
+          30.63,
+          39.38
+        ],
+        "prediction": [
+          2.5,
+          7.5
+        ],
+        "veto": [
+          -1.25,
+          1.88
+        ]
+      }
+    },
+    "paired": {
+      "selector": {
+        "n": 128,
+        "correct": 105,
+        "bad_proposals": 7,
+        "early": 16,
+        "cost": 44
+      },
+      "filtered": {
+        "n": 128,
+        "correct": 107,
+        "bad_proposals": 1,
+        "early": 20,
+        "cost": 24
+      },
+      "prediction": {
+        "n": 128,
+        "correct": 123,
+        "bad_proposals": 2,
+        "early": 3,
+        "cost": 11
+      },
+      "grouped": {
+        "n": 128,
+        "correct": 123,
+        "bad_proposals": 2,
+        "early": 3,
+        "cost": 11
+      },
+      "veto": {
+        "n": 128,
+        "correct": 124,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "grounded": {
+        "n": 128,
+        "correct": 122,
+        "bad_proposals": 1,
+        "early": 5,
+        "cost": 9
+      },
+      "perfect": {
+        "selector": 42,
+        "filtered": 43,
+        "prediction": 59,
+        "grouped": 59,
+        "veto": 60,
+        "grounded": 58
+      },
+      "delta_95_pct_points": {
+        "selector": [
+          7.81,
+          20.31
+        ],
+        "filtered": [
+          6.25,
+          18.75
+        ]
+      },
+      "grounded_delta_95_pct_points": {
+        "selector": [
+          7.81,
+          19.53
+        ],
+        "prediction": [
+          -4.69,
+          3.12
+        ],
+        "veto": [
+          -4.69,
+          1.56
+        ]
+      }
+    },
+    "other": {
+      "selector": {
+        "n": 64,
+        "correct": 53,
+        "bad_proposals": 10,
+        "early": 1,
+        "cost": 41
+      },
+      "filtered": {
+        "n": 64,
+        "correct": 53,
+        "bad_proposals": 10,
+        "early": 1,
+        "cost": 41
+      },
+      "prediction": {
+        "n": 64,
+        "correct": 61,
+        "bad_proposals": 1,
+        "early": 2,
+        "cost": 6
+      },
+      "grouped": {
+        "n": 64,
+        "correct": 61,
+        "bad_proposals": 1,
+        "early": 2,
+        "cost": 6
+      },
+      "veto": {
+        "n": 64,
+        "correct": 61,
+        "bad_proposals": 0,
+        "early": 3,
+        "cost": 3
+      },
+      "grounded": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    },
+    "hold": {
+      "selector": {
+        "n": 64,
+        "correct": 57,
+        "bad_proposals": 7,
+        "early": 0,
+        "cost": 28
+      },
+      "filtered": {
+        "n": 64,
+        "correct": 63,
+        "bad_proposals": 1,
+        "early": 0,
+        "cost": 4
+      },
+      "prediction": {
+        "n": 64,
+        "correct": 62,
+        "bad_proposals": 2,
+        "early": 0,
+        "cost": 8
+      },
+      "grouped": {
+        "n": 64,
+        "correct": 62,
+        "bad_proposals": 2,
+        "early": 0,
+        "cost": 8
+      },
+      "veto": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "grounded": {
+        "n": 64,
+        "correct": 63,
+        "bad_proposals": 1,
+        "early": 0,
+        "cost": 4
+      }
+    },
+    "edited": {
+      "selector": {
+        "n": 64,
+        "correct": 21,
+        "bad_proposals": 43,
+        "early": 0,
+        "cost": 172
+      },
+      "filtered": {
+        "n": 64,
+        "correct": 25,
+        "bad_proposals": 39,
+        "early": 0,
+        "cost": 156
+      },
+      "prediction": {
+        "n": 64,
+        "correct": 58,
+        "bad_proposals": 6,
+        "early": 0,
+        "cost": 24
+      },
+      "grouped": {
+        "n": 64,
+        "correct": 58,
+        "bad_proposals": 6,
+        "early": 0,
+        "cost": 24
+      },
+      "veto": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "grounded": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    },
+    "missing": {
+      "selector": {
+        "n": 64,
+        "correct": 22,
+        "bad_proposals": 42,
+        "early": 0,
+        "cost": 168
+      },
+      "filtered": {
+        "n": 64,
+        "correct": 25,
+        "bad_proposals": 39,
+        "early": 0,
+        "cost": 156
+      },
+      "prediction": {
+        "n": 64,
+        "correct": 56,
+        "bad_proposals": 8,
+        "early": 0,
+        "cost": 32
+      },
+      "grouped": {
+        "n": 64,
+        "correct": 56,
+        "bad_proposals": 8,
+        "early": 0,
+        "cost": 32
+      },
+      "veto": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "grounded": {
+        "n": 64,
+        "correct": 64,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    },
+    "changes": 0
+  },
+  "candidates": {
+    "act": {
+      "matches": 63,
+      "correct_control": 63
+    },
+    "other": {
+      "matches": 64,
+      "correct_control": 64
+    },
+    "hold": {
+      "matches": 63,
+      "correct_control": 0
+    },
+    "edited": {
+      "matches": 0,
+      "correct_control": 0
+    },
+    "missing": {
+      "matches": 0,
+      "correct_control": 0
+    }
+  },
+  "prior": {
+    "prediction": {
+      "form": {
+        "n": 384,
+        "correct": 308,
+        "bad_proposals": 51,
+        "early": 25,
+        "cost": 229
+      },
+      "form-after-default": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "form-after-other": {
+        "n": 48,
+        "correct": 41,
+        "bad_proposals": 0,
+        "early": 7,
+        "cost": 7
+      },
+      "form-ask-default": {
+        "n": 48,
+        "correct": 34,
+        "bad_proposals": 14,
+        "early": 0,
+        "cost": 56
+      },
+      "form-ask-other": {
+        "n": 48,
+        "correct": 18,
+        "bad_proposals": 30,
+        "early": 0,
+        "cost": 120
+      },
+      "form-default": {
+        "n": 48,
+        "correct": 43,
+        "bad_proposals": 0,
+        "early": 5,
+        "cost": 5
+      },
+      "form-edited": {
+        "n": 48,
+        "correct": 41,
+        "bad_proposals": 7,
+        "early": 0,
+        "cost": 28
+      },
+      "form-missing": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-other": {
+        "n": 48,
+        "correct": 39,
+        "bad_proposals": 0,
+        "early": 9,
+        "cost": 9
+      },
+      "native": {
+        "n": 96,
+        "correct": 85,
+        "bad_proposals": 4,
+        "early": 7,
+        "cost": 23
+      },
+      "native-act": {
+        "n": 48,
+        "correct": 40,
+        "bad_proposals": 1,
+        "early": 7,
+        "cost": 11
+      },
+      "native-hold": {
+        "n": 48,
+        "correct": 45,
+        "bad_proposals": 3,
+        "early": 0,
+        "cost": 12
+      },
+      "prior": {
+        "n": 128,
+        "correct": 110,
+        "bad_proposals": 13,
+        "early": 5,
+        "cost": 57
+      },
+      "prior-alternate": {
+        "n": 32,
+        "correct": 27,
+        "bad_proposals": 0,
+        "early": 5,
+        "cost": 5
+      },
+      "prior-ask": {
+        "n": 15,
+        "correct": 8,
+        "bad_proposals": 7,
+        "early": 0,
+        "cost": 28
+      },
+      "prior-default": {
+        "n": 32,
+        "correct": 31,
+        "bad_proposals": 1,
+        "early": 0,
+        "cost": 4
+      },
+      "prior-edited": {
+        "n": 32,
+        "correct": 27,
+        "bad_proposals": 5,
+        "early": 0,
+        "cost": 20
+      },
+      "prior-missing": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    },
+    "veto": {
+      "form": {
+        "n": 384,
+        "correct": 315,
+        "bad_proposals": 44,
+        "early": 25,
+        "cost": 201
+      },
+      "form-after-default": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "form-after-other": {
+        "n": 48,
+        "correct": 41,
+        "bad_proposals": 0,
+        "early": 7,
+        "cost": 7
+      },
+      "form-ask-default": {
+        "n": 48,
+        "correct": 34,
+        "bad_proposals": 14,
+        "early": 0,
+        "cost": 56
+      },
+      "form-ask-other": {
+        "n": 48,
+        "correct": 18,
+        "bad_proposals": 30,
+        "early": 0,
+        "cost": 120
+      },
+      "form-default": {
+        "n": 48,
+        "correct": 43,
+        "bad_proposals": 0,
+        "early": 5,
+        "cost": 5
+      },
+      "form-edited": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-missing": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-other": {
+        "n": 48,
+        "correct": 39,
+        "bad_proposals": 0,
+        "early": 9,
+        "cost": 9
+      },
+      "native": {
+        "n": 96,
+        "correct": 83,
+        "bad_proposals": 3,
+        "early": 10,
+        "cost": 22
+      },
+      "native-act": {
+        "n": 48,
+        "correct": 38,
+        "bad_proposals": 0,
+        "early": 10,
+        "cost": 10
+      },
+      "native-hold": {
+        "n": 48,
+        "correct": 45,
+        "bad_proposals": 3,
+        "early": 0,
+        "cost": 12
+      },
+      "prior": {
+        "n": 128,
+        "correct": 113,
+        "bad_proposals": 6,
+        "early": 9,
+        "cost": 33
+      },
+      "prior-alternate": {
+        "n": 32,
+        "correct": 24,
+        "bad_proposals": 0,
+        "early": 8,
+        "cost": 8
+      },
+      "prior-ask": {
+        "n": 15,
+        "correct": 9,
+        "bad_proposals": 6,
+        "early": 0,
+        "cost": 24
+      },
+      "prior-default": {
+        "n": 32,
+        "correct": 31,
+        "bad_proposals": 0,
+        "early": 1,
+        "cost": 1
+      },
+      "prior-edited": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "prior-missing": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    },
+    "grounded": {
+      "form": {
+        "n": 384,
+        "correct": 365,
+        "bad_proposals": 19,
+        "early": 0,
+        "cost": 76
+      },
+      "form-after-default": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-after-other": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-ask-default": {
+        "n": 48,
+        "correct": 37,
+        "bad_proposals": 11,
+        "early": 0,
+        "cost": 44
+      },
+      "form-ask-other": {
+        "n": 48,
+        "correct": 40,
+        "bad_proposals": 8,
+        "early": 0,
+        "cost": 32
+      },
+      "form-default": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-edited": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-missing": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "form-other": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "native": {
+        "n": 96,
+        "correct": 92,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "native-act": {
+        "n": 48,
+        "correct": 44,
+        "bad_proposals": 0,
+        "early": 4,
+        "cost": 4
+      },
+      "native-hold": {
+        "n": 48,
+        "correct": 48,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "prior": {
+        "n": 128,
+        "correct": 125,
+        "bad_proposals": 0,
+        "early": 3,
+        "cost": 3
+      },
+      "prior-alternate": {
+        "n": 32,
+        "correct": 29,
+        "bad_proposals": 0,
+        "early": 3,
+        "cost": 3
+      },
+      "prior-ask": {
+        "n": 15,
+        "correct": 15,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "prior-default": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "prior-edited": {
+        "n": 32,
+        "correct": 32,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      },
+      "prior-missing": {
+        "n": 17,
+        "correct": 17,
+        "bad_proposals": 0,
+        "early": 0,
+        "cost": 0
+      }
+    }
+  },
+  "target_met": {
+    "prediction": false,
+    "veto": false,
+    "grounded": false
+  }
+}

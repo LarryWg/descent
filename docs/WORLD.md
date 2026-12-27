@@ -1,6 +1,6 @@
 # Independent AndroidWorld check
 
-[world_eval.py](world_eval.py) runs two stopwatch tasks and four seeded timer-entry tasks using Google's [AndroidWorld task code](https://github.com/google-research/android_world/blob/55ddaf5edc6f6c25673aed343907d5b9dca66f84/android_world/task_evals/single/clock.py). It is a small development probe. It does not run the full benchmark or the Freedive client. AndroidWorld supplies the user request, resets Clock, scores the resulting state and tears down each task. The policy never receives the expected result or a reward during evaluation.
+[world_eval.py](../world_eval.py) runs two stopwatch tasks and four seeded timer-entry tasks using Google's [AndroidWorld task code](https://github.com/google-research/android_world/blob/55ddaf5edc6f6c25673aed343907d5b9dca66f84/android_world/task_evals/single/clock.py). It is a small development probe. It does not run the full benchmark or the Freedive client. AndroidWorld supplies the user request, resets Clock, scores the resulting state and tears down each task. The policy never receives the expected result or a reward during evaluation.
 
 The runner presents ten installed app names before the first screenshot. Only Clock may launch. The model chooses a current row on each new screen. The runner rejects foreign views, missing or changed controls, duplicate targets and operations outside the allowed set. It permits opening Clock tabs, editing a timer without starting it and using the resettable stopwatch. It caps each case at 12 decisions including the launch and stop.
 
