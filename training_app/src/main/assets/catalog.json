@@ -1,0 +1,57 @@
+{
+  "library": {
+    "name": "Elm Library",
+    "headings": ["Browse genres", "Choose a book", "Book details"],
+    "items": {
+      "Mystery": ["The Brass Key", "Last Ferry", "Ash in the Garden", "The Hollow Hill"],
+      "Fantasy": ["Moon over Cedar", "Garden of Stars", "The Glass Dragon", "Salt and Snow"],
+      "Travel": ["Riding the Coast", "A Week in June", "The Quiet Harbour", "Beyond the Pass"],
+      "Poetry": ["River Songs", "Cedar Leaves", "Notes on Light", "Salt Air"],
+      "History": ["The First Bridges", "Tales of the Silk Road", "Life by the Canal", "Lost Port Cities"]
+    },
+    "topics": {
+      "Availability": ["2 copies on the shelf", "On loan until Friday", "1 copy available"],
+      "Author": ["Marta Finch", "Leon Chan", "Jo Reed", "Talia Field"],
+      "Formats": ["Hardback and audio", "Paperback and ebook", "Paperback only"],
+      "Length": ["208 pages", "164 pages", "324 pages", "418 pages"]
+    }
+  },
+  "kitchen": {
+    "name": "Juniper Kitchen",
+    "headings": ["Recipes", "Recipe guide"],
+    "items": ["Ginger noodles", "Lemon rice", "Ginger rice", "Tomato soup", "Lentil soup", "Herb noodles"],
+    "topics": {
+      "Cooking time": ["15 minutes", "22 minutes", "28 minutes", "35 minutes"],
+      "Preparation time": ["5 minutes", "8 minutes", "12 minutes"],
+      "Servings": ["Serves two", "Serves four", "Serves six"],
+      "Equipment": ["Large saucepan", "Deep skillet", "Medium pot"]
+    }
+  },
+  "gallery": {
+    "name": "Northlight Gallery",
+    "headings": ["Explore the gallery", "Choose a room", "Works on display", "Artwork details"],
+    "items": {
+      "East wing": {
+        "Coast room": ["Drift", "Low Water", "The Jetty"],
+        "Forest room": ["Three Pines", "In the Pines", "Lost Trail"],
+        "City room": ["Glass Towers", "Market Street", "Night Bus"]
+      },
+      "West wing": {
+        "Garden room": ["Climbing Rose", "Rose Study", "Iris"],
+        "Mountain room": ["Snow Line", "Skyline", "Ridge"],
+        "River room": ["Crossing", "Cold Spring", "High Water"]
+      },
+      "South wing": {
+        "Lake room": ["Silver Shore", "Deep Blue", "Summer Heat"],
+        "Desert room": ["Dusk", "Red Sand", "Red Sky"],
+        "Studio room": ["Still Life", "Folded Paper", "The Table"]
+      }
+    },
+    "topics": {
+      "Artist": ["Mina Reyes", "Joel May", "Priya Lake", "Imani Hall"],
+      "Year": ["1972", "1986", "1999", "2013", "2021"],
+      "Materials": ["Oil on canvas", "Graphite on paper", "Ink on paper", "Watercolour"],
+      "Dimensions": ["20 × 40 cm", "42 × 65 cm", "72 × 95 cm", "50 × 50 cm"]
+    }
+  }
+}

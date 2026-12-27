@@ -1,0 +1,7 @@
+# Balanced control roles
+
+On the development set at the first midpoint, 14 of 19 incorrect proposals at a wait cutoff of 0.5 involved a request to hold on an alternative button. Training never showed a withheld alternate. This makes button roles a shortcut. The new Android test inputs are still local. Keep the primary study's checkpoints and selection intact.
+
+For each training form, recover its original templates and render the missing requests to hold or withhold on a partial value for the other control. Both the default and alternative now have a hold, an exact confirmation and an incomplete name. Keep every second form in the supervised split and all forms in the reward split. Use 1,968 supervised and 1,008 reward examples with the same field-aware prompt and development set. The same training language is reused. No test material enters the training split.
+
+Begin with the original development winner. Run one more supervised pass and a bandit pass. Use equal class weights, peak rates 0.000008 and 0.000002, the original reward table and KL coefficient. Evaluate the original winner and each midpoint and endpoint at the four original cutoffs using the same weighted score. On ties keep the earlier model and smaller cutoff. Save both selections before sending the new input set. Report the earlier selection and this expanded study separately. Do not choose weights or thresholds on the new forms.

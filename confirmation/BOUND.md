@@ -1,0 +1,9 @@
+# Check the target before asking the model
+
+This secondary experiment follows the raw form model's development errors. Its 200 development decisions included five proposals after an edit and five for an absent item type. The original candidate stays frozen and will be reported alongside the new one. The native test inputs and answers have not reached the GPU.
+
+For a recognized single-field confirmation dialog, identify an unchanged full value in the user request. Remove the field value before checking item types. Exactly one type offered by the title or the named alternative must be mentioned. Reject missing or ambiguous matches. This rule is intentionally specific to English dialog layouts supported by the training app. It cannot infer permission or resolve a correction by itself.
+
+Report both a veto of unmatched raw predictions and an independent two-option policy. The latter sees the user request and the matched button on the populated form. Choose wait or propose, never approve. Start from the frozen timing adapter. Keep only examples with an identifiable target for fitting. Weight waiting three times more in supervised training. Use an exact two-action bandit reward with 1 for a match, -3 for a premature proposal, -0.5 for an unnecessary stop, and KL weight 0.08 against the supervised reference. Score the starting checkpoint, then midpoint and end of one supervised epoch and one reward epoch. Use the original 200 development cases, four times bad proposals plus early stops, with earliest winning ties. Also report how often the matching rule finds the correct control, independently of the timing decision.
+
+Once this selection is recorded, transfer the independent 64-screen input package. Report both approaches separately. The test may disqualify a model for deployment but cannot be used for another round of fitting or to change which weights were selected.

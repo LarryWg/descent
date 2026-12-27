@@ -1,0 +1,38 @@
+{
+  "flora": {
+    "name": "Pocket Flora",
+    "groups": ["Golden", "Coral", "Ivory", "Scarlet"],
+    "items": ["Aster", "Bells", "Clover", "Dahlia", "Fern", "Iris", "Lily", "Orchid", "Poppy", "Rose", "Tulip", "Violet"],
+    "topics": {"Season": "Late spring", "Light": "Partial shade", "Water": "Once a week"}
+  },
+  "walks": {
+    "name": "County Walks",
+    "groups": ["Maple", "Pine", "Willow", "Juniper"],
+    "items": ["Bluff", "Brook", "Canyon", "Creek", "Falls", "Grove", "Hill", "Lake", "Marsh", "Ridge", "Spring", "Valley"],
+    "topics": {"Distance": "Three kilometres", "Difficulty": "Easy", "Surface": "Gravel"}
+  },
+  "craft": {
+    "name": "Ceramic Studio",
+    "groups": ["Porcelain", "Clay", "Stoneware", "Marble"],
+    "items": ["Bowl", "Cup", "Dish", "Goblet", "Jar", "Jug", "Lamp", "Mug", "Pitcher", "Plate", "Tray", "Vase"],
+    "topics": {"Finish": "Matte", "Glaze": "Sea green", "Origin": "River studio"}
+  },
+  "fabrics": {
+    "name": "Textile Shelf",
+    "groups": ["Linen", "Wool", "Cotton", "Velvet"],
+    "items": ["Azure", "Blush", "Cloud", "Dune", "Flame", "Frost", "Indigo", "Mist", "Moss", "Pearl", "Smoke", "Teal"],
+    "topics": {"Weight": "Medium", "Pattern": "Solid", "Care": "Gentle cycle"}
+  },
+  "parks": {
+    "name": "Park Finder",
+    "groups": ["Echo", "Sequoia", "Cedar", "Wren"],
+    "items": ["Arches", "Bridge", "Centre", "Court", "Field", "Garden", "Lookout", "Meadow", "Orchard", "Pavilion", "Pond", "Wharf"],
+    "topics": {"Access": "Level path", "Hours": "Dawn to dusk", "Amenities": "Picnic tables"}
+  },
+  "wood": {
+    "name": "Woodshop Catalog",
+    "groups": ["Ash", "Beech", "Oak", "Walnut"],
+    "items": ["Bench", "Box", "Cart", "Chair", "Chest", "Desk", "Frame", "Rack", "Shelf", "Stool", "Table", "Wardrobe"],
+    "topics": {"Material": "Solid wood", "Coating": "Natural wax", "Assembly": "Two parts"}
+  }
+}
