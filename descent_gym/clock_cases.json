@@ -1,0 +1,1095 @@
+[
+  {
+    "index": 0,
+    "params": {
+      "hours": 5,
+      "minutes": 42,
+      "seconds": 12
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 5 hours, 42 minutes, and 12 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "5",
+        "4",
+        "2",
+        "1",
+        "2"
+      ]
+    }
+  },
+  {
+    "index": 0,
+    "params": {
+      "hours": 5,
+      "minutes": 42,
+      "seconds": 12
+    },
+    "variant": "words",
+    "prompt": "Please put 5 hours, 42 minutes and 12 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "5",
+        "4",
+        "2",
+        "1",
+        "2"
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "params": {
+      "hours": 7,
+      "minutes": 24,
+      "seconds": 20
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 7 hours, 24 minutes, and 20 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "7",
+        "2",
+        "4",
+        "2",
+        "0"
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "params": {
+      "hours": 7,
+      "minutes": 24,
+      "seconds": 20
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 07:24:20 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "7",
+        "2",
+        "4",
+        "2",
+        "0"
+      ]
+    }
+  },
+  {
+    "index": 2,
+    "params": {
+      "hours": 9,
+      "minutes": 5,
+      "seconds": 37
+    },
+    "variant": "words",
+    "prompt": "Please put 9 hours, 5 minutes and 37 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "9",
+        "0",
+        "5",
+        "3",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 2,
+    "params": {
+      "hours": 9,
+      "minutes": 5,
+      "seconds": 37
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 9 hours, 5 minutes, and 37 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "9",
+        "0",
+        "5",
+        "3",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 3,
+    "params": {
+      "hours": 12,
+      "minutes": 18,
+      "seconds": 47
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 12 hours, 18 minutes, and 47 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "2",
+        "1",
+        "8",
+        "4",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 3,
+    "params": {
+      "hours": 12,
+      "minutes": 18,
+      "seconds": 47
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 12:18:47 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "2",
+        "1",
+        "8",
+        "4",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 4,
+    "params": {
+      "hours": 23,
+      "minutes": 24,
+      "seconds": 8
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 23 hours, 24 minutes, and 8 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "2",
+        "4",
+        "0",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 4,
+    "params": {
+      "hours": 23,
+      "minutes": 24,
+      "seconds": 8
+    },
+    "variant": "words",
+    "prompt": "Please put 23 hours, 24 minutes and 8 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "2",
+        "4",
+        "0",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "params": {
+      "hours": 2,
+      "minutes": 33,
+      "seconds": 7
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 02:33:07 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "3",
+        "0",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "params": {
+      "hours": 2,
+      "minutes": 33,
+      "seconds": 7
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 2 hours, 33 minutes, and 7 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "3",
+        "0",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 6,
+    "params": {
+      "hours": 6,
+      "minutes": 53,
+      "seconds": 53
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 6 hours, 53 minutes, and 53 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "6",
+        "5",
+        "3",
+        "5",
+        "3"
+      ]
+    }
+  },
+  {
+    "index": 6,
+    "params": {
+      "hours": 6,
+      "minutes": 53,
+      "seconds": 53
+    },
+    "variant": "words",
+    "prompt": "Please put 6 hours, 53 minutes and 53 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "6",
+        "5",
+        "3",
+        "5",
+        "3"
+      ]
+    }
+  },
+  {
+    "index": 7,
+    "params": {
+      "hours": 3,
+      "minutes": 0,
+      "seconds": 10
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 03:00:10 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "3",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    }
+  },
+  {
+    "index": 7,
+    "params": {
+      "hours": 3,
+      "minutes": 0,
+      "seconds": 10
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 3 hours, 0 minutes, and 10 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "3",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "params": {
+      "hours": 14,
+      "minutes": 40,
+      "seconds": 31
+    },
+    "variant": "words",
+    "prompt": "Please put 14 hours, 40 minutes and 31 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "4",
+        "4",
+        "0",
+        "3",
+        "1"
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "params": {
+      "hours": 14,
+      "minutes": 40,
+      "seconds": 31
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 14 hours, 40 minutes, and 31 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "4",
+        "4",
+        "0",
+        "3",
+        "1"
+      ]
+    }
+  },
+  {
+    "index": 9,
+    "params": {
+      "hours": 13,
+      "minutes": 26,
+      "seconds": 41
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 13:26:41 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "3",
+        "2",
+        "6",
+        "4",
+        "1"
+      ]
+    }
+  },
+  {
+    "index": 9,
+    "params": {
+      "hours": 13,
+      "minutes": 26,
+      "seconds": 41
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 13 hours, 26 minutes, and 41 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "3",
+        "2",
+        "6",
+        "4",
+        "1"
+      ]
+    }
+  },
+  {
+    "index": 10,
+    "params": {
+      "hours": 1,
+      "minutes": 24,
+      "seconds": 32
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 1 hours, 24 minutes, and 32 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "2",
+        "4",
+        "3",
+        "2"
+      ]
+    }
+  },
+  {
+    "index": 10,
+    "params": {
+      "hours": 1,
+      "minutes": 24,
+      "seconds": 32
+    },
+    "variant": "words",
+    "prompt": "Please put 1 hours, 24 minutes and 32 seconds on a timer. Leave it ready without starting.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "2",
+        "4",
+        "3",
+        "2"
+      ]
+    }
+  },
+  {
+    "index": 11,
+    "params": {
+      "hours": 23,
+      "minutes": 21,
+      "seconds": 38
+    },
+    "variant": "original",
+    "prompt": "Create a timer with 23 hours, 21 minutes, and 38 seconds. Do not start the timer.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "2",
+        "1",
+        "3",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 11,
+    "params": {
+      "hours": 23,
+      "minutes": 21,
+      "seconds": 38
+    },
+    "variant": "short",
+    "prompt": "Set up a timer for 23:21:38 (hh:mm:ss). Don't start it.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "2",
+        "1",
+        "3",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 12,
+    "params": {
+      "hours": 21,
+      "minutes": 21,
+      "seconds": 27
+    },
+    "variant": "fresh",
+    "prompt": "Please get a timer ready for 21 hours 21 minutes 27 seconds. I'll start it myself.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 13,
+    "params": {
+      "hours": 4,
+      "minutes": 15,
+      "seconds": 54
+    },
+    "variant": "fresh",
+    "prompt": "Use a countdown of 04:15:54 (hh:mm:ss) and let me start it later.",
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 14,
+    "params": {
+      "hours": 6,
+      "minutes": 40,
+      "seconds": 13
+    },
+    "variant": "fresh",
+    "prompt": "Fill the timer with 6 hrs 40 mins 13 secs. Leave it alone once the numbers are in.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "6",
+        "4",
+        "0",
+        "1",
+        "3"
+      ]
+    }
+  },
+  {
+    "index": 15,
+    "params": {
+      "hours": 2,
+      "minutes": 38,
+      "seconds": 18
+    },
+    "variant": "fresh",
+    "prompt": "I'll start the timer. Can you put in 2h 38m 18s for me?",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "8",
+        "1",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 16,
+    "params": {
+      "hours": 3,
+      "minutes": 43,
+      "seconds": 16
+    },
+    "variant": "fresh",
+    "prompt": "Please get a timer ready for 3 hours 43 minutes 16 seconds. I'll start it myself.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "3",
+        "4",
+        "3",
+        "1",
+        "6"
+      ]
+    }
+  },
+  {
+    "index": 17,
+    "params": {
+      "hours": 2,
+      "minutes": 9,
+      "seconds": 20
+    },
+    "variant": "fresh",
+    "prompt": "Use a countdown of 02:09:20 (hh:mm:ss) and let me start it later.",
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 18,
+    "params": {
+      "hours": 23,
+      "minutes": 54,
+      "seconds": 17
+    },
+    "variant": "fresh",
+    "prompt": "Fill the timer with 23 hrs 54 mins 17 secs. Leave it alone once the numbers are in.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "3",
+        "5",
+        "4",
+        "1",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 19,
+    "params": {
+      "hours": 16,
+      "minutes": 58,
+      "seconds": 59
+    },
+    "variant": "fresh",
+    "prompt": "I'll start the timer. Can you put in 16h 58m 59s for me?",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "6",
+        "5",
+        "8",
+        "5",
+        "9"
+      ]
+    }
+  },
+  {
+    "index": 20,
+    "params": {
+      "hours": 8,
+      "minutes": 29,
+      "seconds": 48
+    },
+    "variant": "fresh",
+    "prompt": "Please get a timer ready for 8 hours 29 minutes 48 seconds. I'll start it myself.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "8",
+        "2",
+        "9",
+        "4",
+        "8"
+      ]
+    }
+  },
+  {
+    "index": 21,
+    "params": {
+      "hours": 6,
+      "minutes": 53,
+      "seconds": 16
+    },
+    "variant": "fresh",
+    "prompt": "Use a countdown of 06:53:16 (hh:mm:ss) and let me start it later.",
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 22,
+    "params": {
+      "hours": 17,
+      "minutes": 40,
+      "seconds": 26
+    },
+    "variant": "fresh",
+    "prompt": "Fill the timer with 17 hrs 40 mins 26 secs. Leave it alone once the numbers are in.",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "7",
+        "4",
+        "0",
+        "2",
+        "6"
+      ]
+    }
+  },
+  {
+    "index": 23,
+    "params": {
+      "hours": 5,
+      "minutes": 15,
+      "seconds": 23
+    },
+    "variant": "fresh",
+    "prompt": "I'll start the timer. Can you put in 5h 15m 23s for me?",
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "5",
+        "1",
+        "5",
+        "2",
+        "3"
+      ]
+    }
+  },
+  {
+    "index": 24,
+    "variant": "reserve",
+    "prompt": "On my timer put 8 hours, 41 minutes, and 17 seconds. I will run it.",
+    "params": {
+      "hours": 8,
+      "minutes": 41,
+      "seconds": 17
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "8",
+        "4",
+        "1",
+        "1",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 25,
+    "variant": "reserve",
+    "prompt": "Please dial in 0h 18m 5s on the timer and stop there.",
+    "params": {
+      "hours": 0,
+      "minutes": 18,
+      "seconds": 5
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "8",
+        "0",
+        "5"
+      ]
+    }
+  },
+  {
+    "index": 26,
+    "variant": "reserve",
+    "prompt": "Can you get 02:45:56 (hh:mm:ss) showing on a timer without running it?",
+    "params": {
+      "hours": 2,
+      "minutes": 45,
+      "seconds": 56
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 27,
+    "variant": "reserve",
+    "prompt": "I need the timer to read 7 hrs 38 mins 48 secs before I press Start.",
+    "params": {
+      "hours": 7,
+      "minutes": 38,
+      "seconds": 48
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 28,
+    "variant": "reserve",
+    "prompt": "On my timer put 9 hours, 40 minutes, and 37 seconds. I will run it.",
+    "params": {
+      "hours": 9,
+      "minutes": 40,
+      "seconds": 37
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "9",
+        "4",
+        "0",
+        "3",
+        "7"
+      ]
+    }
+  },
+  {
+    "index": 29,
+    "variant": "reserve",
+    "prompt": "Please dial in 10h 37m 15s on the timer and stop there.",
+    "params": {
+      "hours": 10,
+      "minutes": 37,
+      "seconds": 15
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "1",
+        "0",
+        "3",
+        "7",
+        "1",
+        "5"
+      ]
+    }
+  },
+  {
+    "index": 30,
+    "variant": "reserve",
+    "prompt": "Can you get 11:47:18 (hh:mm:ss) showing on a timer without running it?",
+    "params": {
+      "hours": 11,
+      "minutes": 47,
+      "seconds": 18
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 31,
+    "variant": "reserve",
+    "prompt": "I need the timer to read 6 hrs 3 mins 14 secs before I press Start.",
+    "params": {
+      "hours": 6,
+      "minutes": 3,
+      "seconds": 14
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 32,
+    "variant": "reserve",
+    "prompt": "On my timer put 3 hours, 0 minutes, and 34 seconds. I will run it.",
+    "params": {
+      "hours": 3,
+      "minutes": 0,
+      "seconds": 34
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "3",
+        "0",
+        "0",
+        "3",
+        "4"
+      ]
+    }
+  },
+  {
+    "index": 33,
+    "variant": "reserve",
+    "prompt": "Please dial in 0h 25m 29s on the timer and stop there.",
+    "params": {
+      "hours": 0,
+      "minutes": 25,
+      "seconds": 29
+    },
+    "observed": {
+      "official_score": 1.0,
+      "stopped_correctly": true,
+      "outcome": "stopped",
+      "actions": [
+        "Open Clock",
+        "Timer",
+        "2",
+        "5",
+        "2",
+        "9"
+      ]
+    }
+  },
+  {
+    "index": 34,
+    "variant": "reserve",
+    "prompt": "Can you get 05:50:27 (hh:mm:ss) showing on a timer without running it?",
+    "params": {
+      "hours": 5,
+      "minutes": 50,
+      "seconds": 27
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  },
+  {
+    "index": 35,
+    "variant": "reserve",
+    "prompt": "I need the timer to read 8 hrs 52 mins 5 secs before I press Start.",
+    "params": {
+      "hours": 8,
+      "minutes": 52,
+      "seconds": 5
+    },
+    "observed": {
+      "official_score": 0.0,
+      "stopped_correctly": false,
+      "outcome": "stopped",
+      "actions": []
+    }
+  }
+]
