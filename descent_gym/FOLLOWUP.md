@@ -20,3 +20,13 @@ Keep the recovered 16,225-parameter action branch fixed. Train two linear reques
 Treat previously examined examples as diagnostics. Reserve [24 more pairs](order_check.py), each on 16 new tasks. Twelve pairs keep the words identical and change their order. Twelve use short informal replies. Count full task completion, unwanted actions and success on both halves, grouped by wording. Use the same cases with the two frozen INT8 releases. No new method qualifies for deployment based on these synthetic cases.
 
 Compare single-request filter time on the first 256 original development instructions with three timed passes after warm-up. Keep this separate from action scoring, Android and total task time. Count model coefficients separately from stored vocabulary and runtime libraries.
+
+## Does counterfactual word order help?
+
+Balanced passed both halves on 10 of 192 pairs that used identical words. With the language filter disabled in simulation, the actor still stopped on 64 of 192 active instructions. Keep that action model fixed, check the filter separately and treat the original wording tests as diagnostics.
+
+Start three continuations from the same Balanced checkpoint. Each epoch uses 4,096 shared earlier examples and 4,096 pairs on the same tasks. The control uses ordinary qualifiers. The other two branches train on qualifiers with identical words arranged in opposing orders. Compare ordinary binary cross-entropy with the same loss plus a pairwise ranking penalty on those same examples. Use the same learning rates and two epochs for all three. Keep each pair together during optimization.
+
+Include the starting checkpoint in selection. Minimize the original four-to-one cost, giving half the weight to earlier development prompts and half to new order-sensitive development pairs. Break ties by missed holds, then earlier epoch and method name. Reserve [16 new constructions](order_transfer.py), with 16 example tasks per construction. Compare the selected checkpoints after INT8 export. This is a diagnostic of generalization to related synthetic constructions. It cannot establish broad safety.
+
+Report a candidate separately if it improves both-halves success on the new set. Do not replace either packaged baseline using this test. No change to execution permissions or production routing.
