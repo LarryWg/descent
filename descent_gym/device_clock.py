@@ -74,7 +74,7 @@ def trial(env, case, predict):
     }
 
 
-def compare(folders, output, python):
+def compare(folders, output, python, start=0):
     # The optional local lab owns emulator setup, firewall checks and teardown.
     from completion import run, world
 
@@ -97,7 +97,10 @@ def compare(folders, output, python):
         },
         "models": [digest(p / "model.int8.onnx") for p in folders],
         "cases": schedule(),
+        "start": start,
     }
+    if not 0 <= start < len(spec["cases"]):
+        raise ValueError("Invalid starting pair")
     output.mkdir(mode=0o700, parents=True, exist_ok=True)
     lock = output / "plan.json"
     if lock.exists():
@@ -110,7 +113,7 @@ def compare(folders, output, python):
         policies = [ctx.enter_context(local(folder, python)) for folder in folders]
         env = world.connect()
         ctx.callback(env.close)
-        for i, case in enumerate(spec["cases"]):
+        for i, case in enumerate(spec["cases"][start:], start):
             for index in case["order"]:
                 path = output / f"{i}-{index}.json"
                 if path.exists():
@@ -143,5 +146,6 @@ if __name__ == "__main__":
     parser.add_argument(
         "--python", type=Path, default=Path("local_device/gymlab/bin/python")
     )
+    parser.add_argument("--start", type=int, default=0)
     options = parser.parse_args()
-    compare(options.folders, options.output, options.python)
+    compare(options.folders, options.output, options.python, options.start)

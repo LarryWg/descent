@@ -259,6 +259,23 @@ class DeviceContracts(unittest.TestCase):
             waiting.get_state()
         env.execute_action.assert_not_called()
 
+    def test_timed_out_input_permits_grading_and_no_more_actions(self):
+        env = Mock()
+        waiting = Pending(env)
+        waiting.before = "00h 00m 00s"
+        with (
+            patch("world_eval.active", return_value=world_eval.CLOCK),
+            patch("world_eval.controls", return_value=(timer()["rows"], {})),
+            patch("descent_gym.settled.time.sleep"),
+        ):
+            with self.assertRaises(world_eval.TabTimeout):
+                waiting.get_state()
+            self.assertIs(waiting.get_state(), env.get_state.return_value)
+            with self.assertRaises(world_eval.TabTimeout):
+                waiting.execute_action(Mock())
+        env.execute_action.assert_not_called()
+        self.assertEqual(env.get_state.call_count, 9)
+
     def test_pilot_does_not_start_a_timer(self):
         record = {**timer(), "app": world_eval.CLOCK}
         action = {"action_type": "click"}

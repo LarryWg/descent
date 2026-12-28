@@ -35,15 +35,22 @@ class Pending:
         self.before = None
         self.expected = None
         self.retries = 0
+        self.timed_out = False
 
     def __getattr__(self, name):
         return getattr(self.env, name)
 
     def get_state(self, *args, **kwargs):
+        if self.timed_out:
+            # Let the independent grader read once the trial has ended.
+            if world_eval.active(self.env) != world_eval.CLOCK:
+                raise world_eval.TabTimeout("Clock lost focus")
+            return self.env.get_state(*args, **kwargs)
         if self.before is None:
             return self.env.get_state(*args, **kwargs)
         for attempt in range(8):
             if world_eval.active(self.env) != world_eval.CLOCK:
+                self.timed_out = True
                 raise world_eval.TabTimeout("Clock lost focus")
             state = self.env.get_state(*args, **kwargs)
             rows, _ = world_eval.controls(state.ui_elements)
@@ -54,6 +61,7 @@ class Pending:
             if attempt < 7:
                 self.retries += 1
                 time.sleep(0.2)
+        self.timed_out = True
         raise world_eval.TabTimeout("Missing keypad or no change after dispatch")
 
     def prepare(self, rows, uid):
@@ -69,6 +77,8 @@ class Pending:
         self.expected = (label, readback(rows))
 
     def execute_action(self, action):
+        if self.timed_out:
+            raise world_eval.TabTimeout("Trial ended after input timeout")
         if self.expected is not None:
             label, previous = self.expected
             self.expected = None
