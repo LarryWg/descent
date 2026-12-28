@@ -96,11 +96,11 @@ print(json.load(open(sys.argv[1]))["language"])' "$G/choice.json")
 parent=$(python -c 'import json,sys
 print(json.load(open(sys.argv[1]))["control"])' "$G/choice.json")
 python -m descent_gym.study score "$G/control"
-for path in "$G"/language/*
+for variant_dir in "$G"/language/*
 do
-  if test -d "$path"
+  if test -d "$variant_dir"
   then
-    python -m descent_gym.intent score "$path"
+    python -m descent_gym.intent score "$variant_dir"
   fi
 done
 python -m descent_gym.export "$G/control" "$G/language/$language" "$G/initial"
