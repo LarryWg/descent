@@ -143,6 +143,24 @@ class TestCalculator(TestCase):
         rows[0][4][0] = 900
         self.assertNotEqual(rows, self.blank.rows)
 
+    def test_navigation_insets_move_the_keypad(self):
+        for offset in (-45, 20):
+            raw = nodes()
+            raw[1][3][3] += offset
+            for row in raw[2:]:
+                row[3][1] += offset
+                row[3][3] += offset
+            snapshot = env._decode(raw, "window")
+            self.assertEqual(snapshot.result, "0")
+            self.assertEqual(snapshot.controls[1].bounds[1], 945 + offset)
+
+    def test_reject_overlapping_readouts_or_keys(self):
+        for source, target in ((0, 1), (1, 2), (3, 2)):
+            raw = nodes()
+            raw[target][3] = raw[source][3]
+            with self.assertRaisesRegex(RuntimeError, "Overlapping"):
+                env._decode(raw, "window")
+
     def test_invalid_keypad(self):
         for modified in (nodes()[:-1], nodes() + nodes()[2:3]):
             with self.assertRaises(RuntimeError):

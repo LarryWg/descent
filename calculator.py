@@ -323,6 +323,8 @@ def _decode(data, window):
         **{"btn_" + k: v for k, v in {**KEYS, **OTHER}.items()},
     }
     display = {}
+    readouts = {}
+    keys = []
     controls = []
     for name, text, enabled, box in data:
         field = name.removeprefix(PACKAGE + ":id/")
@@ -333,18 +335,30 @@ def _decode(data, window):
             raise RuntimeError("Invalid calculator bounds")
         label = expected.pop(field)
         if label is None:
-            if enabled or bottom > 930:
+            if enabled:
                 raise RuntimeError("Unexpected display")
+            readouts[field] = (top, bottom)
             display[field] = text
             if text:
                 controls.append(device.Control(text, "TextView", field, tuple(box)))
         else:
-            if not enabled or label != text or top < 930:
+            if not enabled or label != text:
                 raise RuntimeError("Keypad changed")
+            if any(
+                left < r and right > lft and top < b and bottom > t
+                for lft, t, r, b in keys
+            ):
+                raise RuntimeError("Overlapping keys")
+            keys.append(tuple(box))
             state = "tap" if field[4:] in KEYS else ""
             controls.append(device.Control(label, "TextView", state, tuple(box)))
     if expected or not display["result"]:
         raise RuntimeError("Incomplete calculator view")
+    # Insets change with Android navigation mode. Check the actual row boundaries.
+    if readouts["formula"][1] > readouts["result"][0] or readouts["result"][1] > min(
+        box[1] for box in keys
+    ):
+        raise RuntimeError("Overlapping calculator controls")
     return Snapshot(window, display["formula"], display["result"], tuple(controls))
 
 
