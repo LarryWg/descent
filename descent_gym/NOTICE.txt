@@ -1,0 +1,14 @@
+Descent Gym research models
+https://github.com/LarryWg/descent
+
+The text encoder and tokenizer derive from sentence-transformers/all-MiniLM-L6-v2.
+Revision 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+
+The upstream model uses the Apache License, Version 2.0. See LICENSE-MiniLM.txt.
+The Descent experiments fine-tuned the encoder on synthetic examples, attached a
+classifier and an independently trained control scorer, converted the network to
+ONNX and applied dynamic INT8 quantization. The tokenizer was reserialized.
+The activity scorer was trained separately from scratch on synthetic panels.
+This archive contains no AndroidControl training data, other general navigation
+weights, MobileGym code or data, device traces or browser captures.
