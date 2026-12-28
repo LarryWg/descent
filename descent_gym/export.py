@@ -52,6 +52,7 @@ def export(
     expanded=False,
     mined=False,
     balanced=False,
+    ordered=False,
 ):
     torch.set_num_threads(2)
     if repaired:
@@ -61,8 +62,10 @@ def export(
     else:
         record = study.selected(control)
     actor = Actor.load(control / record["winner"])
-    if expanded or mined or balanced:
-        if balanced:
+    if expanded or mined or balanced or ordered:
+        if ordered:
+            from . import ordering as tuned
+        elif balanced:
             from . import balance as tuned
         elif mined:
             from . import mining as tuned
@@ -182,6 +185,7 @@ if __name__ == "__main__":
     family.add_argument("--expanded", action="store_true")
     family.add_argument("--mined", action="store_true")
     family.add_argument("--balanced", action="store_true")
+    family.add_argument("--ordered", action="store_true")
     parser.add_argument("--threshold", type=float)
     args = parser.parse_args()
     export(
@@ -196,4 +200,5 @@ if __name__ == "__main__":
         expanded=args.expanded,
         mined=args.mined,
         balanced=args.balanced,
+        ordered=args.ordered,
     )
