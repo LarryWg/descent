@@ -13,6 +13,8 @@
 
 We fine-tuned [Qwen3-VL-8B-Instruct](MODEL_CARD.md#model) with a rank-8 LoRA adapter. Training combined supervised demonstrations with reinforcement learning on disposable Android emulators. The model ran on a hosted GPU.
 
+[Descent Gym](descent_gym/README.md) explores a smaller offline policy trained on simulated phone tasks. The [study](descent_gym/RESULTS.md) compares two 22.77M-parameter models on recovery, cancellation and Android transfer. Both still make unwanted proposals. The results below cover the earlier 8B model.
+
 ## What changed after training?
 
 On 800 held-out AndroidControl episodes across 277 apps, Descent matched the human’s next tap **81.9%** of the time, up from **74.6%**. That’s 58 more matches and **28.6% fewer errors**. Each square below represents one episode, grouped by outcome.
@@ -67,6 +69,7 @@ Look for `blind` in the output. It reports 655 matches, 80 gains and 22 losses. 
 | --- | --- |
 | Understand how Pip chooses a control | [Policy](policy.py) · [Learning code](learner.py) · [Inference](docs/INFERENCE.md) |
 | Train the compact controller | [Local training](compact/README.md) · [Compact results](compact/RESULTS.md) · [Android runtime](compact/android/README.md) |
+| Run simulated phone sessions | [Descent Gym](descent_gym/README.md) · [Study](descent_gym/RESULTS.md) · [Offline models](https://github.com/LarryWg/descent/releases/tag/descent-gym-v0.1.0) |
 | Train an adapter | [Setup](docs/README.md) · [AndroidControl data](docs/DATA.md) · [8B recipe](docs/TRAINING.md) |
 | Run an Android task | [Descent Lab](training_app/README.md) · [Emulator setup](docs/DEVICE.md) · [Pip integration](docs/PIP.md) |
 | Audit the experiments | [Evaluation protocol](docs/EVALUATION.md) · [Device records](benchmarks/live-summary.json) · [Confirmation studies](benchmarks/README.md#confirmation-studies) |
